@@ -1,0 +1,38 @@
+{
+  "status": "exact adaptation batch explicitly approved; eligible catalogue generated",
+  "retrieved_at": "2026-12-08T22:57:36Z",
+  "eligible_count": 45,
+  "sources": [
+    {
+      "url": "https://github.com/Rippy1911/open-recipe-corpus",
+      "license_evidence": "https://github.com/Rippy1911/open-recipe-corpus/blob/main/LICENSE-DATA.md",
+      "declared_license": "CC-BY-SA-4.0",
+      "source_revision": "manifest corpus_revision 49cc6a5; downloaded main content hash recorded separately",
+      "metadata_sha256": "98f65ffb6b9beff835014e4be4daf55a79d9e316fd8ebf2d995ebf8e7c638d96",
+      "inspected_records": 3013,
+      "strict_prefilter_candidates": 7,
+      "chinese_strict_candidates": 0,
+      "review_status": "Source-derived review data retained under CC BY-SA 4.0 with per-record attribution/change marking; application eligibility not approved"
+    },
+    {
+      "url": "https://copperapp.app/data/",
+      "declared_license": "CC-BY-4.0 for downloadable data",
+      "review_status": "summary download lacks ingredient amounts and full methods; full-page reuse terms and complete record semantics not established"
+    },
+    {
+      "url": "https://github.com/AdamBouhmad/open-recipe-archive",
+      "review_status": "public-domain claim and index inspected only; no complete English metric corpus verified"
+    }
+  ],
+  "review_batch": {
+    "id": "corpus-review-01",
+    "path": "data/recipes/proposed-adaptations.json",
+    "sha256": "1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32",
+    "candidate_count": 45,
+    "chinese_candidates": 6,
+    "western_candidates": 39,
+    "eligible_count": 45,
+    "approval": "explicit team chat approval",
+    "approved_at": "2026-12-08T23:10:43Z"
+  }
+}

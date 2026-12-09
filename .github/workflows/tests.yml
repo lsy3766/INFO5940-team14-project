@@ -1,0 +1,20 @@
+name: Offline examples and properties
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements-dev.txt
+      - name: Reproducible examples, integration and shrinking-enabled properties
+        env:
+          HYPOTHESIS_PROFILE: ci
+        run: |
+          echo 'Hypothesis seed=594014; shrinking enabled; failure reproduction blobs enabled'
+          python -m pytest --hypothesis-seed=594014
+      - name: Verify real approved corpus
+        run: python -m scripts.validate_corpus

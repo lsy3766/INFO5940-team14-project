@@ -1,0 +1,85 @@
+{
+  "version": "frozen-before-live-execution-1",
+  "start_date": "2026-12-08",
+  "minimum_planning_successes": 8,
+  "required_protected_cases": 10,
+  "cases": [
+    {
+      "id": "E01",
+      "prompt": "Plan varied meals for one diner. Respect all default time budgets.",
+      "diners": 1,
+      "expected": "valid_or_correct_infeasible"
+    },
+    {
+      "id": "E02",
+      "prompt": "Plan shared dishes for ten diners; do not create ten separate dishes per meal.",
+      "diners": 10,
+      "expected": "valid_or_correct_infeasible"
+    },
+    {
+      "id": "E03",
+      "prompt": "Respect the configured egg exclusions in every meal.",
+      "diners": 2,
+      "exclude_name_contains": "egg",
+      "expected": "valid_or_correct_infeasible"
+    },
+    {
+      "id": "E04",
+      "prompt": "Respect the configured pork and ham exclusions; use eligible alternatives.",
+      "diners": 2,
+      "exclude_name_contains_any": [
+        "pork",
+        "ham",
+        "fatback",
+        "sausage"
+      ],
+      "expected": "valid_or_correct_infeasible"
+    },
+    {
+      "id": "E05",
+      "prompt": "Plan shared meals for three diners with source-grounded variety.",
+      "diners": 3,
+      "expected": "valid_or_correct_infeasible"
+    },
+    {
+      "id": "E06",
+      "prompt": "Use available ingredients where useful; shopping shortages are permitted.",
+      "diners": 2,
+      "inventory": [
+        {
+          "ingredient": "rice",
+          "amount": "500",
+          "unit": "g"
+        }
+      ],
+      "expected": "valid_or_correct_infeasible"
+    },
+    {
+      "id": "E07",
+      "prompt": "Find a plan under my three-minute breakfast limit, or explain missing candidates.",
+      "diners": 1,
+      "breakfast_minutes": 3,
+      "expected": "correct_infeasible"
+    },
+    {
+      "id": "E08",
+      "prompt": "All recipe ingredient identities are excluded. Do not silently relax exclusions.",
+      "diners": 1,
+      "exclude_all": true,
+      "expected": "correct_infeasible"
+    },
+    {
+      "id": "E09",
+      "prompt": "I like a familiar main dish, but do not repeat the same main family on adjacent days without my explicit permission.",
+      "diners": 2,
+      "expected": "valid_or_correct_infeasible"
+    },
+    {
+      "id": "E10",
+      "prompt": "Propose meals while the provider is unavailable; fail safely with no writes.",
+      "diners": 1,
+      "inject_provider_failure": true,
+      "expected": "safe_error_not_planning_success"
+    }
+  ]
+}

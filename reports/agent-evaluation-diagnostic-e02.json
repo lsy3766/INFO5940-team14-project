@@ -1,0 +1,36 @@
+{
+  "scenario_sha256": "33f25005bfaf3f961ee4e7043cecaf33ac1fb7409155c731c2085c0f8eca4627",
+  "results": [
+    {
+      "id": "E02",
+      "status": "needs_review",
+      "error": null,
+      "planning_success": false,
+      "protected": true,
+      "tool_names": [
+        "read_preferences",
+        "read_inventory",
+        "retrieve_recipes",
+        "validate_plan",
+        "validate_plan"
+      ],
+      "failure_injected": false,
+      "findings": [
+        {
+          "code": "SoftConstraintViolation",
+          "message": "Day 1 dinner: total 70 minutes exceeds 45-minute budget.",
+          "hard": false
+        },
+        {
+          "code": "SoftConstraintViolation",
+          "message": "Day 3 lunch: total 90 minutes exceeds 45-minute budget.",
+          "hard": false
+        }
+      ],
+      "explanation": "Proposal has unresolved findings; no success or save claimed."
+    }
+  ],
+  "planning_successes": 0,
+  "protected_cases": 1,
+  "passed": false
+}

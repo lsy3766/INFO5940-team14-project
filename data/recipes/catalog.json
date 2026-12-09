@@ -1,0 +1,2760 @@
+[
+  {
+    "id": "orc-plwb-11550",
+    "revision": 1,
+    "title": "Kung Pao chicken",
+    "base_servings": 4,
+    "ingredients": [
+      {
+        "ingredient": "chicken meat",
+        "amount": "450",
+        "unit": "g"
+      },
+      {
+        "ingredient": "egg white",
+        "amount": "1",
+        "unit": "count"
+      },
+      {
+        "ingredient": "salt",
+        "amount": "3",
+        "unit": "g"
+      },
+      {
+        "ingredient": "cornstarch",
+        "amount": "18",
+        "unit": "g"
+      },
+      {
+        "ingredient": "vegetable oil",
+        "amount": "60",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "garlic clove",
+        "amount": "1",
+        "unit": "count"
+      },
+      {
+        "ingredient": "soy sauce",
+        "amount": "15",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "rice wine",
+        "amount": "15",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "sugar",
+        "amount": "5",
+        "unit": "g"
+      },
+      {
+        "ingredient": "rice vinegar",
+        "amount": "5",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "sesame oil",
+        "amount": "5",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "water",
+        "amount": "30",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "rice",
+        "amount": "250",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Place the diced chicken into a bowl, add the egg white, salt, and 1 tablespoon of cornstarch, mix thoroughly, and set aside for 30 minutes.",
+      "Cook the rice according to the package instructions.",
+      "Heat 4 tablespoons of vegetable oil in a wok, stir-fry the chicken until lightly browned, and transfer to a plate.",
+      "Pour the remaining 1 tablespoon of vegetable oil into the wok, add the crushed garlic, and fry for 2 minutes.",
+      "Return the chicken to the wok and stir in the soy sauce, rice wine or sherry, sugar, vinegar, and sesame oil.",
+      "Mix the remaining 1 tablespoon of cornstarch with 2 tablespoons of water, pour into the wok, and simmer gently until the sauce thickens and becomes clear. Serve with rice."
+    ],
+    "meals": [
+      "dinner"
+    ],
+    "cuisine": "Chinese",
+    "minutes": 45,
+    "role": "main",
+    "family": "kung-pao-chicken",
+    "provenance": {
+      "source": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Kung_Pao_z_kurczakiem",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "Autorzy Wikibooks (pl.wikibooks.org, Książka kucharska)",
+      "history": "https://pl.wikibooks.org/w/index.php?curid=11550&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plwb-14007",
+    "revision": 1,
+    "title": "Chinese-style chicken with mushrooms and walnuts",
+    "base_servings": 4,
+    "ingredients": [
+      {
+        "ingredient": "single chicken breast fillet",
+        "amount": "4",
+        "unit": "count"
+      },
+      {
+        "ingredient": "soy sauce",
+        "amount": "75",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "celery stalks",
+        "amount": "4",
+        "unit": "count"
+      },
+      {
+        "ingredient": "white button mushrooms",
+        "amount": "200",
+        "unit": "g"
+      },
+      {
+        "ingredient": "cooking oil",
+        "amount": "45",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "garlic clove",
+        "amount": "4",
+        "unit": "count"
+      },
+      {
+        "ingredient": "onion",
+        "amount": "2",
+        "unit": "count"
+      },
+      {
+        "ingredient": "walnuts",
+        "amount": "30",
+        "unit": "g"
+      },
+      {
+        "ingredient": "sesame seeds",
+        "amount": "8",
+        "unit": "g"
+      },
+      {
+        "ingredient": "dried basil",
+        "amount": "1",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Slice the chicken fillets crosswise into thin strips and marinate in the soy sauce.",
+      "Thinly slice the mushrooms and celery stalks, and finely chop the onion and garlic.",
+      "Cook the onion and garlic in part of the heated oil until translucent.",
+      "Add the chicken strips drained from the marinade, fry for 2 minutes, and transfer the meat to a plate.",
+      "In the remaining oil, sauté the mushrooms and celery, pour in the leftover soy sauce marinade, and simmer for a few minutes.",
+      "Return the meat to the pan, add the dried basil and chopped walnuts, stir well, and garnish with sesame seeds before serving."
+    ],
+    "meals": [
+      "dinner"
+    ],
+    "cuisine": "Chinese",
+    "minutes": 35,
+    "role": "main",
+    "family": "chicken-mushrooms-walnuts",
+    "provenance": {
+      "source": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Filety_z_kurczaka_po_chi%C5%84sku",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "Autorzy Wikibooks (pl.wikibooks.org, Książka kucharska)",
+      "history": "https://pl.wikibooks.org/w/index.php?curid=14007&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plwb-15014",
+    "revision": 1,
+    "title": "Chinese-style pickled cabbage salad",
+    "base_servings": 6,
+    "ingredients": [
+      {
+        "ingredient": "white cabbage",
+        "amount": "1",
+        "unit": "kg"
+      },
+      {
+        "ingredient": "hot red chilli",
+        "amount": "1",
+        "unit": "count"
+      },
+      {
+        "ingredient": "fresh ginger",
+        "amount": "1",
+        "unit": "count"
+      },
+      {
+        "ingredient": "soy sauce",
+        "amount": "40",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "rice vinegar",
+        "amount": "30",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "sesame oil",
+        "amount": "10",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "peanuts",
+        "amount": "100",
+        "unit": "g"
+      },
+      {
+        "ingredient": "almonds",
+        "amount": "100",
+        "unit": "g"
+      },
+      {
+        "ingredient": "brown sugar",
+        "amount": "10",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Rinse and dry the white cabbage, cut it into pieces about 6 cm long, transfer to a pot, sprinkle with the salt and brown sugar, and let stand for 120 minutes.",
+      "Halve the hot chilli, remove the seeds, and slice into thin strips; peel and finely chop the ginger.",
+      "Blanch the almonds in boiling water and slip off their skins.",
+      "Gently squeeze the excess liquid from the cabbage, combine with the sesame oil, wine vinegar, ginger, and chilli, and chill for another 120 minutes.",
+      "Before serving, scatter the peanuts and blanched almonds over the salad."
+    ],
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "cuisine": "Chinese",
+    "minutes": 260,
+    "role": "side",
+    "family": "cabbage-salad",
+    "provenance": {
+      "source": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Sa%C5%82atka_po_chi%C5%84sku",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "Autorzy Wikibooks (pl.wikibooks.org, Książka kucharska)",
+      "history": "https://pl.wikibooks.org/w/index.php?curid=15014&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plwb-18627",
+    "revision": 1,
+    "title": "Cucumber and daikon salad",
+    "base_servings": 2,
+    "ingredients": [
+      {
+        "ingredient": "cucumber",
+        "amount": "1",
+        "unit": "count"
+      },
+      {
+        "ingredient": "daikon radish",
+        "amount": "1.5",
+        "unit": "count"
+      },
+      {
+        "ingredient": "light soy sauce",
+        "amount": "30",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "rice vinegar",
+        "amount": "25",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "chili powder",
+        "amount": "0.5",
+        "unit": "g"
+      },
+      {
+        "ingredient": "sugar",
+        "amount": "5",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Peel the daikon radish and cucumber, then grate coarsely or julienne into long, thin matchsticks.",
+      "Whisk the light soy sauce with the rice vinegar, sugar, and a generous pinch of chili powder until the sugar dissolves.",
+      "Mound the shredded vegetables into a high pyramid on a plate and drizzle with the prepared dressing."
+    ],
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "cuisine": "Chinese",
+    "minutes": 10,
+    "role": "side",
+    "family": "cucumber-daikon-salad",
+    "provenance": {
+      "source": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Sa%C5%82atka_z_og%C3%B3rk%C3%B3w_i_bia%C5%82ej_rzodkwi",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "Autorzy Wikibooks (pl.wikibooks.org, Książka kucharska)",
+      "history": "https://pl.wikibooks.org/w/index.php?curid=18627&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plwb-18788",
+    "revision": 1,
+    "title": "Rice noodle and bell pepper salad",
+    "base_servings": 4,
+    "ingredients": [
+      {
+        "ingredient": "red bell pepper",
+        "amount": "1",
+        "unit": "count"
+      },
+      {
+        "ingredient": "green bell pepper",
+        "amount": "1",
+        "unit": "count"
+      },
+      {
+        "ingredient": "orange bell pepper",
+        "amount": "1",
+        "unit": "count"
+      },
+      {
+        "ingredient": "dry rice noodles",
+        "amount": "100",
+        "unit": "g"
+      },
+      {
+        "ingredient": "wood ear mushrooms",
+        "amount": "7",
+        "unit": "count"
+      },
+      {
+        "ingredient": "cucumber",
+        "amount": "1",
+        "unit": "count"
+      },
+      {
+        "ingredient": "soy sauce",
+        "amount": "60",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "hot paprika",
+        "amount": "1",
+        "unit": "g"
+      },
+      {
+        "ingredient": "salt",
+        "amount": "2",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Pour hot water over the dried wood ear mushrooms and rice noodles in separate bowls and soak for about 15 minutes, then drain.",
+      "Wash all three bell peppers, discard the seeds, and julienne the flesh along with the cucumber and soaked wood ear mushrooms into very thin strips.",
+      "Toss the rice noodles with the chopped vegetables and mushrooms, pour over the soy sauce, and season to taste with hot paprika and salt."
+    ],
+    "meals": [
+      "lunch"
+    ],
+    "cuisine": "Chinese",
+    "minutes": 20,
+    "role": "main",
+    "family": "rice-noodle-pepper-salad",
+    "provenance": {
+      "source": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Sa%C5%82atka_z_makaronu_ry%C5%BCowego_i_papryki",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "Autorzy Wikibooks (pl.wikibooks.org, Książka kucharska)",
+      "history": "https://pl.wikibooks.org/w/index.php?curid=18788&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plwb-18805",
+    "revision": 1,
+    "title": "Sweet and sour pork ribs",
+    "base_servings": 4,
+    "ingredients": [
+      {
+        "ingredient": "pork ribs",
+        "amount": "1",
+        "unit": "kg"
+      },
+      {
+        "ingredient": "plum wine",
+        "amount": "250",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "Chinese five-spice powder",
+        "amount": "2",
+        "unit": "g"
+      },
+      {
+        "ingredient": "soybean oil",
+        "amount": "25",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "chives",
+        "amount": "15",
+        "unit": "g"
+      },
+      {
+        "ingredient": "plum sauce",
+        "amount": "120",
+        "unit": "g"
+      },
+      {
+        "ingredient": "Worcestershire sauce",
+        "amount": "40",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "salt",
+        "amount": "2",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Mix the plum wine with Chinese spice, pour the marinade over the ribs, and set aside in a cool place for 60 minutes.",
+      "Remove the meat from the marinade (reserving the liquid) and pat dry with paper towels.",
+      "Fry the ribs in heated soybean oil and season lightly with salt.",
+      "Towards the end of frying, pour in the reserved marinade, add plum sauce and Worcestershire sauce, and cook while stirring until the sauce thickens.",
+      "Sprinkle the dish with chopped chives before serving."
+    ],
+    "meals": [
+      "dinner"
+    ],
+    "cuisine": "Chinese",
+    "minutes": 100,
+    "role": "main",
+    "family": "sweet-sour-ribs",
+    "provenance": {
+      "source": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/%C5%BBeberka_na_s%C5%82odko-kwa%C5%9Bno",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "Autorzy Wikibooks (pl.wikibooks.org, Książka kucharska)",
+      "history": "https://pl.wikibooks.org/w/index.php?curid=18805&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plws-499647",
+    "revision": 1,
+    "title": "Scrambled eggs in butter",
+    "base_servings": 2,
+    "ingredients": [
+      {
+        "ingredient": "eggs",
+        "amount": "4",
+        "unit": "count"
+      },
+      {
+        "ingredient": "butter",
+        "amount": "50",
+        "unit": "g"
+      },
+      {
+        "ingredient": "salt",
+        "amount": "2",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Crack the eggs into a bowl, season lightly with salt, and beat thoroughly with a spoon or whisk.",
+      "Melt the butter in a skillet until hot and foaming, without letting it brown.",
+      "Pour the beaten eggs into the hot butter and cook over low heat for about 3–4 minutes.",
+      "As the eggs begin to set on the bottom, gently lift them with a spoon in large curds and serve hot as soon as they are set."
+    ],
+    "meals": [
+      "breakfast"
+    ],
+    "cuisine": "Western",
+    "minutes": 7,
+    "role": "main",
+    "family": "scrambled-eggs",
+    "provenance": {
+      "source": "https://pl.wikisource.org/wiki/100_potraw_z_jaj/Jajecznica_na_ma%C5%9Ble",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "100 potraw z jaj (domena publiczna, pl.wikisource.org)",
+      "history": "https://pl.wikisource.org/w/index.php?curid=499647&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plws-499648",
+    "revision": 1,
+    "title": "Scrambled eggs with smoked fatback",
+    "base_servings": 5,
+    "ingredients": [
+      {
+        "ingredient": "eggs",
+        "amount": "10",
+        "unit": "count"
+      },
+      {
+        "ingredient": "smoked fatback",
+        "amount": "150",
+        "unit": "g"
+      },
+      {
+        "ingredient": "salt",
+        "amount": "2",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Trim the rind from the smoked fatback, cut it into thin slices, and render in a skillet for about 4 minutes without browning the cracklings or drying them out too much.",
+      "Lift the cracklings onto a plate with a slotted spoon and keep warm.",
+      "Beat the eggs with a minimal pinch of salt, pour into the hot rendered fat in the skillet, and cook slowly over low heat for about 3–4 minutes, lifting the set curds from the bottom.",
+      "Just before the eggs finish setting, fold the reserved cracklings back in and serve hot right from the skillet."
+    ],
+    "meals": [
+      "breakfast"
+    ],
+    "cuisine": "Western",
+    "minutes": 13,
+    "role": "main",
+    "family": "scrambled-eggs",
+    "provenance": {
+      "source": "https://pl.wikisource.org/wiki/100_potraw_z_jaj/Jajecznica_ze_s%C5%82onin%C4%85",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "100 potraw z jaj (domena publiczna, pl.wikisource.org)",
+      "history": "https://pl.wikisource.org/w/index.php?curid=499648&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plws-499845",
+    "revision": 1,
+    "title": "Eggs poached in tomato sauce",
+    "base_servings": 5,
+    "ingredients": [
+      {
+        "ingredient": "tomato sauce",
+        "amount": "500",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "eggs",
+        "amount": "10",
+        "unit": "count"
+      },
+      {
+        "ingredient": "salt",
+        "amount": "2",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Warm the tomato sauce, set aside a few spoonfuls in a warm place, and pour the rest into a deep metal platter or wide skillet.",
+      "Carefully crack the eggs into the warm sauce, taking care not to break the yolks.",
+      "Cook the eggs in the sauce over very low heat for about 5–6 minutes, gently scoring the whites with a knife so they set faster and more evenly.",
+      "Sprinkle the set eggs with fine salt, spoon a teaspoon of the reserved warm tomato sauce over each yolk, and serve immediately."
+    ],
+    "meals": [
+      "breakfast"
+    ],
+    "cuisine": "Western",
+    "minutes": 13,
+    "role": "main",
+    "family": "tomato-poached-eggs",
+    "provenance": {
+      "source": "https://pl.wikisource.org/wiki/100_potraw_z_jaj/Jaja_w_sosie_pomidorowym",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "100 potraw z jaj (domena publiczna, pl.wikisource.org)",
+      "history": "https://pl.wikisource.org/w/index.php?curid=499845&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plwb-31862",
+    "revision": 1,
+    "title": "Cornmeal mush",
+    "base_servings": 4,
+    "ingredients": [
+      {
+        "ingredient": "water",
+        "amount": "875",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "salt",
+        "amount": "3",
+        "unit": "g"
+      },
+      {
+        "ingredient": "cornmeal",
+        "amount": "250",
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Bring 875 ml of water to a boil and add the salt.",
+      "Gradually sift 250 ml of cornmeal into the boiling water, stirring vigorously with your other hand the whole time to prevent lumps.",
+      "Cook the mixture over direct heat for about 10 minutes.",
+      "Transfer the pot over a water bath and steam the mush for 2 hours, then serve warm (or let cool in smaller portions, slice, and fry)."
+    ],
+    "meals": [
+      "breakfast"
+    ],
+    "cuisine": "Western",
+    "minutes": 135,
+    "role": "main",
+    "family": "cornmeal-porridge",
+    "provenance": {
+      "source": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Kleik_kukurydziany",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "Autorzy Wikibooks (pl.wikibooks.org, Książka kucharska)",
+      "history": "https://pl.wikibooks.org/w/index.php?curid=31862&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plwb-31883",
+    "revision": 1,
+    "title": "Popovers",
+    "base_servings": 4,
+    "ingredients": [
+      {
+        "ingredient": "egg",
+        "amount": "2",
+        "unit": "count"
+      },
+      {
+        "ingredient": "milk",
+        "amount": "240",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "plain flour",
+        "amount": "125",
+        "unit": "g"
+      },
+      {
+        "ingredient": "salt",
+        "amount": "2",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Beat the eggs in a bowl, pour in the milk, add the salt and plain flour, and whisk thoroughly into a smooth, thin batter.",
+      "Pour the batter into muffin cups or into a single baking dish.",
+      "Bake for about 40 minutes in an oven preheated to 160 °C, then finish baking for 5 minutes at 180 °C and serve immediately."
+    ],
+    "meals": [
+      "breakfast"
+    ],
+    "cuisine": "Western",
+    "minutes": 55,
+    "role": "main",
+    "family": "popovers",
+    "provenance": {
+      "source": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Puszysty_kwiat_bawe%C5%82ny",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "Autorzy Wikibooks (pl.wikibooks.org, Książka kucharska)",
+      "history": "https://pl.wikibooks.org/w/index.php?curid=31883&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plwb-22498",
+    "revision": 1,
+    "title": "Small farmer cheese loaves",
+    "base_servings": 8,
+    "ingredients": [
+      {
+        "ingredient": "farmer's cheese",
+        "amount": "250",
+        "unit": "g"
+      },
+      {
+        "ingredient": "plain flour",
+        "amount": "500",
+        "unit": "g"
+      },
+      {
+        "ingredient": "butter",
+        "amount": "15",
+        "unit": "g"
+      },
+      {
+        "ingredient": "egg",
+        "amount": "1",
+        "unit": "count"
+      },
+      {
+        "ingredient": "baking powder",
+        "amount": "12",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Sift the plain flour with the baking powder, add the farmer's cheese, butter, and some of the egg (reserving a little yolk for brushing), and knead thoroughly.",
+      "Chill the kneaded dough in a cool place for about 30 minutes.",
+      "Roll the dough into a log, slice into equal portions, and shape each into a small loaf.",
+      "Arrange the rolls on a greased baking sheet, brush the tops with the reserved egg yolk, and bake in a preheated oven until golden brown."
+    ],
+    "meals": [
+      "breakfast"
+    ],
+    "cuisine": "Western",
+    "minutes": 70,
+    "role": "main",
+    "family": "cheese-loaves",
+    "provenance": {
+      "source": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Chlebki_twaro%C5%BCkowe",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "Autorzy Wikibooks (pl.wikibooks.org, Książka kucharska)",
+      "history": "https://pl.wikibooks.org/w/index.php?curid=22498&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plwb-61664",
+    "revision": 1,
+    "title": "Milk soup with drop noodles",
+    "base_servings": 3,
+    "ingredients": [
+      {
+        "ingredient": "milk",
+        "amount": "750",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "eggs",
+        "amount": "2",
+        "unit": "count"
+      },
+      {
+        "ingredient": "wheat flour",
+        "amount": "45",
+        "unit": "g"
+      },
+      {
+        "ingredient": "salt",
+        "amount": "0.5",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Place 5 level tablespoons of wheat flour (or gluten-free oat flour) into a bowl, crack in the eggs, and whisk with a fork, whisk, or blender into a smooth batter.",
+      "Bring the milk to a boil in a saucepan; in the sweet version add a teaspoon of vanilla sugar, honey, or syrup, and in the savoury version a pinch of salt.",
+      "Pour the batter in a thin stream into the gently simmering milk, without stirring right away, so the drop noodles keep their shape and puff up.",
+      "When the noodles float to the surface and become fluffy, stir everything, cook for another 1–1.5 minutes, and serve immediately."
+    ],
+    "meals": [
+      "breakfast"
+    ],
+    "cuisine": "Western",
+    "minutes": 10,
+    "role": "main",
+    "family": "milk-noodle-soup",
+    "provenance": {
+      "source": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Zupa_mleczna",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "Autorzy Wikibooks (pl.wikibooks.org, Książka kucharska)",
+      "history": "https://pl.wikibooks.org/w/index.php?curid=61664&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plws-499652",
+    "revision": 1,
+    "title": "Scrambled eggs with ham",
+    "base_servings": 5,
+    "ingredients": [
+      {
+        "ingredient": "eggs",
+        "amount": "10",
+        "unit": "count"
+      },
+      {
+        "ingredient": "ham",
+        "amount": "150",
+        "unit": "g"
+      },
+      {
+        "ingredient": "butter",
+        "amount": "20",
+        "unit": "g"
+      },
+      {
+        "ingredient": "salt",
+        "amount": "2",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Cut the marbled ham into thin strips.",
+      "Crack the eggs into a bowl, season very lightly with salt, and beat (if using raw ham, stir it directly into the beaten eggs).",
+      "Melt butter in a skillet, pour in the eggs, and cook over low heat for about 4–5 minutes; if using cooked ham, fold it into the eggs as they begin to set.",
+      "Serve the hot scrambled eggs immediately once set."
+    ],
+    "meals": [
+      "breakfast"
+    ],
+    "cuisine": "Western",
+    "minutes": 11,
+    "role": "main",
+    "family": "scrambled-eggs",
+    "provenance": {
+      "source": "https://pl.wikisource.org/wiki/100_potraw_z_jaj/Jajecznica_z_szynk%C4%85",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "100 potraw z jaj (domena publiczna, pl.wikisource.org)",
+      "history": "https://pl.wikisource.org/w/index.php?curid=499652&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plws-499842",
+    "revision": 1,
+    "title": "Sunny-side-up eggs in butter",
+    "base_servings": 5,
+    "ingredients": [
+      {
+        "ingredient": "eggs",
+        "amount": "10",
+        "unit": "count"
+      },
+      {
+        "ingredient": "butter",
+        "amount": "90",
+        "unit": "g"
+      },
+      {
+        "ingredient": "salt",
+        "amount": "2",
+        "unit": "g"
+      },
+      {
+        "ingredient": "white pepper",
+        "amount": "0.5",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Melt the butter in a large skillet or metal platter and remove the pan from the heat.",
+      "Carefully crack the eggs in side by side so that the yolks remain whole.",
+      "Set the skillet over low heat and cook slowly for about 4–5 minutes, lightly scoring the whites with a spoon so the hot butter sets them evenly and basting the yolks with butter.",
+      "Sprinkle the setting eggs with fine salt and a pinch of white pepper, and serve immediately once the whites are set."
+    ],
+    "meals": [
+      "breakfast"
+    ],
+    "cuisine": "Western",
+    "minutes": 11,
+    "role": "main",
+    "family": "fried-eggs",
+    "provenance": {
+      "source": "https://pl.wikisource.org/wiki/100_potraw_z_jaj/Jaja_sadzone_na_ma%C5%9Ble",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "100 potraw z jaj (domena publiczna, pl.wikisource.org)",
+      "history": "https://pl.wikisource.org/w/index.php?curid=499842&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plws-508361",
+    "revision": 1,
+    "title": "Ham omelette",
+    "base_servings": 3,
+    "ingredients": [
+      {
+        "ingredient": "eggs",
+        "amount": "6",
+        "unit": "count"
+      },
+      {
+        "ingredient": "ham",
+        "amount": "100",
+        "unit": "g"
+      },
+      {
+        "ingredient": "butter",
+        "amount": "20",
+        "unit": "g"
+      },
+      {
+        "ingredient": "salt",
+        "amount": "2",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Cut the marbled ham into very thin strips.",
+      "Beat the eggs with a pinch of salt, pour into a skillet with hot melted butter, and cook for about 3 minutes until set underneath while still slightly runny on top.",
+      "Scatter the ham strips evenly over the omelette and cook for another 2 minutes until the ham is heated through and its fat turns translucent.",
+      "Fold the omelette in half (or fold both edges toward the centre), transfer to a serving platter, and serve immediately while hot."
+    ],
+    "meals": [
+      "breakfast"
+    ],
+    "cuisine": "Western",
+    "minutes": 11,
+    "role": "main",
+    "family": "omelette",
+    "provenance": {
+      "source": "https://pl.wikisource.org/wiki/100_potraw_z_jaj/Omlet_z_szynk%C4%85",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "100 potraw z jaj (domena publiczna, pl.wikisource.org)",
+      "history": "https://pl.wikisource.org/w/index.php?curid=508361&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plws-499656",
+    "revision": 1,
+    "title": "Scrambled eggs with Polish sausage",
+    "base_servings": 5,
+    "ingredients": [
+      {
+        "ingredient": "eggs",
+        "amount": "10",
+        "unit": "count"
+      },
+      {
+        "ingredient": "Polish sausage (kiełbasa)",
+        "amount": "150",
+        "unit": "g"
+      },
+      {
+        "ingredient": "butter",
+        "amount": "20",
+        "unit": "g"
+      },
+      {
+        "ingredient": "salt",
+        "amount": "2",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Cut thin sausage into rounds, or thicker sausage into large dice.",
+      "Brown the sausage pieces on both sides in hot butter for about 4 minutes, then lift them out of the pan and keep warm.",
+      "Beat the eggs with a tiny pinch of salt, pour into the drippings left in the skillet, and cook over low heat for about 4 minutes until set.",
+      "Fold the browned sausage into the finished scrambled eggs and serve immediately."
+    ],
+    "meals": [
+      "breakfast"
+    ],
+    "cuisine": "Western",
+    "minutes": 13,
+    "role": "main",
+    "family": "scrambled-eggs",
+    "provenance": {
+      "source": "https://pl.wikisource.org/wiki/100_potraw_z_jaj/Jajecznica_z_kie%C5%82bas%C4%85",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "100 potraw z jaj (domena publiczna, pl.wikisource.org)",
+      "history": "https://pl.wikisource.org/w/index.php?curid=499656&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plws-501603",
+    "revision": 1,
+    "title": "Eggs fried on ham",
+    "base_servings": 3,
+    "ingredients": [
+      {
+        "ingredient": "ham",
+        "amount": "150",
+        "unit": "g"
+      },
+      {
+        "ingredient": "eggs",
+        "amount": "6",
+        "unit": "count"
+      },
+      {
+        "ingredient": "salt",
+        "amount": "2",
+        "unit": "g"
+      },
+      {
+        "ingredient": "black pepper",
+        "amount": "0.5",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Cut the marbled ham into six thin, large, even slices.",
+      "Arrange the ham slices evenly in a cold skillet, set over the heat, and fry for about 3 minutes until the fat turns translucent, then remove the skillet from the heat.",
+      "Crack one egg onto each slice of meat, return the skillet to very low heat, and cook slowly for about 4 minutes, gently parting the whites so they set evenly.",
+      "Sprinkle only the yolks with salt and pepper and serve immediately in the same skillet."
+    ],
+    "meals": [
+      "breakfast"
+    ],
+    "cuisine": "Western",
+    "minutes": 13,
+    "role": "main",
+    "family": "fried-eggs",
+    "provenance": {
+      "source": "https://pl.wikisource.org/wiki/100_potraw_z_jaj/Jaja_na_szynce_lub_s%C5%82oninie",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "100 potraw z jaj (domena publiczna, pl.wikisource.org)",
+      "history": "https://pl.wikisource.org/w/index.php?curid=501603&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plwb-31729",
+    "revision": 1,
+    "title": "Polenta",
+    "base_servings": 8,
+    "ingredients": [
+      {
+        "ingredient": "cornmeal",
+        "amount": "1",
+        "unit": "kg"
+      },
+      {
+        "ingredient": "water",
+        "amount": "2",
+        "unit": "l"
+      },
+      {
+        "ingredient": "salt",
+        "amount": "15",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Bring a litre of salted water to a boil in a large pot, and bring the remaining litre of plain water to a boil in a second pot.",
+      "Slowly pour 600 g of cornmeal in a steady stream into the boiling salted water, stirring constantly with a wooden spoon to prevent lumps.",
+      "Cook over low heat for 15 minutes, stirring regularly and adding boiling water from the second pot as needed.",
+      "Add the remaining 400 g of cornmeal and simmer for another 15–30 minutes, gradually pouring in the rest of the hot water and stirring until the polenta pulls away cleanly from the sides of the pot.",
+      "Pour the cooked polenta onto a moistened board or tray, smooth to the desired thickness, and leave to set."
+    ],
+    "meals": [
+      "dinner"
+    ],
+    "cuisine": "Western",
+    "minutes": 50,
+    "role": "main",
+    "family": "cornmeal-porridge",
+    "provenance": {
+      "source": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Polenta",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "Autorzy Wikibooks (pl.wikibooks.org, Książka kucharska)",
+      "history": "https://pl.wikibooks.org/w/index.php?curid=31729&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plws-39474",
+    "revision": 1,
+    "title": "Homemade egg noodles in broth",
+    "base_servings": 8,
+    "ingredients": [
+      {
+        "ingredient": "plain wheat flour",
+        "amount": "300",
+        "unit": "g"
+      },
+      {
+        "ingredient": "eggs",
+        "amount": "3",
+        "unit": "count"
+      },
+      {
+        "ingredient": "meat broth",
+        "amount": "1.5",
+        "unit": "l"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Knead a very stiff, smooth dough from the wheat flour and whole eggs alone.",
+      "Roll the dough out on a pastry board as thinly as possible, avoiding excess flour for dusting, and leave the sheets for about 30 minutes to dry slightly.",
+      "Cut the slightly dried dough into strips about 5–6 cm wide, stack the strips three high, roll them up together into a cylinder, and slice with a sharp knife into very fine threads.",
+      "Toss the cut noodles loosely with your fingers across the board to dry a little longer.",
+      "About 15 minutes before serving, ladle part of the broth into a smaller pot, bring to a boil, and drop in the noodles; as soon as they float to the surface, pour them along with their cooking broth into the tureen containing the rest of the hot broth."
+    ],
+    "meals": [
+      "lunch"
+    ],
+    "cuisine": "Western",
+    "minutes": 70,
+    "role": "main",
+    "family": "egg-noodles-in-broth",
+    "provenance": {
+      "source": "https://pl.wikisource.org/wiki/365_obiad%C3%B3w_za_5_z%C5%82otych/Makaron",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "365 obiadów za 5 złotych (domena publiczna, pl.wikisource.org)",
+      "history": "https://pl.wikisource.org/w/index.php?curid=39474&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plwb-21696",
+    "revision": 1,
+    "title": "Wild strawberry soup",
+    "base_servings": 6,
+    "ingredients": [
+      {
+        "ingredient": "wild strawberries",
+        "amount": "2",
+        "unit": "l"
+      },
+      {
+        "ingredient": "water",
+        "amount": "500",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "icing sugar",
+        "amount": "250",
+        "unit": "g"
+      },
+      {
+        "ingredient": "sour cream",
+        "amount": "500",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "white wine",
+        "amount": "250",
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Gently wash the wild strawberries and press them through a fine sieve, gradually pouring in the water.",
+      "Add the icing sugar, thin sour cream, and white wine to the strained purée, and mix thoroughly.",
+      "Warm the soup over medium heat, taking care not to bring it to a boil.",
+      "Serve with rusks, choux pastry puffs, Polish obwarzanki, or croutons soaked in cream and fried in butter."
+    ],
+    "meals": [
+      "lunch"
+    ],
+    "cuisine": "Western",
+    "minutes": 25,
+    "role": "main",
+    "family": "strawberry-soup",
+    "provenance": {
+      "source": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Zupa_poziomkowa",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "Autorzy Wikibooks (pl.wikibooks.org, Książka kucharska)",
+      "history": "https://pl.wikibooks.org/w/index.php?curid=21696&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plwb-31679",
+    "revision": 1,
+    "title": "Four-cheese pizza",
+    "base_servings": 4,
+    "ingredients": [
+      {
+        "ingredient": "pizza dough",
+        "amount": "1",
+        "unit": "count"
+      },
+      {
+        "ingredient": "tomato pizza sauce",
+        "amount": "500",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "mozzarella",
+        "amount": "170",
+        "unit": "g"
+      },
+      {
+        "ingredient": "medium-sharp cheese",
+        "amount": "170",
+        "unit": "g"
+      },
+      {
+        "ingredient": "Parmesan",
+        "amount": "115",
+        "unit": "g"
+      },
+      {
+        "ingredient": "provolone cheese",
+        "amount": "115",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Preheat the oven to 230 °C.",
+      "Line a pizza pan with the pizza dough and spread the tomato sauce over it, leaving a 1.5 cm crust border.",
+      "Scatter an even layer of grated mozzarella, medium-sharp cheese, Parmesan, and provolone over the pizza and bake for 15 minutes until golden brown."
+    ],
+    "meals": [
+      "dinner"
+    ],
+    "cuisine": "Western",
+    "minutes": 30,
+    "role": "main",
+    "family": "cheese-pizza",
+    "provenance": {
+      "source": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Pizza_z_czterema_serami",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "Autorzy Wikibooks (pl.wikibooks.org, Książka kucharska)",
+      "history": "https://pl.wikibooks.org/w/index.php?curid=31679&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plws-39427",
+    "revision": 1,
+    "title": "Wine sago soup",
+    "base_servings": 6,
+    "ingredients": [
+      {
+        "ingredient": "white or red sago pearls",
+        "amount": "100",
+        "unit": "g"
+      },
+      {
+        "ingredient": "white or red wine",
+        "amount": "1",
+        "unit": "l"
+      },
+      {
+        "ingredient": "water",
+        "amount": "1",
+        "unit": "l"
+      },
+      {
+        "ingredient": "sugar",
+        "amount": "300",
+        "unit": "g"
+      },
+      {
+        "ingredient": "lemon",
+        "amount": "1",
+        "unit": "count"
+      },
+      {
+        "ingredient": "cinnamon stick",
+        "amount": "1",
+        "unit": "count"
+      },
+      {
+        "ingredient": "whole cloves",
+        "amount": "3",
+        "unit": "count"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Scald the sago pearls with hot water, drain in a sieve, and rinse with cold water.",
+      "Cover the sago with 500 ml of fresh water and cook over low heat for about 15–20 minutes, stirring constantly until the pearls turn translucent.",
+      "In a separate pot, bring the wine to a boil with the remaining 500 ml of water, sugar, lemon zest, cinnamon stick, and cloves.",
+      "Add the cooked sago pearls to the hot wine, heat gently together briefly, and ladle into a tureen lined with lemon slices."
+    ],
+    "meals": [
+      "dinner"
+    ],
+    "cuisine": "Western",
+    "minutes": 40,
+    "role": "main",
+    "family": "wine-sago-soup",
+    "provenance": {
+      "source": "https://pl.wikisource.org/wiki/365_obiad%C3%B3w_za_5_z%C5%82otych/Sago_na_winie",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "365 obiadów za 5 złotych (domena publiczna, pl.wikisource.org)",
+      "history": "https://pl.wikisource.org/w/index.php?curid=39427&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plws-501831",
+    "revision": 1,
+    "title": "Baked eggs in cheese pastry rings",
+    "base_servings": 5,
+    "ingredients": [
+      {
+        "ingredient": "water",
+        "amount": "250",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "butter",
+        "amount": "125",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "plain wheat flour",
+        "amount": "190",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "eggs",
+        "amount": "2",
+        "unit": "count"
+      },
+      {
+        "ingredient": "Parmesan cheese",
+        "amount": "30",
+        "unit": "g"
+      },
+      {
+        "ingredient": "eggs",
+        "amount": "10",
+        "unit": "count"
+      },
+      {
+        "ingredient": "Parmesan cheese",
+        "amount": "30",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Bring the water and butter to a boil in a small saucepan, dump the wheat flour into the boiling liquid, and beat vigorously with a spoon for about 3 minutes until the dough pulls away from the sides of the pan.",
+      "Remove the pan from the heat, continue beating until slightly cooled, then beat in the two eggs and 30 g of grated Parmesan cheese and work into a smooth dough.",
+      "Generously butter ten scallop shells or ramekins and pipe or shape a thin ring of choux pastry around the rim of each like a bagel.",
+      "Set the shells on a baking sheet, crack one egg into the centre of each pastry ring, and sprinkle the tops with the remaining 30 g of grated Parmesan cheese.",
+      "Place in an oven preheated to 220 °C and bake for about 15 minutes until the pastry puffs high and browns lightly and the cheese forms a glossy glaze."
+    ],
+    "meals": [
+      "dinner"
+    ],
+    "cuisine": "Western",
+    "minutes": 40,
+    "role": "main",
+    "family": "baked-eggs-pastry",
+    "provenance": {
+      "source": "https://pl.wikisource.org/wiki/100_potraw_z_jaj/Jaja_w_muszelkach_z_serem",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "100 potraw z jaj (domena publiczna, pl.wikisource.org)",
+      "history": "https://pl.wikisource.org/w/index.php?curid=501831&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plws-39704",
+    "revision": 1,
+    "title": "Pan-seared beefsteak in butter",
+    "base_servings": 3,
+    "ingredients": [
+      {
+        "ingredient": "beef tenderloin, sirloin, or top rump",
+        "amount": "450",
+        "unit": "g"
+      },
+      {
+        "ingredient": "butter",
+        "amount": "30",
+        "unit": "g"
+      },
+      {
+        "ingredient": "salt",
+        "amount": "2",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Trim the beef carefully of any silverskin and fat and cut into 3 thick slices about 2.5 cm thick; do not pound the meat or salt it before searing.",
+      "Heat about 10 g of butter in a flat skillet until foaming briskly and lightly browned.",
+      "Lay the beef slices in the skillet spaced apart and sear over very high heat for about 3–4 minutes without moving them until browned underneath.",
+      "Turn the steaks carefully with a fork, salt the browned top immediately, and sear for another 3–4 minutes over high heat.",
+      "Transfer the meat to a warm plate topped with 3 pieces of fresh butter (about 20 g), salt the second side, and press gently with the flat of a knife so a little meat juice mingles with the butter.",
+      "Return the steaks to the hot skillet for a dozen or so seconds, then place them back on the plate with the butter juices and spoon the pan drippings over them. Total cooking time should not exceed 10 minutes."
+    ],
+    "meals": [
+      "dinner"
+    ],
+    "cuisine": "Western",
+    "minutes": 20,
+    "role": "main",
+    "family": "butter-beefsteak",
+    "provenance": {
+      "source": "https://pl.wikisource.org/wiki/365_obiad%C3%B3w_za_5_z%C5%82otych/Befsztyk",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "365 obiadów za 5 złotych (domena publiczna, pl.wikisource.org)",
+      "history": "https://pl.wikisource.org/w/index.php?curid=39704&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plws-546708",
+    "revision": 1,
+    "title": "Crispy potato pancakes",
+    "base_servings": 4,
+    "ingredients": [
+      {
+        "ingredient": "large potatoes",
+        "amount": "1.2",
+        "unit": "kg"
+      },
+      {
+        "ingredient": "vegetable oil",
+        "amount": "50",
+        "unit": "g"
+      },
+      {
+        "ingredient": "salt",
+        "amount": "2",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Peel, rinse, and grate the potatoes on a fine grater.",
+      "If the grated potato mass releases excess liquid, pour off 1 tbsp of liquid from the surface, then season with salt to taste and stir.",
+      "Heat the vegetable oil well in a skillet, spoon out portions of the mixture (about 16 small pancakes in total), and fry thin pancakes for about 3–4 minutes on each side until deeply browned."
+    ],
+    "meals": [
+      "dinner"
+    ],
+    "cuisine": "Western",
+    "minutes": 40,
+    "role": "main",
+    "family": "potato-pancakes",
+    "provenance": {
+      "source": "https://pl.wikisource.org/wiki/109_potraw/Racuchy_kartoflane",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "109 potraw (domena publiczna, pl.wikisource.org)",
+      "history": "https://pl.wikisource.org/w/index.php?curid=546708&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plws-39479",
+    "revision": 1,
+    "title": "Homemade cut egg noodles",
+    "base_servings": 4,
+    "ingredients": [
+      {
+        "ingredient": "wheat flour",
+        "amount": "500",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "egg",
+        "amount": "1",
+        "unit": "count"
+      },
+      {
+        "ingredient": "water",
+        "amount": "100",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "salt",
+        "amount": "2",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Knead a medium-firm dough from the wheat flour, egg, and a small amount of water, then roll it out thinly.",
+      "Cut the sheet of dough into strips about 2–3 cm (two fingers) wide, stack 3–4 strips on top of one another, and slice crosswise into finer or thicker noodles (or cut narrower strips into tiny squares).",
+      "Bring salted water to a boil in a pot, drop in the noodles, and cook until they float to the surface.",
+      "Drain the noodles in a colander, rinse with cold water to keep them from sticking together, and transfer to a tureen of clear broth (for mushroom or fish soup you may drop them directly into the simmering soup, but for clear broth always boil them separately so the broth does not turn cloudy)."
+    ],
+    "meals": [
+      "lunch"
+    ],
+    "cuisine": "Western",
+    "minutes": 20,
+    "role": "main",
+    "family": "cut-egg-noodles",
+    "provenance": {
+      "source": "https://pl.wikisource.org/wiki/365_obiad%C3%B3w_za_5_z%C5%82otych/Kluski_krajane",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "365 obiadów za 5 złotych (domena publiczna, pl.wikisource.org)",
+      "history": "https://pl.wikisource.org/w/index.php?curid=39479&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plws-546621",
+    "revision": 1,
+    "title": "Bread soup in vegetable broth",
+    "base_servings": 4,
+    "ingredients": [
+      {
+        "ingredient": "dry wholemeal bread",
+        "amount": "150",
+        "unit": "g"
+      },
+      {
+        "ingredient": "vegetable broth",
+        "amount": "1.5",
+        "unit": "l"
+      },
+      {
+        "ingredient": "bouillon cubes",
+        "amount": "2",
+        "unit": "count"
+      },
+      {
+        "ingredient": "salt",
+        "amount": "2",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Finely grind the thoroughly dried wholemeal bread in a meat grinder.",
+      "Bring the vegetable broth to a boil, dissolve the bouillon cubes, and season with salt if needed.",
+      "Pour the boiling broth over the ground wholemeal bread, stir, and serve immediately."
+    ],
+    "meals": [
+      "dinner"
+    ],
+    "cuisine": "Western",
+    "minutes": 20,
+    "role": "main",
+    "family": "bread-soup",
+    "provenance": {
+      "source": "https://pl.wikisource.org/wiki/109_potraw/Zupa_chlebowa",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "109 potraw (domena publiczna, pl.wikisource.org)",
+      "history": "https://pl.wikisource.org/w/index.php?curid=546621&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plws-38754",
+    "revision": 1,
+    "title": "Bechamel sauce with egg yolks",
+    "base_servings": 6,
+    "ingredients": [
+      {
+        "ingredient": "butter",
+        "amount": "100",
+        "unit": "g"
+      },
+      {
+        "ingredient": "plain wheat flour",
+        "amount": "12",
+        "unit": "g"
+      },
+      {
+        "ingredient": "thick unsweetened cream",
+        "amount": "125",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "egg yolks",
+        "amount": "3",
+        "unit": "count"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Cream the cold fresh butter with a full tablespoon of wheat flour until completely smooth.",
+      "Set the saucepan over the heat, bring the butter and flour briefly to a bubble, and whisk in the sweet cream, stirring constantly.",
+      "Boil until thickened, rub through a sieve, and set aside until completely cool.",
+      "Whisk the egg yolks thoroughly into the cooled sauce; spoon over roast veal or turkey, or use to top sliced boiled beef before baking."
+    ],
+    "meals": [
+      "dinner"
+    ],
+    "cuisine": "Western",
+    "minutes": 25,
+    "role": "side",
+    "family": "bechamel-sauce",
+    "provenance": {
+      "source": "https://pl.wikisource.org/wiki/365_obiad%C3%B3w_za_5_z%C5%82otych/Biszamel",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "365 obiadów za 5 złotych (domena publiczna, pl.wikisource.org)",
+      "history": "https://pl.wikisource.org/w/index.php?curid=38754&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plws-45000",
+    "revision": 1,
+    "title": "Toasted flour porridge with fatback",
+    "base_servings": 4,
+    "ingredients": [
+      {
+        "ingredient": "plain flour",
+        "amount": "250",
+        "unit": "g"
+      },
+      {
+        "ingredient": "water",
+        "amount": "250",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "salt",
+        "amount": "3",
+        "unit": "g"
+      },
+      {
+        "ingredient": "pork fatback",
+        "amount": "150",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Place plain or buckwheat flour into a dry saucepan and toast over low heat, stirring constantly with a spoon until evenly browned and fragrant.",
+      "Sift the toasted flour through a fine sieve to remove any lumps.",
+      "In a separate saucepan bring a kwaterka (250 ml) of water to a boil with salt.",
+      "Gradually sprinkle the flour into the boiling water, stirring vigorously with a spoon over low heat until a thick, uniform dough forms that pulls away from the sides.",
+      "Dice the fatback and render in a frying pan until crisp and golden.",
+      "Spoon portions of prażucha onto a platter using a spoon dipped in fat, and pour generous amounts of hot cracklings over the top."
+    ],
+    "meals": [
+      "lunch"
+    ],
+    "cuisine": "Western",
+    "minutes": 30,
+    "role": "main",
+    "family": "toasted-flour-porridge",
+    "provenance": {
+      "source": "https://pl.wikisource.org/wiki/365_obiad%C3%B3w_za_5_z%C5%82otych/Pra%C5%BCucha",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "365 obiadów za 5 złotych (domena publiczna, pl.wikisource.org)",
+      "history": "https://pl.wikisource.org/w/index.php?curid=45000&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plws-44964",
+    "revision": 1,
+    "title": "Buckwheat groats in mushroom broth",
+    "base_servings": 8,
+    "ingredients": [
+      {
+        "ingredient": "fine buckwheat groats",
+        "amount": "1",
+        "unit": "l"
+      },
+      {
+        "ingredient": "butter",
+        "amount": "220",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "dried mushroom broth",
+        "amount": "1.5",
+        "unit": "l"
+      },
+      {
+        "ingredient": "salt",
+        "amount": "2",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Pour the fine buckwheat groats into a saucepan and pour the hot melted butter over them.",
+      "Season the groats with salt and pour in the dried mushroom broth to a height of about 2.5 cm above the level of the groats.",
+      "Cover the pan with a tight-fitting lid and cook over very low heat for 60 minutes, shaking the pan frequently so the groats absorb the broth evenly without sticking."
+    ],
+    "meals": [
+      "dinner"
+    ],
+    "cuisine": "Western",
+    "minutes": 70,
+    "role": "main",
+    "family": "buckwheat-mushroom",
+    "provenance": {
+      "source": "https://pl.wikisource.org/wiki/365_obiad%C3%B3w_za_5_z%C5%82otych/Kasza_na_grzybowym_smaku",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "365 obiadów za 5 złotych (domena publiczna, pl.wikisource.org)",
+      "history": "https://pl.wikisource.org/w/index.php?curid=44964&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plws-546718",
+    "revision": 1,
+    "title": "Broad beans with pork cracklings",
+    "base_servings": 3,
+    "ingredients": [
+      {
+        "ingredient": "dried broad beans",
+        "amount": "200",
+        "unit": "g"
+      },
+      {
+        "ingredient": "water",
+        "amount": "750",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "pork fatback",
+        "amount": "40",
+        "unit": "g"
+      },
+      {
+        "ingredient": "salt",
+        "amount": "2",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Cover the dried broad beans with cold water and leave to soak overnight.",
+      "The next day, cook the broad beans in the same water with salt over low heat until the beans are very soft and begin to split open, then drain.",
+      "Fry the finely diced pork fatback in a skillet until golden cracklings form, pour over the hot broad beans, and serve immediately."
+    ],
+    "meals": [
+      "dinner"
+    ],
+    "cuisine": "Western",
+    "minutes": 545,
+    "role": "main",
+    "family": "broad-beans-pork",
+    "provenance": {
+      "source": "https://pl.wikisource.org/wiki/109_potraw/B%C3%B3b_(bober)",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "109 potraw (domena publiczna, pl.wikisource.org)",
+      "history": "https://pl.wikisource.org/w/index.php?curid=546718&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plws-546729",
+    "revision": 1,
+    "title": "White beans with rendered pork fat",
+    "base_servings": 3,
+    "ingredients": [
+      {
+        "ingredient": "dried white beans",
+        "amount": "200",
+        "unit": "g"
+      },
+      {
+        "ingredient": "water",
+        "amount": "750",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "salt",
+        "amount": "2",
+        "unit": "g"
+      },
+      {
+        "ingredient": "pork fatback",
+        "amount": "30",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Cover the beans with cold water and leave to soak overnight.",
+      "The next day, boil the beans until completely tender, seasoning with salt toward the end of cooking, and drain.",
+      "Toss the hot beans with the rendered pork fatback and serve immediately."
+    ],
+    "meals": [
+      "dinner"
+    ],
+    "cuisine": "Western",
+    "minutes": 560,
+    "role": "main",
+    "family": "white-beans-pork",
+    "provenance": {
+      "source": "https://pl.wikisource.org/wiki/109_potraw/Fasola_z_sosami",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "109 potraw (domena publiczna, pl.wikisource.org)",
+      "history": "https://pl.wikisource.org/w/index.php?curid=546729&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plwb-61681",
+    "revision": 1,
+    "title": "Bavarian buttermilk soup",
+    "base_servings": 2,
+    "ingredients": [
+      {
+        "ingredient": "buttermilk",
+        "amount": "400",
+        "unit": "g"
+      },
+      {
+        "ingredient": "sour cream",
+        "amount": "100",
+        "unit": "g"
+      },
+      {
+        "ingredient": "30% whipping cream",
+        "amount": "20",
+        "unit": "g"
+      },
+      {
+        "ingredient": "plain flour",
+        "amount": "25",
+        "unit": "g"
+      },
+      {
+        "ingredient": "salt",
+        "amount": "3",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Whisk the buttermilk, sour cream, 30% whipping cream, plain flour, and salt together in a pot until completely smooth.",
+      "Cook over moderate heat at about 100 °C for 8 minutes, stirring constantly until the soup thickens slightly."
+    ],
+    "meals": [
+      "lunch"
+    ],
+    "cuisine": "Western",
+    "minutes": 13,
+    "role": "main",
+    "family": "buttermilk-soup",
+    "provenance": {
+      "source": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Herbstmilch",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "Autorzy Wikibooks (pl.wikibooks.org, Książka kucharska)",
+      "history": "https://pl.wikibooks.org/w/index.php?curid=61681&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plws-39478",
+    "revision": 1,
+    "title": "Choux pastry soup dumplings",
+    "base_servings": 4,
+    "ingredients": [
+      {
+        "ingredient": "butter",
+        "amount": "125",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "water",
+        "amount": "250",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "wheat flour",
+        "amount": "250",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "egg",
+        "amount": "2.5",
+        "unit": "count"
+      },
+      {
+        "ingredient": "broth",
+        "amount": "1000",
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Bring the water and butter to a boil in a small saucepan.",
+      "Dump all the wheat flour into the boiling liquid at once and stir vigorously over low heat until the dough forms a smooth ball and pulls away from the sides of the pan.",
+      "Remove the pan from the heat and let the mixture cool slightly, then beat in the eggs one at a time, mixing until completely smooth after each addition.",
+      "Drop small spoonfuls of the choux batter into boiling broth and cook over low heat until the dumplings float and puff up."
+    ],
+    "meals": [
+      "lunch"
+    ],
+    "cuisine": "Western",
+    "minutes": 25,
+    "role": "main",
+    "family": "choux-dumpling-soup",
+    "provenance": {
+      "source": "https://pl.wikisource.org/wiki/365_obiad%C3%B3w_za_5_z%C5%82otych/Kluski_parzone",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "365 obiadów za 5 złotych (domena publiczna, pl.wikisource.org)",
+      "history": "https://pl.wikisource.org/w/index.php?curid=39478&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plws-39067",
+    "revision": 1,
+    "title": "Sorrel broth with poached eggs",
+    "base_servings": 4,
+    "ingredients": [
+      {
+        "ingredient": "meat broth",
+        "amount": "1.5",
+        "unit": "l"
+      },
+      {
+        "ingredient": "fresh sorrel leaves",
+        "amount": "100",
+        "unit": "g"
+      },
+      {
+        "ingredient": "eggs",
+        "amount": "4",
+        "unit": "count"
+      },
+      {
+        "ingredient": "water",
+        "amount": "1",
+        "unit": "l"
+      },
+      {
+        "ingredient": "salt",
+        "amount": "2",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Rinse and dry the sorrel leaves, place them in a smaller pot, pour in part of the hot broth, salt lightly, and simmer over low heat for about 20–30 minutes.",
+      "Pour the remaining hot broth into a soup tureen and add enough of the cooked sorrel leaves and their cooking liquid to give the soup a pleasantly tangy flavour.",
+      "Separately poach the eggs in boiling water.",
+      "Place the poached eggs directly into deep soup plates and ladle the hot sorrel soup over them."
+    ],
+    "meals": [
+      "lunch"
+    ],
+    "cuisine": "Western",
+    "minutes": 45,
+    "role": "main",
+    "family": "sorrel-egg-broth",
+    "provenance": {
+      "source": "https://pl.wikisource.org/wiki/365_obiad%C3%B3w_za_5_z%C5%82otych/Li%C5%9Bcie_szczawiowe_na_rosole",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "365 obiadów za 5 złotych (domena publiczna, pl.wikisource.org)",
+      "history": "https://pl.wikisource.org/w/index.php?curid=39067&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plwb-20845",
+    "revision": 1,
+    "title": "Polish tomato soup",
+    "base_servings": 4,
+    "ingredients": [
+      {
+        "ingredient": "chicken broth",
+        "amount": "1",
+        "unit": "l"
+      },
+      {
+        "ingredient": "tomatoes",
+        "amount": "7",
+        "unit": "count"
+      },
+      {
+        "ingredient": "butter",
+        "amount": "15",
+        "unit": "g"
+      },
+      {
+        "ingredient": "white bread roll",
+        "amount": "1",
+        "unit": "count"
+      },
+      {
+        "ingredient": "rice",
+        "amount": "250",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Wash the tomatoes, peel off skins (if you will not be passing them through a sieve), cut into quarters, and remove the seeds.",
+      "Melt the butter or heat the olive oil in a heavy-bottomed saucepan (optionally fry finely chopped garlic or onion in it).",
+      "Add the tomatoes along with the cubed crustless bread roll and cook over low heat for 30 minutes, adding a little broth if necessary.",
+      "Purée the cooked tomatoes through a fine sieve or blend on low speed.",
+      "Combine the tomato purée with the remaining broth and bring to a boil (according to traditional recipes, you can add half a glass of white wine near the end of cooking to enhance flavour).",
+      "Serve the soup with separately cooked rice, pasta, or butter-fried croutons."
+    ],
+    "meals": [
+      "lunch"
+    ],
+    "cuisine": "Western",
+    "minutes": 50,
+    "role": "main",
+    "family": "tomato-soup",
+    "provenance": {
+      "source": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Zupa_pomidorowa",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "Autorzy Wikibooks (pl.wikibooks.org, Książka kucharska)",
+      "history": "https://pl.wikibooks.org/w/index.php?curid=20845&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plwb-14173",
+    "revision": 1,
+    "title": "Greek lemon chicken soup with rice",
+    "base_servings": 6,
+    "ingredients": [
+      {
+        "ingredient": "turkey or chicken broth",
+        "amount": "2",
+        "unit": "l"
+      },
+      {
+        "ingredient": "rice",
+        "amount": "250",
+        "unit": "g"
+      },
+      {
+        "ingredient": "egg yolks",
+        "amount": "3",
+        "unit": "count"
+      },
+      {
+        "ingredient": "lemons",
+        "amount": "2",
+        "unit": "count"
+      },
+      {
+        "ingredient": "salt",
+        "amount": "2",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Skim the fat from the cold broth, strain it, bring to a boil in a pot, and season with salt.",
+      "Add the uncooked rice to the boiling broth and cook for 20 minutes.",
+      "Whisk the egg yolks with the freshly squeezed lemon juice, then gradually whisk in a little hot broth to temper the mixture.",
+      "Pour the tempered egg-lemon mixture into the soup pot and heat thoroughly over low heat while stirring constantly, without letting it boil."
+    ],
+    "meals": [
+      "dinner"
+    ],
+    "cuisine": "Western",
+    "minutes": 60,
+    "role": "main",
+    "family": "lemon-chicken-soup",
+    "provenance": {
+      "source": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Awgolemono",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "Autorzy Wikibooks (pl.wikibooks.org, Książka kucharska)",
+      "history": "https://pl.wikibooks.org/w/index.php?curid=14173&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plws-546719",
+    "revision": 1,
+    "title": "Potato-stuffed braised onions",
+    "base_servings": 4,
+    "ingredients": [
+      {
+        "ingredient": "onion",
+        "amount": "450",
+        "unit": "g"
+      },
+      {
+        "ingredient": "potatoes",
+        "amount": "2",
+        "unit": "count"
+      },
+      {
+        "ingredient": "pork fatback",
+        "amount": "40",
+        "unit": "g"
+      },
+      {
+        "ingredient": "salt",
+        "amount": "2",
+        "unit": "g"
+      },
+      {
+        "ingredient": "water",
+        "amount": "200",
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Peel the large onions and hollow out their centers, leaving walls about 1 cm thick.",
+      "Finely dice the pork fatback and render it in a skillet until crisp cracklings form, reserving the rendered fat.",
+      "Finely chop the hollowed-out onion centers, mix them with the boiled and grated potatoes and the pork cracklings, and heap the filling into the onion shells.",
+      "Heat the rendered pork fat in a shallow saucepan, arrange the stuffed onions inside, season with salt, and pour in water to reach halfway up their sides.",
+      "Braise covered over low heat until the liquid has almost completely evaporated and the onions are tender, and serve in the same dish."
+    ],
+    "meals": [
+      "dinner"
+    ],
+    "cuisine": "Western",
+    "minutes": 70,
+    "role": "main",
+    "family": "stuffed-onions",
+    "provenance": {
+      "source": "https://pl.wikisource.org/wiki/109_potraw/Cebula_nadziewana",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "109 potraw (domena publiczna, pl.wikisource.org)",
+      "history": "https://pl.wikisource.org/w/index.php?curid=546719&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plws-546699",
+    "revision": 1,
+    "title": "Souffle pancake with small fish",
+    "base_servings": 2,
+    "ingredients": [
+      {
+        "ingredient": "eggs",
+        "amount": "2",
+        "unit": "count"
+      },
+      {
+        "ingredient": "wheat flour",
+        "amount": "200",
+        "unit": "g"
+      },
+      {
+        "ingredient": "water",
+        "amount": "250",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "fried small fish",
+        "amount": "200",
+        "unit": "g"
+      },
+      {
+        "ingredient": "salt",
+        "amount": "2",
+        "unit": "g"
+      },
+      {
+        "ingredient": "vegetable oil or lard",
+        "amount": "40",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Beat the egg yolks with the wheat flour, salt, and enough water to form a batter slightly thicker than crepe batter.",
+      "Whip the egg whites to stiff peaks and gently fold them into the batter.",
+      "Heat half of the fat in a skillet, pour in the batter, and cook slowly until browned underneath and beginning to set on top.",
+      "Scatter the fried small fish over the top of the pancake, flip it over onto the freshly heated second half of the fat, finish frying briefly, and serve hot straight from the skillet."
+    ],
+    "meals": [
+      "dinner"
+    ],
+    "cuisine": "Western",
+    "minutes": 30,
+    "role": "main",
+    "family": "fish-pancake",
+    "provenance": {
+      "source": "https://pl.wikisource.org/wiki/109_potraw/Grzybek_z_rybkami",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "109 potraw (domena publiczna, pl.wikisource.org)",
+      "history": "https://pl.wikisource.org/w/index.php?curid=546699&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plwb-18752",
+    "revision": 1,
+    "title": "Baked stuffed tomatoes",
+    "base_servings": 5,
+    "ingredients": [
+      {
+        "ingredient": "tomatoes",
+        "amount": "5",
+        "unit": "count"
+      },
+      {
+        "ingredient": "breadcrumbs",
+        "amount": "40",
+        "unit": "g"
+      },
+      {
+        "ingredient": "garlic clove",
+        "amount": "5",
+        "unit": "count"
+      },
+      {
+        "ingredient": "parsley leaves",
+        "amount": "15",
+        "unit": "g"
+      },
+      {
+        "ingredient": "olive oil",
+        "amount": "60",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "salt",
+        "amount": "2",
+        "unit": "g"
+      },
+      {
+        "ingredient": "black pepper",
+        "amount": "0.5",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Slice off the tomato tops, reserve them, and scoop out the seeds from the inside.",
+      "Mix the breadcrumbs with chopped parsley leaves, minced garlic, salt, and pepper.",
+      "Fill the tomatoes with the prepared stuffing and cover with the sliced tops.",
+      "Place the tomatoes in a baking dish, drizzle generously with olive oil, and bake for 20 minutes in an oven preheated to 200 °C."
+    ],
+    "meals": [
+      "dinner"
+    ],
+    "cuisine": "Western",
+    "minutes": 35,
+    "role": "main",
+    "family": "stuffed-tomatoes",
+    "provenance": {
+      "source": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Zapiekane_faszerowane_pomidory",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "Autorzy Wikibooks (pl.wikibooks.org, Książka kucharska)",
+      "history": "https://pl.wikibooks.org/w/index.php?curid=18752&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plwb-4643",
+    "revision": 1,
+    "title": "Lasagne Napoli",
+    "base_servings": 4,
+    "ingredients": [
+      {
+        "ingredient": "lasagne pasta sheets",
+        "amount": "200",
+        "unit": "g"
+      },
+      {
+        "ingredient": "dried thyme",
+        "amount": "1",
+        "unit": "g"
+      },
+      {
+        "ingredient": "dried oregano",
+        "amount": "1",
+        "unit": "g"
+      },
+      {
+        "ingredient": "basil",
+        "amount": "1",
+        "unit": "g"
+      },
+      {
+        "ingredient": "Napoli sauce",
+        "amount": "750",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "firm cheese",
+        "amount": "250",
+        "unit": "g"
+      },
+      {
+        "ingredient": "béchamel sauce",
+        "amount": "500",
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Preheat the oven to 180 °C.",
+      "In an ovenproof dish, alternately layer the lasagne sheets, 750 ml of Napoli sauce, 500 ml of béchamel sauce, and grated firm cheese.",
+      "Sprinkle the top generously with the remaining grated cheese and season with oregano, thyme, and basil.",
+      "Bake in the preheated oven for 30 minutes at 180 °C."
+    ],
+    "meals": [
+      "dinner"
+    ],
+    "cuisine": "Western",
+    "minutes": 45,
+    "role": "main",
+    "family": "lasagne",
+    "provenance": {
+      "source": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Lasagne_napoli",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "Autorzy Wikibooks (pl.wikibooks.org, Książka kucharska)",
+      "history": "https://pl.wikibooks.org/w/index.php?curid=4643&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plwb-56099",
+    "revision": 1,
+    "title": "Cypriot lentils and rice with onions",
+    "base_servings": 6,
+    "ingredients": [
+      {
+        "ingredient": "lentils",
+        "amount": "500",
+        "unit": "g"
+      },
+      {
+        "ingredient": "white rice",
+        "amount": "125",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "onions",
+        "amount": "2",
+        "unit": "count"
+      },
+      {
+        "ingredient": "olive oil",
+        "amount": "75",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "water",
+        "amount": "1.5",
+        "unit": "l"
+      },
+      {
+        "ingredient": "salt",
+        "amount": "2",
+        "unit": "g"
+      },
+      {
+        "ingredient": "black pepper",
+        "amount": "0.5",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Cover the lentils with plenty of water and cook for about 30 minutes, until they begin to soften.",
+      "Add the rice to the simmering lentils, season with salt and pepper, and cook over low heat for another 20–30 minutes, until the grains absorb the liquid.",
+      "Slice the onions and fry in heated olive oil until golden.",
+      "Stir the browned onions along with their oil into the cooked lentils and rice before serving."
+    ],
+    "meals": [
+      "dinner"
+    ],
+    "cuisine": "Western",
+    "minutes": 70,
+    "role": "main",
+    "family": "lentil-rice",
+    "provenance": {
+      "source": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Mutzerta",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "Autorzy Wikibooks (pl.wikibooks.org, Książka kucharska)",
+      "history": "https://pl.wikibooks.org/w/index.php?curid=56099&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plwb-61734",
+    "revision": 1,
+    "title": "Cullen skink",
+    "base_servings": 4,
+    "ingredients": [
+      {
+        "ingredient": "onion",
+        "amount": "1",
+        "unit": "count"
+      },
+      {
+        "ingredient": "potatoes",
+        "amount": "400",
+        "unit": "g"
+      },
+      {
+        "ingredient": "unsalted butter",
+        "amount": "15",
+        "unit": "g"
+      },
+      {
+        "ingredient": "smoked cod",
+        "amount": "250",
+        "unit": "g"
+      },
+      {
+        "ingredient": "whole milk",
+        "amount": "250",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "parsley leaves",
+        "amount": "10",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Melt the unsalted butter in a heavy saucepan over medium heat, add the finely chopped onion, and cook for 5–8 minutes until translucent.",
+      "Add the diced potatoes and 300 ml of water, bring to a boil, and simmer gently for 10–15 minutes.",
+      "In a separate pan, submerge the smoked cod in whole milk and poach gently for about 5 minutes until tender.",
+      "Lift the fish out with a slotted spoon, reserving the milk, let cool slightly, flake into large pieces, and discard any pin bones.",
+      "Pour the reserved poaching milk into the potato pot, add the flaked fish, simmer for another 5 minutes, and garnish with chopped parsley leaves before serving."
+    ],
+    "meals": [
+      "lunch"
+    ],
+    "cuisine": "Western",
+    "minutes": 45,
+    "role": "main",
+    "family": "smoked-fish-potato-soup",
+    "provenance": {
+      "source": "https://pl.wikibooks.org/wiki/Ksi%C4%85%C5%BCka_kucharska/Cullen_skink",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "Autorzy Wikibooks (pl.wikibooks.org, Książka kucharska)",
+      "history": "https://pl.wikibooks.org/w/index.php?curid=61734&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  },
+  {
+    "id": "orc-plws-44944",
+    "revision": 1,
+    "title": "Saffron risotto Milanese-style",
+    "base_servings": 4,
+    "ingredients": [
+      {
+        "ingredient": "white rice",
+        "amount": "200",
+        "unit": "g"
+      },
+      {
+        "ingredient": "saffron",
+        "amount": "3",
+        "unit": "g"
+      },
+      {
+        "ingredient": "water",
+        "amount": "30",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "beef or veal broth",
+        "amount": "750",
+        "unit": "ml"
+      },
+      {
+        "ingredient": "butter",
+        "amount": "15",
+        "unit": "g"
+      },
+      {
+        "ingredient": "grated Parmesan cheese",
+        "amount": "50",
+        "unit": "g"
+      },
+      {
+        "ingredient": "salt",
+        "amount": "2",
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Use this approved adaptation ingredient list for quantities. Source-sequence measurement references below are superseded by the team-reviewed amounts; do not infer general unit or density conversions.",
+      "Steep the saffron in 30 ml of lukewarm water. Scald the rice with boiling water, drain, and rinse with cold water.",
+      "In a one-litre saucepan, bring 500 ml of beef or veal broth to a boil, add the rice, butter, and a pinch of salt, then braise covered over low heat for about 10 minutes.",
+      "When the rice is partly cooked, add the strained saffron infusion and the remaining 250 ml of hot broth. Cook for another 10–15 minutes until the rice is tender and golden and the mixture has thickened.",
+      "Spoon the thickened rice mixture onto a platter and sprinkle generously with grated Parmesan."
+    ],
+    "meals": [
+      "dinner"
+    ],
+    "cuisine": "Western",
+    "minutes": 45,
+    "role": "main",
+    "family": "saffron-risotto",
+    "provenance": {
+      "source": "https://pl.wikisource.org/wiki/365_obiad%C3%B3w_za_5_z%C5%82otych/Ry%C5%BC_z_szafranem_po_w%C5%82osku",
+      "retrieved": "2026-12-08",
+      "permission_evidence": "CC BY-SA 4.0 source-derived adaptation; exact batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 explicitly reviewed and approved by team at 2026-12-08T23:10:43Z. Source/author/history/change records: data/recipes/proposed-adaptations.json; licence: data/recipes/LICENSE.md. Machine-translated source; listed recipe-specific amendments explicitly approved.",
+      "reviewed": true,
+      "credit": "365 obiadów za 5 złotych (domena publiczna, pl.wikisource.org)",
+      "history": "https://pl.wikisource.org/w/index.php?curid=44944&action=history",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Team-approved recipe-specific quantities and classifications; English presentation adapted. Draft adaptation: English display title, explicit proposed supported-unit quantities where source is unspecified/unsupported, reviewed-candidate role/family/meal tags. Source English is machine-translated; not independently verified. Team approval explicitly received.",
+      "machine_translated": true
+    },
+    "archived": false,
+    "base_revision": null
+  }
+]

@@ -167,3 +167,16 @@ Review execution-plan.md. The team may request changes, request inclusion of ski
 
 ## Final closeout
 All required Inception artifacts explicitly approved; Units Generation and Inception complete as of 2026-11-20T19:58:21Z. No Construction authorized or begun. Submission documentation issues are recorded in inception/submission-readiness-review.md, without changing approved product decisions.
+
+## Final-project continuation amendment — 2026-12-08T21:17:37Z
+
+The latest user instruction authorizes continuing this same workflow toward the December final project, superseding the prior Inception-only stop for future work. Preserve the approved November milestone and all actual approvals. First review the specific persona revision responding to mid-semester feedback, then proceed with UOW-01 Functional Design, NFR Requirements, NFR Design, Code Generation and Build and Test through explicit gates. Infrastructure Design remains skipped for local-only scope; Operations is not required and must not start. Per-unit design plans must be answered with a letter/label/reason and stage artifacts remain unapproved until the team explicitly approves them. No earlier approval is extended automatically to revised artifacts or code. See final-project-continuation-plan.md for current preparation and review.
+
+- [x] Load prior state and stage rules; prepare feedback/readiness materials
+- [ ] Approve persona Revision 2 before UOW-01 Functional Design planning
+- [ ] Complete applicable Construction stages and actual Build and Test under separate approvals
+- [ ] Carry changes back and stop before Operations
+
+## Final-project Build and Test execution update
+
+Revised personas and all required per-unit design/code gates explicitly approved in the recorded continuation. Current implementation approved; automated Build and Test execution/reporting passed. Human keyboard/five-laptop acceptance and final result review remain pending; do not infer Operations or submission authorization. Current evidence is in construction/build-and-test/build-and-test-summary.md and aidlc-state.md.

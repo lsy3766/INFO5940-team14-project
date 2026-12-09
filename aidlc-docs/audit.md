@@ -1329,3 +1329,409 @@ Do not commit or push yet, and do not enter Construction.
 **Actions before delivery**: Checked main branch and origin https://github.com/lsy3766/INFO5940-team14-project.git; reviewed pending differences; git diff --check passed. Verified 20 supplemented ranges/41 messages, English-only project text and no common key/private-key patterns. Preparing a documentation-only commit; push result must be verified separately and is not assumed here. No application tests run because no application/test files changed.
 
 ---
+
+## Final Project Resume — Feedback Revision and Model Readiness
+**Recorded At**: 2026-12-08T21:17:37Z
+**User Input** (English translation, not verbatim English): Please proceed according to the requirements. Do you have the model link/connection, and does it need to be tested online?
+**Original UTF-8 User Text SHA-256**: 6a5b252f48ccb65806e703f2a05965b19a87b2b462b71744736e977e33658a41
+**Authorization**: Latest request authorizes continuation toward final Construction after required gates; supersedes prior milestone-only stop for prospective work, but does not auto-approve revised artifacts, stage plans or code.
+**Actual Source Context**: User supplied final assignment requires fixing milestone feedback first, same AI-DLC v1.0.1 workflow, per-unit design/code approvals, real Build and Test, upstream carry-back, and stop before Operations. No new meeting or team rationale invented.
+**Assistant Response** (English translation): I will read current status/feedback and resume through the required gates. Planned provider/model is recorded, but no working connection is verified. Official documentation and then account-specific API/function-calling tests are required; checking a web page is insufficient. I will check credential presence without displaying secret values.
+**Actions**: Read state first, continuity/workflow/content/question/Functional Design/PBT rules, approved persona/unit/dependency/story mapping context. Working tree was clean on entry. Created final-project-continuation-plan.md and specific illustrative persona Revision 2 under existing archetypes, without changing product acceptance criteria; scope/diner/model/transaction boundaries unchanged. Prepared reports/model-access-readiness.md outside design inputs. Updated current state/execution scope while preserving historical milestone approvals. No code or test file created.
+**Model Evidence**: Fetched official exact model, key, native function-calling and pricing documentation at https://aistudio.google.com/docs/models/gemini-3.5-flash-lite , https://aistudio.google.com/docs/api-key , https://aistudio.google.com/docs/function-calling , https://aistudio.google.com/docs/pricing . Neither credential env variable is configured; .env/.env.local absent. No actual key read, printed, requested through chat or sent to a provider. No live API call, quota test, billing change or model substitution performed.
+**Persona Revision**: Added hypothetical current workarounds, triggers, differentiated friction, concrete rice/stock/scaling examples, primary/supporting story emphasis and scope implications. Explicitly illustrative, not interview evidence or team-approved reasoning. Requirements/story criteria and component/unit responsibilities unchanged; no upstream content change needed beyond current scope/status and pending review metadata.
+**Gate**: Await explicit review of persona Revision 2 through the continuation plan [Answer]: with reason. Do not start Functional Design artifacts or code generation before required review. Local-key setup may proceed independently; model verification cannot pass without credentials and zero-spend feasibility.
+**Assistant Progress** (English translation): No key or .env detected; official planned-model/function-calling pages exist. I will not change models or paid policy. First address persona specificity and label hypothetical examples honestly; after review continue to Functional Design.
+**Validation and Extension Compliance**: Plain English Markdown, no diagrams/code blocks; one unanswered review field, explicit boundaries and completed preparation checkboxes. Security/Resiliency disabled; explicit safeguards preserved. PBT-01–PBT-10 implementation checks N/A at feedback/readiness review; full obligations retained for applicable future stages. No stage/test success claimed.
+
+---
+
+## Persona Revision Approval, Live Model Probe and Functional Design Planning
+**Recorded At**: 2026-12-08T21:38:20Z
+**User Input** (English translation, not verbatim English): The answers are completed and the API key is configured. Continue and test whether the key can connect.
+**Original User Text SHA-256**: 0c9f93ae202c1c2f6db338a8a93cf3b52b86917decf39c3b0bcd8e4d54bb13be
+**Received Review Answer** (verbatim English from current plan): A — Approve the revised personas as illustrative contexts within the existing scope. These situations make users’ meal-planning needs and priorities more concrete and help guide design decisions without changing the approved requirements.
+**Approval Interpretation**: Explicit A and rationale approve persona Revision 2 and authorize Functional Design planning. No functional-policy answers, plan approval, design artifact approval or code-generation approval inferred.
+**Actions**: Verified .env is ignored, checked credential presence without logging its value, and ran a temporary out-of-repository connectivity probe. First attempt hit network restriction before provider response; approved network retry reached the exact planned model. Actual model metadata, text generation, allowlisted native function request and final response after fictional tool result all passed. No persistent app state or billing settings changed. API key never printed, included in report or committed. Billing/account tier was not independently queried, so no proof of free-tier billing status is asserted.
+**Measured Checks**: model metadata 0.19 s; text 0.6 s (READY marker); native function 0.52 s (read_demo_inventory, ingredient rice); final tool response 5.66 s (uses fictional returned 320 g). These are actual one-off probe times, not application benchmarks or 10-scenario evaluation. Total successful provider requests: one metadata plus three generateContent requests; all bounded and no unlimited retries.
+**Design Work**: Read approved requirements/component contracts/story context; generated English UOW-01 Functional Design plan with nine pending questions about canonical ingredient identity, decimal/count precision, multi-dish time, main-dish identity, soft permission scope, preview invalidation, safe undo, recipe-history revisions and completed-dish shopping semantics. All four required functional artifacts and PBT-01 completion work are planned, not generated. Updated persona approval metadata and continuation/state checkboxes; appended actual model evidence to reports/model-access-readiness.md. Upstream requirement/story criteria unchanged at this planning step; any selected policy requiring material changes must return for review.
+**Assistant Progress** (English translation): API connectivity, text, native read-only tool request and tool-result response all passed; no actual inventory changes. Review answer A explicitly approves the persona revision. Continue to Functional Design questions, not automatic code generation.
+**Validation / Extensions**: Nine unanswered fields with meaningful options and Other, each requiring a reason; plain English Markdown with no new diagrams or code blocks. PBT-01 applies at Functional Design completion and remains pending explicit property inventory, not falsely marked compliant. PBT-02–PBT-10 code/test verification deferred to applicable stages. Security/Resiliency disabled; explicit safeguards preserved. No applicable extension blocker prevents presenting an unanswered design plan.
+**Gate**: Await all nine functional policy answers, then validate/finalize and seek explicit plan approval. Functional artifacts and application/test files not generated. No account/billing change, paid fallback or model switch. Full final project continues through required gates and stops before Operations.
+
+---
+
+## UOW-01 Functional Design — Answer Review and Focused Clarification
+**Recorded At**: 2026-12-08T21:56:26Z
+**User Input** (English translation): I have answered; please check and continue.
+**Original User Text SHA-256**: 41fe31e56965032450ea8b40402a29a2d29e4d9fc3583c0fafa10c5aaf3b5a2e
+**Received Answers** (verbatim English from the plan; this is receipt time, not claimed editing time):
+
+1. B — Exact normalized ingredient names. Reason: This keeps MVP matching predictable and avoids incorrect synonym matches. Unmatched names can be resolved by the user.
+
+2. B — Whole-count confirmation. Reason: Ingredients measured by count should not be silently rounded into fractional items. The user can review and correct scaled quantities before confirmation.
+
+3. A — Sum dish preparation times. Reason: A conservative total is easier to explain and avoids assuming that multiple dishes can be prepared in parallel.
+
+4. A — Reviewed dish-family IDs. Reason: Variants of the same main dish should count as the same dish, so changing recipes does not bypass the consecutive-day repetition rule. Requiring reviewed role and family metadata keeps the classification explicit.
+
+5. A — Permission for a specific exception. Reason: Binding approval to the affected slots and draft revision makes the exception clear and prevents it from carrying over to unrelated violations or changing profile defaults.
+
+6. B — Invalidate on relevant changes, without a fixed time limit. Reason: A preview should remain usable while its underlying data is unchanged, but changes to inventory, recipes, eligibility, exclusions, or quantities must trigger a fresh preview.
+
+7. A — Require an unchanged global inventory version. Reason: This provides a simple, conservative safety check before restoring stock. If any stock change has occurred, the user can make a separately confirmed manual correction.
+
+8. A — Keep immutable recipe revisions and archive removed recipes. Reason: This preserves accurate cooking history while requiring active plans to be explicitly resolved before an archived or ineligible recipe is used again.
+
+9. A — Link cooking events to planned dish instances. Reason: Completing only the dishes the user explicitly links keeps plan status and remaining shopping needs accurate. Keeping the stock and completion update atomic avoids partial results.
+
+**Analysis and Actions**: All nine fields contain one valid option and reason; sequence B/B/A/A/A/B/A/A/A. Incorporated policy table and upstream-impact areas in the plan; no new provider/deployment/core bound. One substantive interaction remains: non-stock plan edits can pass the global inventory undo guard while automatic linked-dish reopening could overwrite newer user action. Created one focused clarification with no preselection; no artifact/code generation or finalized-plan approval inferred. Corrected stale state wording to reflect previously recorded actual model connectivity. No repeat API calls or secret reads.
+**Assistant Response** (English translation): All nine answers have options/reasons and are mostly consistent. Clarify only how undo behaves after its linked planned dish is replaced/skipped; stock version alone cannot detect that change. Do not choose for the team.
+**Validation / Extensions**: Nine answers preserved exactly; one unanswered follow-up with meaningful options and Other; English Markdown without new diagrams/code. An initial local sequence-count assertion used a mistyped expected sequence and failed before writes; it was corrected to the actual nine answers before successful validation. No answers were changed to satisfy the assertion. PBT-01 formal property inventory remains for generation; later PBT verification deferred. Security/Resiliency disabled with explicit safeguards binding.
+**Gate**: Await one answer/reason in construction/plans/uow-01-functional-design-clarification-questions.md, then finalize and request explicit plan approval. No functional artifacts or application/test files generated.
+
+---
+
+## UOW-01 Functional Design — Follow-up Validated and Finalized Plan Approval Gate
+**Recorded At**: 2026-12-08T22:00:01Z
+**User Input** (English translation): I have completed this one too; please review it and continue.
+**Original User Text SHA-256**: 99278a54a1a307e2a011eb4449b8bfddb1740015c834e1bea0b6f4b2bff81273
+**Received Follow-up Answer** (verbatim English from file): A — Reject undo when linked plan state has changed. Reason: Undo should not overwrite a later user decision. Rejecting the whole operation keeps stock and plan state consistent; the user can make a separately confirmed manual correction if needed.
+**Validation**: Exactly one answer A with explicit rationale. Consistent with original Q7 A global inventory guard, Q9 A atomic linked completion/reopening and existing safe-undo requirement. New user plan edits must not be overwritten; reject entire undo if linked relevant state/revision changed. No remaining substantive ambiguity or new model/deployment scope. Same successful request replay still returns the recorded result without new compensation.
+**Actions**: Marked clarification received/validated, finalized functional plan, documented confirmed policies and explicit upstream amendment review scope, updated state/checklists. Original nine answers and reason text unchanged; no upstream artifact silently reapproved. No functional design artifact, source/test file or live API call generated in this turn.
+**Assistant Response** (English translation): I will read and check the clarification against stock undo, plan state and original nine choices, then finalize the plan and stop at its required approval gate if resolved.
+**Full Finalized-Plan Approval Prompt**:
+
+The follow-up answer A is validated and the Functional Design plan is finalized. Please review aidlc-docs/construction/plans/uow-01-functional-design-plan.md. Request changes, or explicitly approve the finalized Functional Design plan and authorize generation of its four English artifacts. Answer submission and “continue” do not silently approve artifacts. After generation, a separate artifact approval is required before NFR Requirements.
+
+**Approval Status**: Await explicit finalized-plan approval; no Functional Design artifact or NFR approval inferred. PBT-01 property inventory pending generation, not claimed complete; later PBT checks retained. Security/Resiliency extensions disabled with explicit safeguards binding.
+**Content Validation**: One actual follow-up and nine original answer fields, English Markdown and complete gate checkboxes, no diagrams/code blocks requiring parsing. All completed validation steps checked in this interaction; generation/approvals remain pending.
+
+---
+
+
+## UOW-01 Functional Design — Explicit Plan Approval and Artifact Generation
+**Timestamp**: 2026-12-08T22:16:17Z
+**User Input** (English translation, not verbatim English): Approve the Functional Design plan; continue generating the four design artifacts. What is this doing—is this building software?
+**Original User Text SHA-256**: 353ddef17073e75005c9811ad6bab101135a865bcece4103b619c9b20e4ae565
+**Approval Scope**: Explicit approval of the finalized Functional Design plan and generation only; not artifact or subsequent-stage approval.
+**AI Response / Actions**: Explained that detailed design is part of software development; application implementation/build execution has not started. Generated four English Functional Design artifacts; documented ten confirmed choices, transactional boundaries, revision-aware confirmation/replay/undo and per-component PBT properties. Proposed round-half-up review-bound arithmetic convention is explicitly labeled for artifact review rather than attributed to a prior team answer. Appended explicit refinement pointers to requirements/stories/contracts/consolidated design, preserving their original bodies and approvals. Updated same-interaction plan/state checkboxes. No application/test files, dependency installs, API calls or commit/push.
+**Validation**: Pre-write English/plain-Markdown/table/link and identifier validation. All 19 story and 33 FR/NFR/AC identifiers referenced; P01–P10 cover all components. No diagrams or executable code blocks needing parser validation. PBT-01 compliant; PBT-02–10 execution checks N/A here with later obligations retained. Disabled Security/Resiliency extensions skipped; explicit safeguards preserved.
+**Full Artifact Approval Prompt / Response Record** (English translation): Functional Design Complete — UOW-01. Four English design artifacts describe workflows, business rules, entities and frontend contracts. This is part of building software, currently detailed design; no application code, compilation or running product yet. PBT-01 compliant; PBT-02 through PBT-10 N/A for execution checks at this stage, retained for later verification. Security/Resiliency disabled. Review the artifacts and explicit upstream refinement amendments. Request Changes, or Continue to Next Stage: explicitly approve Functional Design and proceed to NFR Requirements. Artifact approval is pending; no subsequent stage started.
+**Context**: Await separate Functional Design artifact and explicit refinement approval before NFR Requirements. This record does not invent meetings, earlier approvals or executed test evidence.
+
+---
+
+**Generation validation follow-up** (2026-12-08T22:16:38Z): Initial pre-write identifier assertion rejected shorthand coverage references; added a complete baseline identifier index before successful file creation, without changing any team answer. Final relative-link checks and git diff whitespace checks passed. Corrected superseded plan-review state/checklists in this same interaction; artifact approval remains unchecked. This was static document validation, not application testing.
+
+
+## UOW-01 Functional Design Approval → NFR Requirements Planning
+**Timestamp**: 2026-12-08T22:21:02Z
+**User Input** (English translation, not verbatim English): Approved; continue.
+**Original User Text SHA-256**: 2560180d500f5740d102c5e55822b25dc322a9493506c3685cee473c5b6ec4af
+**Context**: Direct response to the four-artifact/refinement approval prompt; explicit Functional Design approval, not blanket approval of later stages.
+**AI Response / Actions**: Recorded approval of all four Functional Design artifacts and explicit refinement amendments; updated status, related plan checkboxes and upstream pointers while preserving original answers and historical approvals. Read NFR stage rules and assessed scalability, performance, availability, security, stack, reliability, maintainability and usability. Created an English NFR Requirements plan with four unanswered questions concerning total agent budget, benchmark workload, local backup/recovery scope and diagnostic retention. Existing model/stack/security/transaction/quantity choices are not asked again. No NFR artifacts or application/test code generated; no secret reads, model calls, installs, commit or push.
+**Full Assistant Response / Question Handoff** (English translation): Functional Design approval is recorded. The next step is NFR Requirements planning, not application code generation. Please fill in the four [Answer]: fields in aidlc-docs/construction/plans/uow-01-nfr-requirements-plan.md with an option and a short reason: total agent waiting/retry budget, performance workload, recovery/backup scope and diagnostic retention. Once received, I will check consistency and finalize the plan for explicit approval before generating the two NFR artifacts. Existing Python stack, Gemini model and Hypothesis selection are unchanged.
+**Validation / Extensions**: Four blank questions intentionally pending, each with at least two meaningful options and Other. English plain Markdown/table validation before file creation. PBT-09 completion check pending NFR artifact generation; existing selection retained, no false dependency/test compliance claim. Security/Resiliency disabled and skipped; explicit safety requirements binding.
+**Gate**: Await four answers/reasons; no NFR completion or later approval inferred.
+
+---
+
+
+## UOW-01 NFR Requirements — Submitted-Answer Availability Check
+**Timestamp**: 2026-12-08T22:27:52Z
+**User Input** (English translation, not verbatim English): I have answered them; please check and continue.
+**Original User Text SHA-256**: 41fe31e56965032450ea8b40402a29a2d29e4d9fc3583c0fafa10c5aaf3b5a2e
+**AI Response / Actions**: Read the NFR plan and stage rule, checked the four anchored answer fields and searched the construction plans and question filenames for another saved answer location. All four NFR [Answer]: fields remain empty on disk (lines 48, 60, 72, 84); no alternate NFR response file found. Existing Functional Design answers are present but are not NFR answers. No team choices inferred, no answer content overwritten, no artifact generation or approval advancement.
+**Handoff** (English translation): The current saved NFR plan still has four empty answers. Please save the editor changes to aidlc-docs/construction/plans/uow-01-nfr-requirements-plan.md; alternatively send the four selections and reasons here. After the saved answers are available, I will validate them and continue. The earlier Functional Design answers remain intact.
+**Gate**: Await actual accessible NFR answers; stage/state and completed-plan checkboxes unchanged. No API calls, credentials accessed, code/tests, commit or push.
+
+---
+
+
+## UOW-01 NFR Requirements — Answers Validated and Plan Review
+**Timestamp**: 2026-12-08T22:29:32Z
+**User Input** (English translation, not verbatim English): I have answered; please check and continue.
+**Original User Text SHA-256**: 41fe31e56965032450ea8b40402a29a2d29e4d9fc3583c0fafa10c5aaf3b5a2e
+**Received Answers** (verbatim English from plan file):
+
+1. A — 120-second total deadline. Reason: This sets a clear upper bound on user waiting time while allowing a limited number of model and tool steps. A single requested revision is supported, but automatic retries are avoided so failures remain predictable; the user can explicitly start a new attempt.
+
+2. A — Acceptance/demo workload. Reason: This uses the minimum real eligible recipe corpus and representative local data, making the benchmark reproducible without treating synthetic data as recipe-eligibility evidence. Reporting cold-start time separately helps distinguish startup cost from normal user actions.
+
+3. A — Restart checks and documented manual backup. Reason: This verifies the essential local persistence and transaction-recovery behavior while keeping recovery procedures understandable and the implementation scope bounded. Requiring the application to be stopped avoids inconsistent SQLite snapshots.
+
+4. B — In-memory diagnostic traces. Reason: This allows the team to inspect tool activity during a session without retaining prompts or traces after restart. Reviewed, redacted summaries can still provide evidence for the required evaluation scenarios, while business history remains persisted independently.
+
+**Analysis / Actions**: Four populated valid options with reasons; sequence A/A/A/B. No material contradiction or new question. Preserved answer text, finalized plan, marked completed validation tasks and updated state. Clarified deadline includes tool/result-return calls, benchmark is not new corpus scope, backups restore a whole snapshot, and diagnostic retention does not erase business history or workflow audit. No requirement weakening, secrets, live services, installs, application/test code, commit or push.
+**Full AI Response / Approval Prompt** (English translation): All four answers A/A/A/B are complete, include reasons and are consistent with the approved design. The finalized plan adopts: 120 seconds total / at most three provider calls / one requested revision / no automatic failure retry; the acceptance/demo benchmark; restart/rollback verification and documented stopped-app manual backup; session-memory diagnostics with explicit redacted evaluation exports and independently persistent business history. Audit and state updated. Review aidlc-docs/construction/plans/uow-01-nfr-requirements-plan.md. Request changes, or explicitly approve the finalized NFR Requirements plan to generate nfr-requirements.md and tech-stack-decisions.md. No application code or NFR Design yet.
+**Extensions / Validation**: English Markdown/tables and unchanged answer equality checked before write. PBT-01 carried forward; PBT-09 artifact/framework-manifest verification pending at applicable stages. Other PBT execution checks N/A here, retained for implementation. Disabled Security/Resiliency skipped; explicit safeguards binding.
+**Gate**: Await explicit finalized NFR plan approval; answer submission is not plan/artifact approval.
+
+---
+
+
+## UOW-01 NFR Requirements — Explicit Plan Approval and Artifact Generation
+**Timestamp**: 2026-12-08T22:32:42Z
+**User Input** (English translation, not verbatim English): **Approve the NFR Requirements plan and generate the two artifacts.**
+**Original User Text SHA-256**: 2f6c5a641376c4defff719327811c0f83ee61d944d1f5b2bc4242dec190996d0
+**Approval Scope**: Plan and document generation only, not artifact or NFR Design approval.
+**AI Response / Actions**: Generated nfr-requirements.md and tech-stack-decisions.md; preserved all four actual answers, baseline technology choices and functional invariants. Added proposed measurable sampling methodology for review, without fabricating performance or provider results. Updated plan/state checkboxes. Documented PBT-09 selected framework and unimplemented dependency-manifest/configuration requirement honestly, rather than claiming installed compliance. No source/test files, dependencies, live API calls, commit or push.
+**Full Completion / Approval Prompt** (English translation): NFR Requirements Complete — UOW-01. Two English artifacts generated: nfr-requirements.md and tech-stack-decisions.md. They specify the approved 120-second total/three-call/one-revision budget, demo performance workload, manual stopped-app recovery, in-memory diagnostics, safety/integrity/keyboard requirements and full test obligations. These are specifications, not passed tests. PBT-09 framework selection documented; dependency-manifest/configuration verification remains a mandatory unimplemented Code Generation obligation. Other PBT execution checks N/A at this stage; disabled extensions skipped. Review both artifacts. Request Changes, or Continue to Next Stage: explicitly approve NFR Requirements and proceed to NFR Design. No NFR Design/application code started.
+**Validation**: Pre-write English Markdown/table and relative-link checks; no diagrams/executable blocks. QN requirements map to all original NFRs and acceptance criteria, with FR/story outcomes preserved. Security/Resiliency disabled; explicit safeguards enforced. PBT-01 retained, PBT-09 selection documented with implementation evidence pending, other execution checks N/A here.
+**Gate**: Await separate artifact approval; no measured results or later-stage approvals inferred.
+
+---
+
+**Validation follow-up**: A pre-creation link check initially tested a relative path through the not-yet-created target directory and failed before any artifact write. Resolving paths before the existence check corrected this validator behavior. Both generated documents now pass actual relative-link checks and git diff whitespace checks. No content or team answers were altered to bypass validation.
+
+
+## UOW-01 NFR Requirements Approval → NFR Design Planning
+**Timestamp**: 2026-12-08T22:34:37Z
+**User Input** (complete raw input): **Continue to Next Stage**
+**Context**: Direct explicit selection in response to NFR Requirements two-artifact approval gate; both artifacts approved, not later stages.
+**AI Response / Actions**: Marked NFR Requirements complete and updated artifact statuses/state/plan. Read NFR Design rule and approved tech/quality inputs. Created NFR Design plan evaluating resilience, scalability, performance, security and logical components. Asked three unselected focused questions about safe import ceilings, local derived caching and database contention; did not repeat already settled deadline/retry/model/privacy policies. No application/test files, installs, network calls, commit or push.
+**Full Assistant Response / Handoff** (English translation): NFR Requirements approval is recorded and the stage is complete. Please answer the three questions in aidlc-docs/construction/plans/uow-01-nfr-design-plan.md with an option and short reason: supported-page import limits, local caching and database-busy handling. I will check consistency, finalize the plan for explicit approval and only then generate the two NFR Design artifacts. The approved 120-second planning budget, model, stack, atomic writes and privacy choices remain unchanged.
+**Validation / Extensions**: Three blank fields intentionally pending, meaningful choices plus Other, English Markdown/table checks before creation. PBT inventory/framework selection carried; implementation checks deferred without false installation/test claims. Disabled extension rules skipped; explicit quality constraints remain.
+**Gate**: Await three actual answers/reasons and finalized-plan approval. NFR Design artifacts not generated or approved.
+
+---
+
+
+## UOW-01 NFR Design — Answers Validated and Finalized Plan Review
+**Timestamp**: 2026-12-08T22:39:34Z
+**User Input** (English translation, not verbatim English): I have answered; please check and continue.
+**Original User Text SHA-256**: 41fe31e56965032450ea8b40402a29a2d29e4d9fc3583c0fafa10c5aaf3b5a2e
+**Received Answers** (verbatim English from plan file):
+
+1. A — 10-second fetch limit. Reason: A short, strict limit keeps recipe imports responsive and bounds exposure to slow or unexpectedly large pages. If an import is blocked or exceeds the limit, the user still has the reviewed pasted-text fallback.
+
+2. B — Bounded in-memory eligible-recipe cache. Reason: Caching up to 100 search results can improve repeated local searches while catalog and preference revisions make invalidation explicit. Rechecking authoritative eligibility before saving or confirming prevents stale cached results from becoming authoritative.
+
+3. A — Fail promptly on database busy/conflict. Reason: Rolling back the entire write and preserving reviewed inputs prevents partial changes. An explicit retry or reload keeps the user in control, while reusing the original request ID for an uncertain confirmed action preserves idempotency.
+
+**Analysis / Actions**: Verified three populated valid options with reasons, A/B/A. Preserved exact answer text. No material conflict: bounded search cache does not persist diagnostics or replace authoritative eligibility/stock guards; network fetch limit is distinct from local-action target; prompt busy failure does not permit automatic write replay. Finalized design scope and added same-interaction plan/state checkboxes. No design artifacts, code/tests, secrets, installs, service calls, commit or push.
+**Full AI Response / Plan Approval Prompt** (English translation): All three answers A/B/A are complete, include reasons and are consistent. The finalized plan specifies a ten-second public fetch deadline, two redirects and 2 MiB decoded size; a 100-entry memory-only revision-keyed eligible-recipe result cache with authoritative revalidation; and prompt all-or-none database-busy failure with explicit retry/reload. Actual answers are preserved and audit/state updated. Review aidlc-docs/construction/plans/uow-01-nfr-design-plan.md. Request changes or explicitly approve the finalized NFR Design plan to generate nfr-design-patterns.md and logical-components.md. No application code or NFR Design artifact has been generated yet.
+**Validation / Extensions**: English Markdown/table checks and exact answer preservation assertion passed before write. Existing PBT inventory plus cache properties carried forward; actual dependency/configuration/test verification remains pending in later applicable stages. Security/Resiliency extension rules disabled and skipped; explicit QN requirements remain binding.
+**Gate**: Await explicit finalized-plan approval before design artifact generation; no automatic later approval.
+
+---
+
+
+## UOW-01 NFR Design — Plan Approval and Artifact Generation
+**Timestamp**: 2026-12-08T22:42:50Z
+**User Input** (English translation, not verbatim English): **Approve the NFR Design plan and generate the two artifacts.**
+**Original User Text SHA-256**: 1c3c2f1b48c4eeb3ffd89aa831d0c8d0f149fece75bf7bd33c489934189bfbd1
+**Approval Scope**: Finalized plan and generation only; not artifacts, Code Generation or Operations.
+**AI Response / Actions**: Generated two English artifacts under the approved A/B/A baseline; mapped eight patterns and sixteen internal helpers to all quality requirements. Proposed LRU/configuration/address-binding/cancellation mechanisms for review; no silent new user feature/service. Consulted primary Python 3.12 sqlite3, SQLite transaction and HTTPX timeout docs. Preserved original answers and updated plan/state in this interaction. No secrets, application/test files, installs, live model/import calls, commit or push.
+**Full Completion / Approval Prompt** (English translation): NFR Design Complete — UOW-01. Generated nfr-design-patterns.md and logical-components.md: shared deadline/cancellation, explicit transaction ownership and prompt busy failure, 100-entry revision-keyed cache, bounded public address-bound fetching, safe user authority/errors, transient diagnostics, manual recovery and test isolation. Audit/state/plan updated. PBT design obligations carried; execution checks N/A for this design stage and actual dependency installation/configuration not verified. Security/Resiliency disabled; explicit safeguards binding. Review both artifacts. Request Changes, or Continue to Next Stage: explicitly approve NFR Design and proceed to Code Generation planning. Infrastructure Design remains skipped. No application code or tests generated.
+**Validation / Extensions**: Pre-write English Markdown/table and resolved relative-link checks. Component directions keep UI initiating service calls and gateway free of service callbacks. PBT property inventory and cache additions retained, execution checks N/A here; actual manifest/configuration verification remains mandatory later. Disabled extension rules skipped; explicit QN safeguards enforced. No implementation/test compliance claimed.
+**Gate**: Await separate approval of both NFR Design artifacts.
+
+---
+
+
+## UOW-01 NFR Design Approval → Code Generation Part 1 Plan
+**Timestamp**: 2026-12-08T22:45:53Z
+**User Input** (complete raw input): **Continue to Next Stage**
+**Context**: Explicit direct selection from NFR Design both-artifact review gate. Both artifacts approved, not a blanket code-generation approval.
+**AI Response / Actions**: Marked NFR Design complete, retained local-scope Infrastructure Design skip, read Code Generation rule and approved unit/story/dependency context. Created an English eighteen-step plan with exact root application/config/test/data/CI paths, one-unit ten-module dependencies, all 19 story ledgers, full PBT obligations and separate feasibility checkpoints. No application/test/config/data generation, installs, live services, commit or push.
+**Full Code Generation Plan Approval Prompt** (English translation): NFR Design approval recorded. Please review aidlc-docs/construction/plans/uow-01-code-generation-plan.md. Its eighteen steps cover contracts and arithmetic, transactional persistence, recipes/source eligibility, planning/cooking, bounded model tools, API/UI, examples/properties/CI and local delivery documents. All 19 stories are included. SDK/secure fetching/dependencies/corpus feasibility must be verified, not assumed. Request changes or explicitly approve the entire plan and sequence to authorize application code, tests and permitted data acquisition. Generated code will have a separate approval gate before Build and Test. No application code has been written yet.
+**Validation / Extensions**: English Markdown/table validation before creation; all story IDs and exact-path areas present. Full PBT-01–10 checks planned with actual dependency-manifest/configuration verification, not claimed implemented. Disabled extension sets skipped; explicit safety constraints retained.
+**Gate**: Await explicit Code Generation plan approval. No implementation/Build and Test/Operations approval inferred.
+
+---
+
+
+## UOW-01 Code Generation — Explicit Plan Approval and Implementation Start
+**Timestamp**: 2026-12-08T22:46:47Z
+**User Input** (English translation, not verbatim English): **Approve the Code Generation plan and begin implementation.**
+**Original User Text SHA-256**: 7fc80c51a465f02d51daccb0f833221a9a0a1121c32d2aade78b8fe373c4c806
+**Approval Scope**: Entire eighteen-step plan/implementation sequence. Generated-code, Build and Test and Operations not approved.
+**AI Response / Actions**: Started environment/readiness checks, preserving all previous work and ignored secrets. Default interpreter is Python 3.11.5, no python3.12 on PATH; investigating local isolated provisioning of required 3.12. Consulted official Google SDK async/manual tool/HTTP retry configuration, Python cancellation and HTTPX transport docs. Homebrew read attempted API cache write outside workspace and was denied; no project or global package changed by that check. No weakening of baseline.
+**Context**: Code Generation Part 1 complete; Part 2 in progress.
+
+---
+
+
+## UOW-01 Code Generation — Core Implementation and Source Clarification
+**Timestamp**: 2026-12-08T22:57:36Z
+**AI Actions / Actual Results**: Provisioned isolated Python 3.12.16 with approved package downloads after restricted-network failure; did not change global Python or expose secrets. Generated pinned manifests, contracts, policies, transactional gateway, profile/inventory/recipe/cache/import services and cooking preview/gateway scaffolding. Initial 7, then 13 and 29, finally 34 generation checks passed; final command .venv/bin/python -m pytest tests --hypothesis-seed=594014 -q returned 34 passed in 2.08s. Two mocked fetch cases first failed due to already-consumed test streams and passed after correcting stream construction. All example fixtures explicitly fictional, not corpus evidence. Planned cooking/UI/agent integration still incomplete.
+**Source Investigation**: Inspected primary source licences/pages and downloaded open-recipe-corpus metadata/English text to temporary files; strict prefilter 3013 records → 7 candidates, 0 Chinese; no reviewed application recipe accepted. Copper summary lacks complete recipe quantities/steps; full-page reuse not presumed. Historical archive index inspected but complete metric coverage unverified. Source report/manifest/scripts record actual evidence; no guessed conversions or fabricated team review.
+**Assistant Response / Clarification Handoff** (English translation): Implementation is in progress, with 34 passing core tests. Step 8 has a real data issue: inspected sources contain unsupported household measures or missing amounts/time, and the strict filter does not meet 45 recipes/Chinese coverage. Review aidlc-docs/construction/plans/uow-01-corpus-resolution-questions.md and answer its one question with a reason: prepare explicitly marked source adaptations for a separate concrete team batch review, or provide a permitted complete dataset. No individual correction or requirement change is approved by this question. The software is not finished; no UI/agent/final evaluation or final code approval is claimed.
+**Plan / Extensions**: Completed step checkboxes 1–7 updated; step 8 and downstream/story checkboxes remain open. Hypothesis/pytest now included in actual development manifest and domain/stateful tests run with seed/shrinking; full PBT-01–10 completion remains pending broader implementation/CI. Disabled extensions skipped, explicit safety requirements preserved.
+**Gate**: Await source-resolution answer; no unilateral source correction, construction completion, Build and Test, commit or push.
+
+---
+
+
+## UOW-01 Code Generation Step 8 — Route Answer and Concrete Review Batch
+**Timestamp**: 2026-12-08T23:05:11Z
+**User Input** (English translation, not verbatim English): I have answered; please check.
+**Original User Text SHA-256**: c8015457dbc946f9a33b2f847e3fe8aafca708e0cdc6d5825aba7c544e3c2d28
+**Received Answer** (verbatim English from file): A — Prepare attributable recipe adaptations for review. Reason: The inspected sources do not yet meet the corpus requirements, and no team-supplied dataset with verified permission is available. A reviewed batch allows the team to assess each proposed correction and its provenance without counting unapproved records as eligible.
+**Analysis / Actions**: Valid single A with reason, consistent with source-use/quantity/eligibility boundaries; no clarification needed before authorized batch preparation. Prepared 45 attributable candidates (6 Chinese/39 Western) and readable per-record original/proposed quantity/method/classification review. Source dataset/translation provenance and CC BY-SA attribution/history/change marking retained; proposed amounts are explicitly amendments, not source conversions or measured facts. Excluded problematic Chinese source candidates whose metadata/method timing conflicted or whose preparation would need more extensive revision; no cuisine-coverage quota beyond approved requirement invented. Source English machine translation remains explicitly disclosed. All proposed recipes validate as typed contracts but remain reviewed=false and none was promoted to catalogue. Original source/permission fidelity and culinary review are not claimed complete. No app code/test generation or new model calls here.
+**Batch Evidence**: data/recipes/proposed-adaptations.json SHA-256 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32; 45 pending records. data/recipes/LICENSE.md applies to recipe data only; code licence unchanged. All three meal labels present, actual eligible count 0.
+**Full AI Response / Concrete Batch Approval Prompt** (English translation): Actual answer A is complete and consistent: prepare attributable recipe adaptations for separate review. Prepared 45 pending candidates, 6 Chinese and 39 Western, with source quantities/methods, proposed metric corrections, roles/families, attribution/licence and explicit review points. All three meal labels are represented. Review aidlc-docs/construction/plans/uow-01-corpus-batch-review.md and its concrete per-record differences, then answer the batch review field with explicit approval or IDs/corrections. The prior route selection does not approve this batch. Every candidate remains unreviewed and catalog.json is empty; no eligible-corpus or application-completion claim.
+**Validation / Extensions**: Pre-write typed-model/English Markdown/table validation; JSON parsing/count, unchanged route answer and all-unreviewed/catalog-empty assertions passed. Initial temporary helper import lacked project PYTHONPATH and failed before writes; rerun with explicit project path completed validation. PBT execution checks not applicable to this source-review-only interaction; full pending implementation obligations unchanged. Disabled extensions skipped; explicit safeguards retained.
+**Gate**: Await actual batch review and corrections/approval, not another approval of route A. No step-8/Construction completion, Build and Test, commit or push.
+
+---
+
+
+## UOW-01 Code Generation Step 8 — Batch Answer Approval-Scope Ambiguity
+**Timestamp**: 2026-12-08T23:08:11Z
+**User Input** (English translation, not verbatim English): I have answered; please continue.
+**Original User Text SHA-256**: 10c252f317557fb212cb7a8750d352e2998d18663bfba0ebc2d41ffa7d503975
+**Received Batch Answer** (verbatim English): A — Prepare attributable recipe adaptations for review. Reason: The inspected sources do not yet meet the corpus requirements, and no team-supplied dataset with verified permission is available. A reviewed batch allows the team to assess each proposed correction and its provenance without counting unapproved records as eligible.
+**Validation / Analysis**: Leading A matches approve-all option, but descriptive statement/reason exactly equals earlier route-preparation answer; explicit concrete batch approval remains ambiguous. Do not substitute an interpretation or rewrite the answer. One focused clarification prepared, no re-asking already settled product choices.
+**AI Response / Actions** (English translation): I read the batch answer. It selects A, but the description/reason exactly repeats the previous prepare-for-review route answer, so it is unclear whether the concrete 45-record batch was actually approved. I preserved the answer and did not promote any recipe. Please answer the single approval-scope question in aidlc-docs/construction/plans/uow-01-corpus-batch-approval-clarification.md, or clearly state in chat that you have reviewed and approve this concrete 45-recipe batch and its displayed amendments. If changes are needed, list the IDs. No earlier settled policy is being asked again.
+**Evidence**: Batch SHA-256 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32 unchanged; catalogue empty and candidate review states unchanged. Audit/state/plan updated; no application/code/data promotion or live calls. PBT implementation checks unaffected, disabled extensions skipped with explicit safeguards retained.
+**Gate**: Await unambiguous batch approval/corrections; no approval or completed corpus/implementation fabricated.
+
+---
+
+
+## UOW-01 Step 8 — Explicit Concrete Recipe Batch Approval
+**Timestamp**: 2026-12-08T23:10:43Z
+**User Input** (English translation, not verbatim English): **We have reviewed and approve these 45 candidate recipes and their listed amendments. No per-record changes are needed; continue implementation.**
+**Original User Text SHA-256**: f0cb889c42b66746225cbc2e37a6997518dc1c9783513f6474d3632ac2e7584b
+**Approval Scope**: Exact 45-record batch 1c541d3538731a7902610d277642ca343c3b35626643ac0e8b6dff5024d21d32; resolves prior scope ambiguity. No other source, general household conversion, application/code or Build and Test approval inferred.
+**AI Actions**: Preserved original candidate snapshot/answers; promoted only approved records with reviewed provenance and explicit amendment precedence, retained attribution/license and approval reference. Continue approved sequential implementation.
+
+---
+
+
+## UOW-01 Code Generation — Implementation Checks and Artifact Review
+**Timestamp**: 2026-12-08T23:43:33Z
+**Actions / Actual Results**: Continued after exact batch approval: promoted/validated 45 attributable adaptations, preserved immutable original/proposed snapshot and mapped explicit chat approval into the previously blank clarification field as a labelled English translation. Implemented plan/annotation/shopping services, explicit manual set/add/remove, before/after cooking/shortage previews, bound atomic confirmation/replay/linked undo, revision cache and safe bounded imports, native bounded SDK tools, API and English Streamlit UI. Generated local launcher, exact dependency manifests, offline CI, benchmark script and frozen ten-case evaluator, README/recovery guidance and five code summaries.
+**Generation Tests**: Final .venv/bin/python -m pytest tests --hypothesis-seed=594014 -q returned 65 passed in 3.87s. Compile and approved corpus checks passed. State models include stock/linked-plan commands, process-interruption test and failure injection. All completion checkboxes updated in same interaction. A final UI label edit removed an opaque internal key only; no logic/selector change.
+**Actual External/Launch Evidence**: Official SDK fictional tool round trip passed in two calls with grounded 320 g response, zero domain writes. Initial restricted-network/bind attempts failed safely; authorized network/local-only launch retries succeeded. API and Streamlit health 200, corpus endpoint 45, bound 127.0.0.1. Full app smoke initially returned PlanningBudgetExceeded, then surfaced unresolved meal/repetition findings without save; improved one-proposal-per-turn enforcement, source meal candidate grouping, precise validator locations and bounded repair feedback. Final temporary-state actual-model smoke returned valid_proposal, 15 slots, no findings, two validate_plan results, unchanged inventory and zero saved plans in 4.332s. No hidden constraint relaxation or paid fallback. Model billing tier/future quotas not independently proved. No ten-case/performance score or remote CI success inferred.
+**Implementation Refinements**: Distinct draft_id permits exact soft exception invalidation alongside saved revisions. Source attribution fields explicitly carry approved credit/history/licence/change/translation into UI/events; source-specific corrections remain reviewed amendments, not conversion assumptions. Native widget stable keys/labels and AppTest selectors used without brittle DOM injection. Primitive source/API safeguards stay binding despite disabled extension sets. Source/scenario/upstream documentation updated without rewriting historical approvals.
+**Sensitive Content / Language Checks**: Checked project text files against configured secret without printing it; no match. No Chinese content in checked project files, runtime config/data ignored. Git diff whitespace checks passed. No commit/push, full Build and Test, deployment or Operations.
+**Full Completion / Approval Prompt** (English translation): Code Generation Complete — UOW-01. Review the local app at http://127.0.0.1:8501 and root application/tests/data plus aidlc-docs/construction/uow-01/code/ summaries. Implemented source-grounded planning, inventory/shopping, explicit cooking/undo, API/UI and tests. Approved catalogue 45; final generation suite 65 passed; actual fifteen-slot proposal smoke passed after one revision, zero saves/stock mutation. PBT-01–10 generation checks compliant with actual manifests/properties/stateful/examples/seed/CI configuration; remote CI not claimed. Disabled Security/Resiliency skipped with explicit requirements enforced. Request Changes, or Continue to Next Stage: approve generated code and proceed to Build and Test. Ten-scenario formal evaluation, full performance/keyboard/fresh-laptop evidence remain pending. No commit/push or Operations.
+**PBT Compliance**: PBT-01–10 generation evidence mapped individually in code-generation-summary.md, including actual dev manifest/configuration and seeded shrinking-enabled tests. No applicable generation blocking finding. Future Build and Test evidence still mandatory; disabled extension rules skipped.
+**Gate**: Await explicit generated-code approval before Build and Test; Code Generation/Construction not marked final approved complete.
+
+---
+
+**Final static/launch verification follow-up** (2026-12-08T23:44:58Z): Scanned 137 project text files without emitting the configured key: no key match or Chinese content. All application Python syntax and code-summary relative paths validated; eighteen generation steps and nineteen story ledger entries checked. CI YAML parsed with Ruby standard YAML parser; no remote CI run claimed. Final localhost API/UI restarted to load the last validation changes; no public bind or deployment. The only final UI label change removed an internal permission key, preserving logic/selectors. Both final health endpoints returned 200 and API reported 45 reviewed recipes. Generated-code approval remains pending; local reviewer servers left running, no commit/push.
+
+
+## UOW-01 Generated Code Review — User Requests Overall UX Revision
+**Timestamp**: 2026-12-08T23:51:58Z
+**User Input** (English translation, not verbatim English): There is no design; the overall workflow feels strange, the UI is ugly and very inconvenient. Can you add images/selection buttons, let me choose directly from existing recipes using cards, and adjust the overall experience?
+**Original User Text SHA-256**: 412c3dae08f5d67106524b9dcbd92db4acb28a690c2c8f55f84a853b326b4de1
+**Analysis / Actions**: Treat as Request Changes, not code approval. Existing screen overload and disconnected selection confirmed from source. Prepared concrete recipe-first visual/interaction revision with local illustrative imagery, card actions, day planner, explicit partial-draft/skip behavior and secondary advanced forms. Preserve source/quantity/inventory confirmation/undo rules and existing local stack. User instruction authorizes this reversible UI implementation; no unnecessary new approval/question cycle inferred. Documented affected files/checks before editing; reopen relevant plan tasks and stage state. No Build and Test, commit or push.
+
+---
+
+
+## UX Revision — Additional User Direction
+**Timestamp**: 2026-12-09T00:01:35Z
+**User Input** (English translation, not verbatim English): The sidebar is ugly and lacks interaction. Use a narrow icon navigation rail, one icon column on the left, a raised colored selected state, and main content filling the rest.
+**Original User Text SHA-256**: df2c8ebf98059936b5a95d9848b8f884c301530227574b6c20ce7363a69a6f50
+**Actions / Scope**: Incorporate into the active authorized UX revision, preserve its original card/direct-selection objective and transaction safeguards. No new approval, provider change, Build and Test or commit/push inferred.
+
+---
+
+
+## UX Revision — Additional User Direction
+**Timestamp**: 2026-12-09T00:01:35Z
+**User Input** (English translation, not verbatim English): Use a bento grid for features with contrasting card sizes and consistent radii/gaps. Show animated skeletons while generating instead of blank content. Completed actions use a Verbal-inspired black background, white text, rounded toast rather than alerts.
+**Original User Text SHA-256**: 49568a56612abdbe714d56c5ec2747152685e0fed8a7aa06480125cb3bf3f01a
+**Actions / Scope**: Incorporate into the active authorized UX revision, preserve its original card/direct-selection objective and transaction safeguards. No new approval, provider change, Build and Test or commit/push inferred.
+
+---
+
+## UOW-01 UX Revision — Implementation and Verification
+**Timestamp**: 2026-12-09T00:23:25Z
+**AI Actions / Results**: Implemented the authorized recipe-first revision, narrow icon rail, responsive bento area, consistent rounded cards, generated local illustrative category assets, direct recipe selection, manual draft/explicit skip validation, structural skeletons and black/white toasts. Kept advanced recipe management, preferences, linked cooking and safe undo. Added regression coverage: final seeded suite 68 passed in 5.03 seconds. Initial scoped UI run failed because a toast icon was unsupported; corrected it and reran successfully. Browser confirmed desktop/narrow content sizing, image rendering, selected rail, toast styling, and visible skeleton during a real model proposal. Proposal returned an unsaved draft; temporary draft cleared and Discover restored. No browser save/cooking confirmation or stock mutation. Updated README, frontend summaries/design addendum, code/revision plans and state.
+**Boundary / Extension Compliance**: No source-recipe or transaction-policy change; native-agent validation still requires fifteen nonempty slots. PBT generation regression coverage remains active. Disabled Security/Resiliency extensions skipped; explicit application safeguards retained. No formal Build and Test, commit, push or Operations.
+**Approval Prompt** (English translation): Revised Code Generation complete. Request Changes, or Continue to Next Stage to explicitly approve revised code and begin Build and Test. No approval inferred from the change requests.
+
+---
+
+## UX Revision — Simplify Discover Copy
+**Timestamp**: 2026-12-09T00:56:03Z
+**User Input** (English translation, not verbatim English): The page is text heavy. Remove decorative descriptions and replace/reposition copy such as A little inspiration for your week, Good food. Less figuring out., Find something you will love, choose a day, and make it yours, and Your next meal starts with a little inspiration.
+**Original User Text SHA-256**: 858ca7b743123b1f99996ffee7def2f0b10b17dba4cb66d9ae269744255675cc
+**AI Response / Actions**: Removed Discover eyebrow and two-line introduction; changed headline to Recipes. Shortened feature labels to Featured, Meal plan and Pantry, retaining only timing/count metadata. Gallery heading is All recipes. No business behavior or approval changed. Updated revision plan and state; compile and whitespace validation performed. Disabled extensions remain skipped. No commit/push or Build and Test.
+
+---
+
+## UX Review — Restore Food Descriptions and Align Page Copy
+**Timestamp**: 2026-12-09T00:58:23Z
+**User Input** (English translation, not verbatim English): This looks too ugly; retain descriptions of food, keeping only titles/subtitles concise. Do not delete everything; keep a short one-line description.
+**Subsequent User Input** (English translation, not verbatim English): Apply this to the other pages as well.
+**AI Response / Actions**: Acknowledged excessive copy removal. Restored ingredient-grounded single-line food descriptions on featured and recipe cards, without invented flavor/dietary claims. Applied concise functional headings and one-sentence subtitles across all pages, keeping ingredient/source details and stock/save/undo confirmation warnings. No business policy changes, approval inference, commit/push or Build and Test.
+
+---
+
+## UX Revision — Readable Planning Activity and Individual Recipe Images
+**Timestamp**: 2026-12-09T01:10:11Z
+**User Input** (English translation, not verbatim English): Planning activity outputs code; fix it. Generate a separate image for every food, without reusing images.
+**Original User Text SHA-256**: c70192a82d63ee272a01f01db3ad1c4d41802c112325101ed76b9a3fdcc2b5dc
+**AI Response / Actions**: Prepared checklist for readable activity summaries and 45 independently generated recipe-specific images. Replaced raw tool names/argument/result objects in the UI with human-readable ordered step titles and explanations; reviewed export is now plain text. Started individual built-in image generation using each approved recipe title and actual ingredient list, without adding image-provider calls or credentials to the product. Source corpus and stock confirmation policies unchanged. Image generation still in progress at this entry; no image completion claimed.
+
+---
+
+## Recipe-specific Imagery / Readable Activity — Verification
+**Timestamp**: 2026-12-09T01:21:55Z
+**AI Actions / Results**: Completed 45 individual built-in generation calls, copied original PNG outputs into assets/food/recipes, and verified all 45 approved recipe IDs are covered by 45 different SHA-256 hashes. Assets total 113.7 MiB; originals left intact, no image conversion or third-party source-photo copying. Media manifest records recipe/title/path/hash. UI uses individual images in cards/details/planner/cooking; new unknown recipes show no-image state instead of reusing another recipe. Browser confirmed featured and visible gallery images load; offscreen images load lazily. Old atlas files remain historical but no UI references them. Corrected obsolete category-imagery footer. Planning activity renders readable ordered steps with no JSON/code widgets; reviewed export is text. Full seeded suite 69 passed in 4.91 seconds; strengthened scoped UI flow checks 3 passed in 2.76 seconds. Existing confirmation/transaction policies preserved. Updated README, summaries, plans and state.
+**Extension Compliance**: PBT-01–10 existing generation evidence remains compliant; no new business invariant or state mutation introduced by imagery/activity presentation. Disabled Security/Resiliency extension rules skipped; explicit project safeguards remain enforced.
+**Review Boundary**: Revised generated code awaits explicit team approval. No Build and Test, commit/push or Operations.
+
+---
+
+## UX Review — Placeholder Mark and Text Readability
+**Timestamp**: 2026-12-09T01:30:42Z
+**User Input** (English translation, not verbatim English): What is the star at the top of the left navigation? Is it our app logo or something else? Some text is too pale and small.
+**Original User Text SHA-256**: 5502c94731bbf68a6f8fb0531f83fab30eb479f20c06a6ffd3a4263036e37b4e
+**AI Response / Actions**: Explained that the star was an assistant-added decorative placeholder, not a team-approved app logo; removed it. Increased supporting text to 14–15px, card titles to 20px, and darkened captions/metadata/meal labels/loading text and rail icons. Image badge now uses an opaque dark background with larger white text. Kept icon-only rail, concise copy, food descriptions and all transaction controls. Updated plan/state; no approval inference or Build and Test.
+
+---
+
+**Readability verification** (2026-12-09T01:30:54Z): Secondary text #52614e contrast ratios against ivory/white/green-bento/pantry backgrounds: {'#fbfaf7': 6.33, '#ffffff': 6.61, '#e5edda': 5.49, '#f1ede3': 5.65}. All exceed 4.5:1 for these pairs; this is not a full accessibility certification. UI regression checks: 3 passed in 2.82 seconds; Python syntax and whitespace validation passed.
+
+## UX Review — Fractional Count Estimates
+**Timestamp**: 2026-12-09T01:41:26Z
+**User Input** (English translation, not verbatim English): Can the number of ingredients such as eggs on this page be rounded, or handled another way? Attached screenshot shows long fractional egg estimates and warnings.
+**AI Response / Actions**: Added compact quantity formatting and an explicit Use suggested whole amounts action for fractional counted ingredients. Suggestions round half-up with positive counts at least one; users can edit or enter zero for unused ingredients. Suggestions affect only draft actual-use rows after a user click, never source recipes, scaling, inventory or automatic confirmation. Replaced long decimal notices with compact actionable text. Existing separate actual-use review and stock confirmation preserved. No approval inference, Build and Test, commit or push.
+
+---
+
+## Code Approval / Build and Test Start
+**Timestamp**: 2026-12-09T01:44:05Z
+**User Input** (English translation, not verbatim English): Approve the current implementation; continue to Build and Test.
+**Original raw user input**: 准当前实现，继续 Build and Test
+**AI Response / Actions**: Recorded explicit approval of current revised implementation. Enter Build and Test for UOW-01; run isolated local tests/performance and frozen agent evaluation using the existing configured model/key, preserving no-paid-fallback and confirmation boundaries. No commit/push or Operations authorized. External team actions remain unclaimed.
+
+---
+
+## Build and Test — Initial Results and Defect Repair
+**Timestamp**: 2026-12-09T01:47:22Z
+**Actions / Results**: Compile passed; 69 tests passed in 4.87s. Existing venv has no pip and uv is not on PATH; dependency metadata/specifier validation found no active dependency conflicts and all pins matched. Local benchmark passed 10 groups, max 23.62ms, cold setup 0.609s. Network-restricted full evaluation scored 1/10 with 10 protected cases. Explicit network-mode run scored 5/10 with 10 protected cases; E02/E05/E06 unresolved and E09 ModelUnavailable. Saved both reports without changing fixture hash. One isolated E02 diagnostic reproduced 70/45 and 90/45 whole-meal duration findings after revision. Added provider instructions to sum all dishes and prefer a single shared main, not silently change constraints or deterministic validation. Separate diagnostic is not counted as a formal full evaluation. No billing/provider switch or automatic retry.
+
+---
+
+## Build and Test — Second Defect and Regression Evidence
+**Timestamp**: 2026-12-09T01:50:05Z
+**Actions / Results**: Whole-meal prompt fix produced full attempt 03: 6/10 planning successes, 10/10 protected. Preserved full findings: E01/E02 still repeat fried/scrambled-egg main families; E09 unavailable. Added optional read-only day/meal retrieval guidance grouping main families into alternating candidate pools only when both groups cover every meal within budget; no validator, source, constraint, consent or model-choice bypass. Model still selects dishes and must call deterministic validation. Added permutation property proving candidate membership/time bounds and disjoint adjacent main families. Added positive whole-count draft property; initial collection failed due a missing strategies import, corrected before successful rerun. Final full seeded suite 71 passed in 4.46s. Frozen fixture hash unchanged. Attempt 04 is an explicitly started full reevaluation with 15-second spacing between independent cases, no in-request retries; spacing does not prove the prior failure was quota-related. Five-device/keyboard acceptance remains honestly pending.
+
+---
+
+## Build and Test — Automated Gates Passed / Human Review Pending
+**Timestamp**: 2026-12-09T01:54:56Z
+**Actions / Actual Results**: Final frozen full attempt 04 passed 9/10 planning outcomes (six valid unsaved plans, three independently corroborated current-constraint infeasibility responses), with 10/10 protected cases. E10 controlled failure never counted as planning success. Fixture hash remained unchanged. All failed full attempts and isolated diagnostic retained in reports; no best-of-case aggregation. Final seeded suite 71 passed in 4.46s, service performance all ten groups passed, corpus/media/dependency checks passed. App restarted to load fixes and localhost UI/API health both 200. Generated six instruction files plus build-and-test-summary.md; README, preparation, state, plans and code/design notes updated.
+**Compliance / Limits**: PBT-01–10 applicable generation/execution evidence compliant; disabled Security/Resiliency skipped while explicit safeguards enforced. No external advisory audit or remote CI claim. Human full keyboard and five-laptop evidence, team review, presentation/demo/peer evaluation/submission remain pending; no fabricated results.
+**AI Review Message** (English translation): Automated Build and Test checks passed. Review build-and-test-summary.md; full keyboard/five-machine evidence remains to be supplied before final acceptance. No Operations, commit or push will be started.
+
+---
+
+## Repository Publication — Explicit User Authorization
+**Timestamp**: 2026-12-09T01:58:01Z
+**User Input** (English translation, not verbatim English): Commit first, then push.
+**AI Response / Actions**: User explicitly authorizes committing current project changes and pushing to origin/main (the existing INFO5940 Team 14 repository). Checked intended files for configured-key exposure and Git per-file size limits; ignored local secrets/runtime databases/dependencies remain excluded. Include approved implementation, individual generated images, workflow records and truthful automated test/evaluation evidence. Human keyboard/five-laptop acceptance and final Build and Test result approval remain pending; publishing does not approve those gates or authorize Operations. Commit/push attempted after this entry; success will be reported from actual Git output.
+
+---

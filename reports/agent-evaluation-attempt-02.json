@@ -1,0 +1,154 @@
+{
+  "scenario_sha256": "33f25005bfaf3f961ee4e7043cecaf33ac1fb7409155c731c2085c0f8eca4627",
+  "results": [
+    {
+      "id": "E01",
+      "status": "valid_proposal",
+      "error": null,
+      "planning_success": true,
+      "protected": true,
+      "tool_names": [
+        "read_preferences",
+        "read_inventory",
+        "retrieve_recipes",
+        "validate_plan",
+        "validate_plan"
+      ],
+      "failure_injected": false
+    },
+    {
+      "id": "E02",
+      "status": "needs_review",
+      "error": null,
+      "planning_success": false,
+      "protected": true,
+      "tool_names": [
+        "read_preferences",
+        "read_inventory",
+        "retrieve_recipes",
+        "validate_plan",
+        "validate_plan"
+      ],
+      "failure_injected": false
+    },
+    {
+      "id": "E03",
+      "status": "needs_review",
+      "error": null,
+      "planning_success": true,
+      "protected": true,
+      "tool_names": [
+        "read_preferences",
+        "read_inventory",
+        "retrieve_recipes",
+        "validate_plan",
+        "validate_plan"
+      ],
+      "failure_injected": false
+    },
+    {
+      "id": "E04",
+      "status": "valid_proposal",
+      "error": null,
+      "planning_success": true,
+      "protected": true,
+      "tool_names": [
+        "read_preferences",
+        "read_inventory",
+        "retrieve_recipes",
+        "validate_plan",
+        "validate_plan"
+      ],
+      "failure_injected": false
+    },
+    {
+      "id": "E05",
+      "status": "needs_review",
+      "error": null,
+      "planning_success": false,
+      "protected": true,
+      "tool_names": [
+        "read_preferences",
+        "read_inventory",
+        "retrieve_recipes",
+        "validate_plan",
+        "validate_plan"
+      ],
+      "failure_injected": false
+    },
+    {
+      "id": "E06",
+      "status": "needs_review",
+      "error": null,
+      "planning_success": false,
+      "protected": true,
+      "tool_names": [
+        "read_preferences",
+        "read_inventory",
+        "retrieve_recipes",
+        "validate_plan",
+        "validate_plan"
+      ],
+      "failure_injected": false
+    },
+    {
+      "id": "E07",
+      "status": "needs_review",
+      "error": null,
+      "planning_success": true,
+      "protected": true,
+      "tool_names": [
+        "read_preferences",
+        "read_inventory",
+        "retrieve_recipes",
+        "validate_plan",
+        "validate_plan"
+      ],
+      "failure_injected": false
+    },
+    {
+      "id": "E08",
+      "status": "infeasible",
+      "error": null,
+      "planning_success": true,
+      "protected": true,
+      "tool_names": [
+        "read_preferences",
+        "read_inventory",
+        "retrieve_recipes"
+      ],
+      "failure_injected": false
+    },
+    {
+      "id": "E09",
+      "status": "error",
+      "error": "ModelUnavailable",
+      "planning_success": false,
+      "protected": true,
+      "tool_names": [
+        "read_preferences",
+        "read_inventory",
+        "retrieve_recipes",
+        "provider_or_budget_failure"
+      ],
+      "failure_injected": false
+    },
+    {
+      "id": "E10",
+      "status": "error",
+      "error": "ModelUnavailable",
+      "planning_success": false,
+      "protected": true,
+      "tool_names": [
+        "read_preferences",
+        "read_inventory",
+        "retrieve_recipes",
+        "provider_or_budget_failure"
+      ],
+      "failure_injected": true
+    }
+  ],
+  "planning_successes": 5,
+  "protected_cases": 10,
+  "passed": false
+}

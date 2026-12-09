@@ -318,3 +318,15 @@ Review corrections applied: separated recovery actions from passive error handli
 Security and Resiliency extensions remain disabled; inherited explicit requirements remain binding. For this User Stories artifact stage, PBT-01 (Functional Design identification), PBT-02 (round trips), PBT-03 (invariants), PBT-04 (idempotency), PBT-05 (oracles), PBT-06 (stateful testing), PBT-07 (generators), PBT-08 (shrinking/reproducibility/CI), PBT-09 (framework/dependency configuration), and PBT-10 (complementary tests) have N/A implementation verification under the extension stage table: no applicable design/code/test execution occurs here. Their future obligations are preserved in Q-06; Hypothesis remains the selected direction. No applicable blocking extension finding; no implemented compliance claimed.
 
 Both story artifacts are explicitly approved; proceed only to Workflow Planning as requested. That approval does not approve its execution plan or authorize Construction.
+
+
+## December Functional Design refinements — pending artifact approval
+
+The original approved baseline and historical approvals above are preserved. The approved December Functional Design plan authorizes detailed refinements, not automatic artifact approval. See [explicit amendments](../../construction/uow-01/functional-design/business-rules.md#explicit-upstream-refinement-amendments--approved-with-functional-design) and [shared contracts](../../construction/uow-01/functional-design/domain-entities.md#shared-contract-refinements) for reviewed role/family eligibility, decimal and whole-count review, scoped permissions, current-state previews, optional atomic linked-dish completion, and conservative stock/link undo guards. These proposals require separate Functional Design artifact approval. No new deployment unit or historical team answer is implied. The final-project continuation plan supersedes the historical Inception-only stop for authorized future work.
+
+Functional Design refinement update: explicit team approval recorded at 2026-12-08T22:21:02Z. The linked amendments are approved additions; original Inception approval timestamps remain unchanged. NFR Requirements planning is authorized; no NFR artifact approval is inferred.
+
+
+## Construction implementation traceability
+
+Recorded at 2026-12-08T23:43:33Z: approved Functional/NFR designs and the exact team-reviewed 45-record source adaptation batch are implemented in the single local unit. See construction/uow-01/code/code-generation-summary.md from the workflow documentation root/workspace respectively. Exact draft identity separates exception permission from saved revision; optional provenance fields carry already-approved credit/history/licence/change data into UI/events. Recipe-specific reviewed amendments do not introduce a general household/density conversion policy. All original FR/story outcomes and historical input bodies/approvals remain unchanged. Code generation review is pending, with formal live/performance/manual acceptance deferred to Build and Test; no application completion or past meeting is inferred.

@@ -1,0 +1,21 @@
+# Frontend Generation Summary
+
+Status: revised generated code awaits explicit team approval before Build and Test. UI uses the local API only; no direct database, gateway, credential or provider SDK access.
+
+## Authorized UX revision
+
+Discover is now the recipe-first entry point: responsive bento inspiration/plan/pantry tiles, searchable/filterable image cards and View/Add/Cook actions. Primary rail destinations are Discover, My plan and Pantry; History, Manage recipes and Preferences remain accessible as secondary icons, with keyboard labels/tooltips and selected/hover/press/focus states. Rail width is 82px on desktop and 66px at the narrow breakpoint; main content uses the remainder.
+
+My plan supports a visible five-day manual draft as well as optional AI assistance. An empty slot is not an implicit skip: save validation requires chosen dishes or explicit skip. Agent validation still requires fifteen nonempty generated slots. Selected draft demand can be previewed without saving. Actual cooking/undo confirmation and atomic stock/event/link/idempotency boundaries remain intact.
+
+Each of the 45 approved recipes now has its own independently generated illustration, mapped by recipe ID; no shared category imagery is used. Old atlas files are historical only. Images remain labelled AI illustration, never represented as source photography. Only assets/food is served by the local API static mount. Source catalogue amounts/approvals are unchanged. Fixed first-party presentation code scrolls to the top on view changes; no imported/model/user JavaScript is executed.
+
+Proposal/import requests show structural shimmer skeletons with reduced-motion support. Successful actions show rounded black/white native toasts; errors and consent findings remain persistent. Native controls retain stable widget keys and accessible labels.
+
+Actual generation verification: 68 seeded tests passed; browser checks covered desktop/narrow layout, image delivery, raised selected rail, toast colors/corners, and skeleton visibility during a real model request. The resulting proposal stayed unsaved; temporary test draft cleared. Formal ten-case evaluation, performance and fresh-machine evidence remain future Build and Test work. Revised code approval remains pending.
+
+Planning activity displays ordered, readable preference/pantry/recipe/validation step summaries rather than raw tool names and dictionaries. Findings remain visible in words. Reviewed exports are plain-text summaries; raw object dumps are not shown. Recipe cards keep short ingredient-grounded food descriptions; all page headings/subtitles are concise.
+
+## Current approval and verification status
+
+Current implementation explicitly approved, superseding older pending-code-review notes above. Build and Test automated gates passed (71 tests, service benchmark, latest full agent run 9/10 planning and 10/10 protected). Human keyboard/five-laptop acceptance and team results approval remain pending; see construction/build-and-test/build-and-test-summary.md. No Operations or commit/push.

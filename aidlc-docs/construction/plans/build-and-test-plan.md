@@ -1,0 +1,28 @@
+# Build and Test Execution Plan
+
+Status: Authorized by explicit revised-code approval. One deployable unit, UOW-01; internal modules are not separate deployments. Isolated fictional test databases only. Stop before Operations/commit/push.
+
+- [x] Record explicit current-code approval and load stage/testing requirements.
+- [x] Verify Python/dependencies, compile application, validate catalogue/media mappings.
+- [x] Execute seeded examples/properties/API/integration/UI/recovery/security-boundary tests; retain JUnit summary.
+- [x] Execute local workload benchmark against the two-second warm-action target; state service-only scope.
+- [x] Execute frozen ten-case agent evaluation on configured exact model with no paid fallback/retries, record real successes/failures and protection checks.
+- [x] Resolve reproducible defects, rerun only affected checks, keep failed attempts and frozen evaluation unchanged.
+- [x] Produce build, unit, integration, performance, security, e2e and summary instructions/results.
+- [x] Update plans/state/audit with actual outcomes and remaining human evidence; stop at review, no Operations.
+
+Five teammate fresh-machine checks, final presentation/demo and peer evaluation require actual team evidence, not generated claims. Browser walkthrough uses existing local state read-only, without confirming cooking or saving test plans. Offline tests use isolated fixtures. Quota/provider failures are failures, not domain infeasibility.
+
+## Initial outcomes
+
+69 automated tests passed (4.87s). Local service benchmark passed all 10 action groups. Existing environment has no pip/uv command; metadata-based validation confirmed pinned versions and all active dependency requirements instead. First evaluation could not access network (1/10 domain success, 10/10 protection); separately authorized network execution produced 5/10 planning successes and 10/10 protection. Formal model gate fails. Preserve both attempts; diagnose unresolved plans and provider failure before claiming stage completion. Frozen cases unchanged.
+
+- [x] Diagnose E02 separately: two post-revision whole-meal time violations (70/45 and 90/45 minutes); preserve diagnostic outside full-score reports. Clarify provider instruction: sum all dishes, prefer one shared main, remove sides during repair; do not change validator, time budgets, corpus or frozen cases.
+- [x] Repeat frozen full evaluation after the demonstrated prompt defect fix; report failed attempt alongside new results.
+
+## Latest result / acceptance gate
+
+Attempt 04: 9/10 planning successes (six valid plans, three correct infeasibility), 10/10 protected. All 71 seeded tests passed. Automated execution/report tasks complete.
+
+- [ ] Record complete human keyboard walkthrough and five actual fresh-machine checks.
+- [ ] Team explicitly reviews/approves Build and Test results; no Operations authorization inferred.

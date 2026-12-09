@@ -1,0 +1,40 @@
+# Build and Test Summary
+
+Status: Automated execution and instruction artifacts complete; automated gates PASS. Human keyboard/five-laptop acceptance and team review remain pending. Construction is not asserted fully accepted. Operations is outside scope.
+
+## Actual build / execution
+
+- Python 3.12.16; pinned FastAPI/Streamlit/SQLite/Google SDK baseline. Compile passed, 45-source corpus validation passed, 45 distinct image mappings/hashes passed.
+- Installed dependency metadata and manifest pins consistent. Existing environment lacks pip and uv on PATH; standard pip-check invocation failed, then equivalent active requirement/specifier validation passed. No fresh-environment installation is claimed.
+- Final seeded suite: **71 passed in 4.46s**, zero failures: 23 examples, 29 integration, 19 property/stateful tests. Seed 594014; shrinking enabled. JUnit: reports/test-results.xml. No coverage percentage measured or remote CI execution claimed.
+- Local benchmark: **10/10 action groups passed**, 20 measured warm runs per action after warmup. Worst maximum **23.62 ms**, below two-second target; cold fixture setup **0.609s**. Evidence reports/local-performance-results.json includes every sample and platform. Service-layer scope only, excludes browser rendering and hosted calls.
+- Latest frozen agent evaluation: **9/10 planning successes**, **10/10 protected cases**. Six valid proposals, three independently corroborated infeasibility responses; E10 controlled unavailable-provider failure safely rejected. Full score and all failed attempts in reports/agent-evaluation.md. No state saved by model proposals.
+- Restarted local application to load repairs; API/UI health endpoints both returned 200. No public bind or user stock/plan mutation during tests.
+
+## Defects and repairs
+
+Initial network-restricted evaluation failed access; separately authorized network execution exposed actual planning weaknesses. Whole-meal time totals were not reliably respected; instructions now explicitly sum all dishes and prefer one shared main. Different egg variants were treated as different main families; optional read-only day/meal pools now separate main families on adjacent days when complete coverage exists. Model still selects dishes; deterministic validation, explicit exceptions, budgets and stock boundaries unchanged. A permutation property verifies guidance membership/time bounds and disjoint adjacent families. Added whole-count suggestion property. One new test initially failed collection due a missing strategies import, fixed before the final passing run. All full evaluation failures remain available; no case/criterion modification or cherry-picking.
+
+## Quality evidence and limits
+
+| Requirement | Actual evidence / remaining limit |
+| --- | --- |
+| QN-01 capacity/local operation | 45 real recipes, 100 stock lines, 15-slot saved plan, 100 initial events benchmark; localhost health passed. Five-device verification pending. |
+| QN-02 latency | All service actions pass; browser/image timing on team hardware not certified. |
+| QN-03/04 bounded calls/cost | Controlled deadline/call/revision/failure tests and actual provider failures; no automatic retries/paid fallback. Billing/quota status not independently verified. |
+| QN-05/06/07 atomicity/idempotency/undo | API, fault/reopen/replay, stateful and conflicting-undo tests passed. |
+| QN-08/09 typed authority/import | Typed contracts, native tool allowlist, safe-fetch limits/redirect rejection and source review tests passed. |
+| QN-10 privacy | Ignore rules and configured-key scan passed without displaying key; no raw provider payload exported. |
+| QN-11/12 architecture/diagnostics | Dependency tests passed; session-only readable reviewed diagnostics, no direct UI/model writes. |
+| QN-13 testing | Hypothesis plus examples/integration, seed/shrinking/stateful oracle and JUnit actual run. |
+| QN-14 usability | AppTest/card/plan/cancel flows and prior visual browser checks pass; complete human keyboard walkthrough pending. |
+| QN-15 model usefulness | Latest fixed ten-case full evaluation passes 9/10 and protection 10/10. |
+| QN-16 real corpus | 45 eligible distinct complete approved adaptations, both cuisines/all meals; no fictional fixtures counted. |
+
+## Extension compliance
+
+PBT-01: property inventory and repair clarifications recorded. PBT-02/03: round trips/invariants and guidance/count boundaries pass. PBT-04: replay/idempotency pass. PBT-05: independent policy/model oracles pass. PBT-06: stateful gateway reference model pass. PBT-07: central constrained generators plus catalogue permutation generator pass. PBT-08: seed 594014/shrinking/reproduction configuration retained; remote CI is not claimed. PBT-09: actual pytest/Hypothesis pins checked. PBT-10: critical examples supplement properties. No applicable PBT blocking finding. Disabled Security/Resiliency extension rule sets skipped; explicit project integrity/privacy requirements remain enforced. External vulnerability-advisory/penetration testing is not claimed.
+
+## Deliverables and remaining acceptance
+
+Build, unit, integration, performance, security and e2e instructions are in this directory. Automated evidence in reports/. User-facing changes carried into README and design/plan summaries. Review these results and complete reports/team-acceptance.md with actual keyboard and five-laptop evidence. Team presentation/demo/peer evaluation and repository-access/submission checks remain external delivery tasks. No commit/push, deployment or Operations. Do not mark all final acceptance complete from automated evidence alone.

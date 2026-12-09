@@ -1,0 +1,282 @@
+{
+  "purpose": "One distinct AI-generated illustration per approved recipe; not source photographs or ingredient-safety evidence.",
+  "origin": "45 individual built-in image-generation calls using each approved recipe title and ingredient list. No third-party source photographs copied.",
+  "display": "Cards, details, planner and cooking views map recipe ID to its own image. AI illustration label retained. Unknown/new recipes show no-image state rather than another recipe image.",
+  "historical_assets": [
+    "recipe-atlas.png",
+    "recipe-atlas-2.png"
+  ],
+  "historical_note": "Old category atlases retained as historical files, no longer referenced by the UI.",
+  "recipes": [
+    {
+      "recipe_id": "orc-plwb-11550",
+      "title": "Kung Pao chicken",
+      "file": "recipes/orc-plwb-11550.png",
+      "sha256": "1e47386701ecc4249035e459a46e2871405430309a0a76c8d323dc8a57240cd8"
+    },
+    {
+      "recipe_id": "orc-plwb-14007",
+      "title": "Chinese-style chicken with mushrooms and walnuts",
+      "file": "recipes/orc-plwb-14007.png",
+      "sha256": "b777936b140634452d28e6e15c9ab691537e6e8276d2382b10c0465f8aca2abb"
+    },
+    {
+      "recipe_id": "orc-plwb-15014",
+      "title": "Chinese-style pickled cabbage salad",
+      "file": "recipes/orc-plwb-15014.png",
+      "sha256": "092b2864be9c19f82397fdb315310477329aecd943aba46a9372a3e3432b6658"
+    },
+    {
+      "recipe_id": "orc-plwb-18627",
+      "title": "Cucumber and daikon salad",
+      "file": "recipes/orc-plwb-18627.png",
+      "sha256": "0dc2ff994702fef5b2dc59078cd3e32d05956ad1dd51b455314129014c0b2ea7"
+    },
+    {
+      "recipe_id": "orc-plwb-18788",
+      "title": "Rice noodle and bell pepper salad",
+      "file": "recipes/orc-plwb-18788.png",
+      "sha256": "75014141fdacfff6e1ba4adb5d6b210733967f38360927d8126a4eb4a0d61a74"
+    },
+    {
+      "recipe_id": "orc-plwb-18805",
+      "title": "Sweet and sour pork ribs",
+      "file": "recipes/orc-plwb-18805.png",
+      "sha256": "ab54c8141c20fd1df0a99c7ca36a675460800faf7db6a24f58b4796cba264ff0"
+    },
+    {
+      "recipe_id": "orc-plws-499647",
+      "title": "Scrambled eggs in butter",
+      "file": "recipes/orc-plws-499647.png",
+      "sha256": "57a3114c54056ab6735f8efbc1e31495db27881be2fc89f891c188440bf39a32"
+    },
+    {
+      "recipe_id": "orc-plws-499648",
+      "title": "Scrambled eggs with smoked fatback",
+      "file": "recipes/orc-plws-499648.png",
+      "sha256": "efee4be37c0832b81fbceb12e538e0e78b66bd0068b67bb67181e0e93b70179c"
+    },
+    {
+      "recipe_id": "orc-plws-499845",
+      "title": "Eggs poached in tomato sauce",
+      "file": "recipes/orc-plws-499845.png",
+      "sha256": "256435c59436e82874af0f7511fad266c699404768d0728d2479a7edb4280cf9"
+    },
+    {
+      "recipe_id": "orc-plwb-31862",
+      "title": "Cornmeal mush",
+      "file": "recipes/orc-plwb-31862.png",
+      "sha256": "3362ff46290aac2adc8e22368ce75bfd7c79cf42189106e6b0d19602edfb407f"
+    },
+    {
+      "recipe_id": "orc-plwb-31883",
+      "title": "Popovers",
+      "file": "recipes/orc-plwb-31883.png",
+      "sha256": "4b9b954c6c8a0c9e7dca6b73bbae5d809ba21cf5c79ece38e68bd448b4d15a9d"
+    },
+    {
+      "recipe_id": "orc-plwb-22498",
+      "title": "Small farmer cheese loaves",
+      "file": "recipes/orc-plwb-22498.png",
+      "sha256": "66f069e6f0f95bfde4cf3c9c49036b44e8d419dc0ab62a1836680daff2fd1e13"
+    },
+    {
+      "recipe_id": "orc-plwb-61664",
+      "title": "Milk soup with drop noodles",
+      "file": "recipes/orc-plwb-61664.png",
+      "sha256": "978e97d2670ecc9854f292249313652d15bcbd8f2e33a805d018e4c5b626fc4f"
+    },
+    {
+      "recipe_id": "orc-plws-499652",
+      "title": "Scrambled eggs with ham",
+      "file": "recipes/orc-plws-499652.png",
+      "sha256": "562c19d75c82888fdb7a6d19480b2f4813942ec6646bfd5cc647d30eed83550f"
+    },
+    {
+      "recipe_id": "orc-plws-499842",
+      "title": "Sunny-side-up eggs in butter",
+      "file": "recipes/orc-plws-499842.png",
+      "sha256": "0b28bd5867673cd519d15937a57cbe8abb61e5b52ff541fecf50bd6da8380ee5"
+    },
+    {
+      "recipe_id": "orc-plws-508361",
+      "title": "Ham omelette",
+      "file": "recipes/orc-plws-508361.png",
+      "sha256": "b9829050994302d4838df1b1befa0951b87aa96169a17fa3e5c8653e75579860"
+    },
+    {
+      "recipe_id": "orc-plws-499656",
+      "title": "Scrambled eggs with Polish sausage",
+      "file": "recipes/orc-plws-499656.png",
+      "sha256": "92f3da2e09c2929a427ac50dc0cb8d4b881f05f8229865753b3b82a0760bd63d"
+    },
+    {
+      "recipe_id": "orc-plws-501603",
+      "title": "Eggs fried on ham",
+      "file": "recipes/orc-plws-501603.png",
+      "sha256": "fb0217670f45850ceb29d9c8e4e251c996dc9fec17c7bc4c3b0fc789ad8682c3"
+    },
+    {
+      "recipe_id": "orc-plwb-31729",
+      "title": "Polenta",
+      "file": "recipes/orc-plwb-31729.png",
+      "sha256": "e95e347286db7880c79ed5392790644315813cb2ce5a902e4f9eebc3c2ea73b4"
+    },
+    {
+      "recipe_id": "orc-plws-39474",
+      "title": "Homemade egg noodles in broth",
+      "file": "recipes/orc-plws-39474.png",
+      "sha256": "20b2c0b366f687560ab2a5e1353d9f23ae40b095e913a3077d37ea235aab4e44"
+    },
+    {
+      "recipe_id": "orc-plwb-21696",
+      "title": "Wild strawberry soup",
+      "file": "recipes/orc-plwb-21696.png",
+      "sha256": "09e33516e3aca58f52bc34e311d8a36749caa0962b3aff7b7410f8898aa41191"
+    },
+    {
+      "recipe_id": "orc-plwb-31679",
+      "title": "Four-cheese pizza",
+      "file": "recipes/orc-plwb-31679.png",
+      "sha256": "d502a3fe77752acdd931ee108d1547e3849191511944dd480749eeb669a97982"
+    },
+    {
+      "recipe_id": "orc-plws-39427",
+      "title": "Wine sago soup",
+      "file": "recipes/orc-plws-39427.png",
+      "sha256": "ea2c903be342ec2aa797c64c1167cebbb8f9c7530a887c11d79843cb101748ab"
+    },
+    {
+      "recipe_id": "orc-plws-501831",
+      "title": "Baked eggs in cheese pastry rings",
+      "file": "recipes/orc-plws-501831.png",
+      "sha256": "3fccb6f7e518b8b6123b93f6b2a45fb18bc7fc9a0e6636f1cb5a2d099aef5729"
+    },
+    {
+      "recipe_id": "orc-plws-39704",
+      "title": "Pan-seared beefsteak in butter",
+      "file": "recipes/orc-plws-39704.png",
+      "sha256": "8cc456733dfc6d5418fd5a0814ebc9b448564e804bd14aa029e69400c131763e"
+    },
+    {
+      "recipe_id": "orc-plws-546708",
+      "title": "Crispy potato pancakes",
+      "file": "recipes/orc-plws-546708.png",
+      "sha256": "afdf377524dc5391bb3fac5224bdb1023fce08c75c831768d6eee7d97867fd36"
+    },
+    {
+      "recipe_id": "orc-plws-39479",
+      "title": "Homemade cut egg noodles",
+      "file": "recipes/orc-plws-39479.png",
+      "sha256": "2734310bc93ce20da5f802b32dc490722c340ff524fa80ddf6bb53267855a5bb"
+    },
+    {
+      "recipe_id": "orc-plws-546621",
+      "title": "Bread soup in vegetable broth",
+      "file": "recipes/orc-plws-546621.png",
+      "sha256": "9bb4377687c5c99c28acdf2d45439488c8efd3bc15e2d67762b49782cb88a905"
+    },
+    {
+      "recipe_id": "orc-plws-38754",
+      "title": "Bechamel sauce with egg yolks",
+      "file": "recipes/orc-plws-38754.png",
+      "sha256": "946c517a7181561be2d2359546afd37ccb4f41dc4cccaa68f743a47ad80b3e93"
+    },
+    {
+      "recipe_id": "orc-plws-45000",
+      "title": "Toasted flour porridge with fatback",
+      "file": "recipes/orc-plws-45000.png",
+      "sha256": "bf7c7b743d9d2736e766413c4da744e86b8874528e864ff1d6b661ca0d27fde1"
+    },
+    {
+      "recipe_id": "orc-plws-44964",
+      "title": "Buckwheat groats in mushroom broth",
+      "file": "recipes/orc-plws-44964.png",
+      "sha256": "bc2342c551e6c38ddbc441b2dfd0338e17c8199b479b05fe62bdeb1feee5b8ee"
+    },
+    {
+      "recipe_id": "orc-plws-546718",
+      "title": "Broad beans with pork cracklings",
+      "file": "recipes/orc-plws-546718.png",
+      "sha256": "108cf054f872c927b3e60e02c7d982ed932bd57db56aa3f223602d33dfba8c59"
+    },
+    {
+      "recipe_id": "orc-plws-546729",
+      "title": "White beans with rendered pork fat",
+      "file": "recipes/orc-plws-546729.png",
+      "sha256": "be22755897157b71f62f8addcea55f35e7760abde8db761b8957ea59ec10be30"
+    },
+    {
+      "recipe_id": "orc-plwb-61681",
+      "title": "Bavarian buttermilk soup",
+      "file": "recipes/orc-plwb-61681.png",
+      "sha256": "43818e7d83c1ffcff76fe7af15a8b92450430a5d4b68b8d18641da1c43a2545f"
+    },
+    {
+      "recipe_id": "orc-plws-39478",
+      "title": "Choux pastry soup dumplings",
+      "file": "recipes/orc-plws-39478.png",
+      "sha256": "50227242001c8c767517e987611e2c71cbd94338b2c6d7a384bcac17a526d214"
+    },
+    {
+      "recipe_id": "orc-plws-39067",
+      "title": "Sorrel broth with poached eggs",
+      "file": "recipes/orc-plws-39067.png",
+      "sha256": "84b04e808098fc649b2d87c0897b8109a1f65caee74de9545269e304e3390860"
+    },
+    {
+      "recipe_id": "orc-plwb-20845",
+      "title": "Polish tomato soup",
+      "file": "recipes/orc-plwb-20845.png",
+      "sha256": "fb87b174815cb5d851d98913f5a253ddfd7acbda7ef2251bb546350d5c1e0c04"
+    },
+    {
+      "recipe_id": "orc-plwb-14173",
+      "title": "Greek lemon chicken soup with rice",
+      "file": "recipes/orc-plwb-14173.png",
+      "sha256": "17d328a3427e118ef526fe6a2a0e5541e8ee13df9d76179eb2d73c029d531462"
+    },
+    {
+      "recipe_id": "orc-plws-546719",
+      "title": "Potato-stuffed braised onions",
+      "file": "recipes/orc-plws-546719.png",
+      "sha256": "4ab6e46c48edbb6b809081faf6a2fb8596ef6b8cd5b240cd24a28e0bb6d24096"
+    },
+    {
+      "recipe_id": "orc-plws-546699",
+      "title": "Souffle pancake with small fish",
+      "file": "recipes/orc-plws-546699.png",
+      "sha256": "b2f418b448483e6b4b9870f283fb53bb3c7e7ec60d05f12905dce3f54014ab71"
+    },
+    {
+      "recipe_id": "orc-plwb-18752",
+      "title": "Baked stuffed tomatoes",
+      "file": "recipes/orc-plwb-18752.png",
+      "sha256": "e2e8e77317a762ad9af6bbfa4d2feb5e7818bd86f8a75e2bc1b86bb89af419bb"
+    },
+    {
+      "recipe_id": "orc-plwb-4643",
+      "title": "Lasagne Napoli",
+      "file": "recipes/orc-plwb-4643.png",
+      "sha256": "20820d9c9cf59c3138966ae5ebf2d2c19291b14c748fff8c87009b5f65be2955"
+    },
+    {
+      "recipe_id": "orc-plwb-56099",
+      "title": "Cypriot lentils and rice with onions",
+      "file": "recipes/orc-plwb-56099.png",
+      "sha256": "2e09fd7ed30b24a9fd2458740354cf20187abb7e3ebcf3283d1bfa2396e0c03c"
+    },
+    {
+      "recipe_id": "orc-plwb-61734",
+      "title": "Cullen skink",
+      "file": "recipes/orc-plwb-61734.png",
+      "sha256": "b5f108bfbd424f78151f5905003823516aca9efcb6793e0a49b4c451f25d08f2"
+    },
+    {
+      "recipe_id": "orc-plws-44944",
+      "title": "Saffron risotto Milanese-style",
+      "file": "recipes/orc-plws-44944.png",
+      "sha256": "e3e5cd2d3aabd9d56c07efe86cef0637d0a7ac7b03a60034efba1050b9633b72"
+    }
+  ]
+}

@@ -42,3 +42,8 @@ The LLM selects tools to read inventory and preferences, retrieve recipes, valid
 - What measurable criteria define a useful plan and successful agent behavior?
 
 No team approval or Inception completion is claimed by this draft.
+
+
+## Construction implementation traceability
+
+Recorded at 2026-12-08T23:43:33Z: approved Functional/NFR designs and the exact team-reviewed 45-record source adaptation batch are implemented in the single local unit. See aidlc-docs/construction/uow-01/code/code-generation-summary.md from the workflow documentation root/workspace respectively. Exact draft identity separates exception permission from saved revision; optional provenance fields carry already-approved credit/history/licence/change data into UI/events. Recipe-specific reviewed amendments do not introduce a general household/density conversion policy. All original FR/story outcomes and historical input bodies/approvals remain unchanged. Code generation review is pending, with formal live/performance/manual acceptance deferred to Build and Test; no application completion or past meeting is inferred.

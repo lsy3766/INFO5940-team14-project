@@ -77,3 +77,10 @@ Signatures below are design notation, not executable application code. Inputs/ou
 | ProviderUnavailableError / ToolFailureError / TimeoutError | Report failure with bounded user-controlled recovery; no false success, paid fallback or indefinite retry. |
 
 HTTP status values, exact schemas, preview lifetime, duplicate-key storage, decimal precision, undo conflict rules and loop/fetch caps are deferred detailed-design decisions. Categories and invariants are fixed here; all numeric caps must preserve the existing 60-second model limit and approved usability targets. No new user/product decisions are silently substituted for approved requirements.
+
+
+## December Functional Design refinements — pending artifact approval
+
+The original approved baseline and historical approvals above are preserved. The approved December Functional Design plan authorizes detailed refinements, not automatic artifact approval. See [explicit amendments](../../construction/uow-01/functional-design/business-rules.md#explicit-upstream-refinement-amendments--approved-with-functional-design) and [shared contracts](../../construction/uow-01/functional-design/domain-entities.md#shared-contract-refinements) for reviewed role/family eligibility, decimal and whole-count review, scoped permissions, current-state previews, optional atomic linked-dish completion, and conservative stock/link undo guards. These proposals require separate Functional Design artifact approval. No new deployment unit or historical team answer is implied. The final-project continuation plan supersedes the historical Inception-only stop for authorized future work.
+
+Functional Design refinement update: explicit team approval recorded at 2026-12-08T22:21:02Z. The linked amendments are approved additions; original Inception approval timestamps remain unchanged. NFR Requirements planning is authorized; no NFR artifact approval is inferred.

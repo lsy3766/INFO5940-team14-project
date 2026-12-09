@@ -1,6 +1,6 @@
 # Preparation and Team Decisions
 
-Status: Inception completed and all required artifacts explicitly approved. Stopped before Construction. See [state](../aidlc-docs/aidlc-state.md) and [audit](../aidlc-docs/audit.md). This checklist distinguishes evidenced workflow completion from unverified administrative actions and future implementation.
+Status: Inception and detailed designs approved; Construction implementation is in progress. Generated-code and Build and Test approvals remain pending. See [state](../aidlc-docs/aidlc-state.md) and [audit](../aidlc-docs/audit.md). This checklist distinguishes evidenced workflow completion from unverified administrative actions and future implementation.
 
 ## Completed setup and Inception checklist
 
@@ -28,21 +28,27 @@ Status: Inception completed and all required artifacts explicitly approved. Stop
 
 - [x] User confirms a full-team topic-selection discussion was held and resulted in the current cooking-assistant topic. See the confirmation in COLLABORATION.md and audit.md. The meeting date and detailed minutes were not supplied.
 
-## Future Construction checks — NOT started or authorized
+## Current Construction verification checklist
 
-- [ ] Verify planned Gemini Developer API model/account availability, free quotas and native tool calling; never enable billing or silently select paid services.
-- [ ] Assess permitted datasets/sites, provenance and supported URL parsing; acquire/validate at least 45 eligible complete distinct recipes with approved coverage; report shortfalls.
-- [ ] Select and pin compatible dependency releases, including Hypothesis/pytest; no installation now.
-- [ ] Perform detailed Functional/NFR design, schemas and transaction algorithms under future approvals.
-- [ ] Implement and run example/property/integration/accessibility/performance/agent-evaluation tests only after a separate Construction instruction. No tests run or results claimed now.
+- [x] Verify basic planned model metadata/text/native-tool access and official SDK round trip; preserve zero-spend/no-paid-fallback rule.
+- [ ] Independently verify continuing free quota/account billing status before the full live evaluation; no billing change is authorized.
+- [x] Inspect sources and obtain explicit approval for the exact 45-record adaptation batch; validate Chinese/Western and three-meal coverage with attribution/licence retained.
+- [x] Pin compatible dependencies in the isolated Python 3.12 environment, including installed Hypothesis/pytest.
+- [x] Obtain explicit Functional Design, NFR Requirements and NFR Design plan/artifact approvals.
+- [x] Obtain explicit Code Generation plan approval and implement the app/API/core tests.
+- [x] Finish same-stage generation checks; actual results in code-generation-summary.md.
+- [x] Obtain separate generated-code approval before Build and Test.
+- [x] Execute automated Build and Test, benchmark and ten-case live evaluation, recording actual results and failures; human acceptance separately pending.
+- [ ] Verify all five team members can run the app on fresh laptops; record only real checks.
+- [ ] Complete final presentation/demo, individual peer evaluation and actual submission/access checks.
 
 ## Historical workflow start prompt — already executed, not an instruction to restart
 
 Using AI-DLC v1.0.1, start our new cooking assistant project. Read README.md, docs/inputs/vision.md, and docs/inputs/technical-environment.md. Complete the course-required Inception stages: Requirements Analysis, User Stories, Workflow Planning, Application Design, and Units Generation. Ask clarification questions and wait for our approval at each gate. Maintain aidlc-docs/audit.md and aidlc-docs/aidlc-state.md. After we approve Units Generation, stop before Construction. Do not invent team answers or approvals.
 
-## Submission instructions pending course verification
+## Historical mid-semester submission instructions
 
-The full assignment text supplied by the user specifies November 24, 2026, 11:59 PM and one GitHub repository URL per team on Canvas, accessible without signing in. Later Canvas changes and timezone interpretation were not independently verified. Include rules, README, labelled historical inputs, all approved Inception artifacts and audit/state. No implementation is required for the recorded Inception scope.
+The full assignment text supplied by the user specifies November 24, 2026, 11:59 PM and one GitHub repository URL per team on Canvas, accessible without signing in. Later Canvas changes and timezone interpretation were not independently verified. Include rules, README, labelled historical inputs, all approved Inception artifacts and audit/state. No implementation was required for that historical Inception milestone; the final-project continuation now requires Construction/Build and Test and separate final delivery evidence.
 
 ## References
 
@@ -50,3 +56,9 @@ The full assignment text supplied by the user specifies November 24, 2026, 11:59
 - [AI-DLC v1.0.1 release](https://github.com/awslabs/aidlc-workflows/releases/tag/v1.0.1)
 - [Release provenance](aidlc-setup.json)
 - [Submission readiness review](../aidlc-docs/inception/submission-readiness-review.md)
+
+## Current Build and Test execution
+
+Current implementation explicitly approved. Automated checks now pass 71 tests; service benchmark passes 10 action groups. Formal agent evaluation failures and subsequent repairs are preserved in reports; latest full run passes 9/10 planning outcomes and 10/10 protection. Five-device, keyboard and delivery evidence remain pending in reports/team-acceptance.md. Do not use this section to infer billing/quota verification or external submission.
+
+Latest evidence: 71 passing tests; full report in aidlc-docs/construction/build-and-test/build-and-test-summary.md. Human keyboard and five-laptop records and team results approval remain pending.

@@ -332,3 +332,10 @@ No applicable extension blockers at Application Design artifact stage; no implem
 ## Artifact approval gate
 
 Review components.md, component-methods.md, services.md, component-dependency.md and this consolidated application-design.md. All five design artifacts are explicitly approved. Proceed only to Units Generation planning as requested; its plan and artifacts retain separate gates. Construction is not authorized.
+
+
+## December Functional Design refinements — pending artifact approval
+
+The original approved baseline and historical approvals above are preserved. The approved December Functional Design plan authorizes detailed refinements, not automatic artifact approval. See [explicit amendments](../../construction/uow-01/functional-design/business-rules.md#explicit-upstream-refinement-amendments--approved-with-functional-design) and [shared contracts](../../construction/uow-01/functional-design/domain-entities.md#shared-contract-refinements) for reviewed role/family eligibility, decimal and whole-count review, scoped permissions, current-state previews, optional atomic linked-dish completion, and conservative stock/link undo guards. These proposals require separate Functional Design artifact approval. No new deployment unit or historical team answer is implied. The final-project continuation plan supersedes the historical Inception-only stop for authorized future work.
+
+Functional Design refinement update: explicit team approval recorded at 2026-12-08T22:21:02Z. The linked amendments are approved additions; original Inception approval timestamps remain unchanged. NFR Requirements planning is authorized; no NFR artifact approval is inferred.

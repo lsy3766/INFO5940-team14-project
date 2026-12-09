@@ -131,3 +131,15 @@ No applicable extension blocking findings at this stage. This does not assert Co
 ## 10. Review gate
 
 Team requirements approval explicitly received and recorded at 2026-11-20T19:08:16Z. Continue to User Stories planning only, with separate plan and artifact gates. No later-stage artifact is approved by this document.
+
+
+## December Functional Design refinements — pending artifact approval
+
+The original approved baseline and historical approvals above are preserved. The approved December Functional Design plan authorizes detailed refinements, not automatic artifact approval. See [explicit amendments](../../construction/uow-01/functional-design/business-rules.md#explicit-upstream-refinement-amendments--approved-with-functional-design) and [shared contracts](../../construction/uow-01/functional-design/domain-entities.md#shared-contract-refinements) for reviewed role/family eligibility, decimal and whole-count review, scoped permissions, current-state previews, optional atomic linked-dish completion, and conservative stock/link undo guards. These proposals require separate Functional Design artifact approval. No new deployment unit or historical team answer is implied. The final-project continuation plan supersedes the historical Inception-only stop for authorized future work.
+
+Functional Design refinement update: explicit team approval recorded at 2026-12-08T22:21:02Z. The linked amendments are approved additions; original Inception approval timestamps remain unchanged. NFR Requirements planning is authorized; no NFR artifact approval is inferred.
+
+
+## Construction implementation traceability
+
+Recorded at 2026-12-08T23:43:33Z: approved Functional/NFR designs and the exact team-reviewed 45-record source adaptation batch are implemented in the single local unit. See construction/uow-01/code/code-generation-summary.md from the workflow documentation root/workspace respectively. Exact draft identity separates exception permission from saved revision; optional provenance fields carry already-approved credit/history/licence/change data into UI/events. Recipe-specific reviewed amendments do not introduce a general household/density conversion policy. All original FR/story outcomes and historical input bodies/approvals remain unchanged. Code generation review is pending, with formal live/performance/manual acceptance deferred to Build and Test; no application completion or past meeting is inferred.
