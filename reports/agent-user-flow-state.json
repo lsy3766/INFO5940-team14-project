@@ -1,0 +1,31 @@
+{
+  "environment": "isolated temporary database; AI-driven browser trial",
+  "saved_plan_count": 1,
+  "events": [
+    "undo",
+    "cook"
+  ],
+  "restored_inventory": [
+    {
+      "ingredient": "agent test lentils",
+      "amount": "125",
+      "unit": "g"
+    },
+    {
+      "ingredient": "butter",
+      "amount": "100",
+      "unit": "g"
+    },
+    {
+      "ingredient": "eggs",
+      "amount": "10",
+      "unit": "count"
+    },
+    {
+      "ingredient": "salt",
+      "amount": "10",
+      "unit": "g"
+    }
+  ],
+  "ai_proposal_saved": false
+}

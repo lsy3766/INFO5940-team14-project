@@ -1856,3 +1856,17 @@ The follow-up answer A is validated and the Functional Design plan is finalized.
 **AI Response / Actions**: Explicit authorization to commit and push current documentation/evidence updates. Whitespace and changed-file configured-key checks passed. Publish refreshed 86-test evidence, verified Pantry plan completion and current/historical status clarification. No application logic change or final team acceptance/approval inferred; Operations remains unstarted. Actual Git outcome reported after execution.
 
 ---
+
+## AI-Executed User-Flow Trial — Actual Results
+**Timestamp**: 2026-12-09T06:32:50Z
+**User Input** (English translation, not verbatim English): I want to do my user test first; please perform it and write it up for me.
+**AI Response / Actions**: Explained executor distinction and did not label this as the user personally testing. Initial localhost connection refused because no server was running; started temporary isolated database/server with 45 recipes. Real browser search/details/method/manual add/skip/save and custom Pantry first save passed. Missing-stock cooking blocked; cancellation left history empty. Restocked fictional eggs/butter/salt, explicitly confirmed one cooking and one undo; inventory restored to 10 eggs, 100g butter, 10g salt and original Cook event preserved. One actual hosted AI proposal produced 15 dishes, readable validation passed, skeleton visible; no AI Save performed. Isolated readback confirmed one saved manual plan and two cook/undo events. 22 selected API/AppTest/domain checks passed in 3.92s; JUnit and sanitized temporary state saved. Two transient UI locator timeouts were resolved by fresh observations, not concealed as product pass evidence. Stopped temporary server/cleaned test directory, no original runtime DB used. Wrote English AI-executed report; human/member rows and final stage approval remain pending. No code change, commit/push or Operations.
+
+---
+
+## User-Flow Evidence Publication Authorization
+**Timestamp**: 2026-12-09T18:26:37Z
+**User Input** (English translation, not verbatim English): Commit and push the current changes.
+**AI Response / Actions**: Explicit authorization to publish AI-operated user-flow report, 22-case JUnit, sanitized fictional state and associated plan/state/audit/team-evidence references. Changed-file credential and whitespace checks passed. Human/member acceptance and final Build and Test approval remain pending; no new implementation or Operations authorization. Actual Git outcome reported after command execution.
+
+---

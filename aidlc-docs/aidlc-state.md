@@ -413,3 +413,7 @@ Recorded 2026-12-09T06:10:25Z. Actual full seeded run: 86 passed in 6.34s; repor
 - [ ] Explicit team approval of final Build and Test results; stop before Operations.
 
 No human/member evidence invented, no new live model/performance run, commit or push.
+
+## AI-Operated User-Flow Trial
+
+Recorded 2026-12-09T06:32:50Z. Codex executed an isolated browser journey plus 22 selected automated checks, all passed. Browser saved one manual plan with explicit skips, saved fictional stock, blocked insufficient-stock cooking, cancelled without history, confirmed cooking, undid it and verified balances restored. One actual hosted 15-slot AI proposal passed validation and remained unsaved. Report: ../reports/agent-user-flow-test.md. Human/member/fresh-laptop evidence and final team approval remain pending. No new implementation or Operations.

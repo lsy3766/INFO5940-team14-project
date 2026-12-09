@@ -33,3 +33,11 @@ Attempt 04: 9/10 planning successes (six valid plans, three correct infeasibilit
 - [x] Synchronize current README/state/baseline/instructions to 86 tests; preserve dated 84/71-test historical results.
 - [x] Mark verified Pantry implementation/regressions complete and supersede old open-defect notices.
 - [x] Record automated functional coverage separately from unperformed human acceptance and final approval.
+
+## AI-executed user-flow trial
+
+- [x] Run isolated API-backed UI/domain user-flow checks: 22 passed; separate JUnit retained.
+- [x] Execute browser search/details/manual plan/custom Pantry/shortage/cancel/confirm/undo in temporary state; verify restored balances.
+- [x] Execute one live browser AI proposal, verify skeleton/readable validation and no auto-save.
+- [x] Stop temporary server, preserve sanitized evidence and write AI-labelled report.
+- [ ] Human team personally accepts latest functionality and explicitly approves final results; AI trial does not complete this gate.
