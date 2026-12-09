@@ -1,6 +1,6 @@
 # Build and Test Summary
 
-Status: Automated execution and instruction artifacts complete; automated gates PASS. Human functional acceptance, five-laptop evidence and team review remain pending. Construction is not asserted fully accepted. Operations is outside scope.
+Status: Automated execution and instruction artifacts complete; automated gates PASS. Five own-laptop runs and Yuyi Long fresh-laptop README setup on 2026-12-09 are team-confirmed. Shared functional acceptance/plan-save retest and team approval remain pending. Construction is not asserted fully accepted. Operations is outside scope.
 
 ## Actual build / execution
 
@@ -19,7 +19,7 @@ Initial network-restricted evaluation failed access; separately authorized netwo
 
 | Requirement | Actual evidence / remaining limit |
 | --- | --- |
-| QN-01 capacity/local operation | 45 real recipes, 100 stock lines, 15-slot saved plan, 100 initial events benchmark; localhost health passed. Five-device verification pending. |
+| QN-01 capacity/local operation | 45 real recipes, 100 stock lines, 15-slot saved plan, 100 initial events benchmark; localhost health passed. Five personal runs and one fresh-laptop setup team-confirmed; not independently observed by Codex. |
 | QN-02 latency | All service actions pass; browser/image timing on team hardware not certified. |
 | QN-03/04 bounded calls/cost | Controlled deadline/call/revision/failure tests and actual provider failures; no automatic retries/paid fallback. Billing/quota status not independently verified. |
 | QN-05/06/07 atomicity/idempotency/undo | API, fault/reopen/replay, stateful and conflicting-undo tests passed. |

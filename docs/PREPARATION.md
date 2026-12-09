@@ -39,7 +39,8 @@ Status: Inception, detailed designs and the prior generated-code gate approved. 
 - [x] Finish same-stage generation checks; actual results in code-generation-summary.md.
 - [x] Obtain separate generated-code approval before Build and Test.
 - [x] Execute automated Build and Test, benchmark and ten-case live evaluation, recording actual results and failures; human acceptance separately pending.
-- [ ] Verify all five team members can run the app on fresh laptops; record only real checks.
+- [x] Team confirmed all five members personally ran the app on their own laptops.
+- [x] Team confirmed Yuyi Long completed fresh-laptop README installation on 2026-12-09.
 - [ ] Complete final presentation/demo, individual peer evaluation and actual submission/access checks.
 
 ## Historical workflow start prompt — already executed, not an instruction to restart

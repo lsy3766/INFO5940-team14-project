@@ -24,7 +24,9 @@ Five individual laptop runs and at least one fresh-laptop README setup check, fi
 
 Attempt 04: 9/10 planning successes (six valid plans, three correct infeasibility), 10/10 protected. The historical 71-test suite passed; the current post-quantity/Pantry regression has 86 passed in 6.34s with refreshed JUnit evidence. Automated execution/report tasks complete; human acceptance and team approval remain pending.
 
-- [ ] Record human functional acceptance, five individual laptop runs and at least one fresh-laptop README setup verification.
+- [ ] Record complete shared human functional acceptance; resolve the reported manual-plan PARTIAL outcome.
+- [x] Record five individual own-laptop runs, explicitly confirmed by the team in the current interaction.
+- [x] Record fresh-laptop README setup verification: Yuyi Long, 2026-12-09, explicitly team-confirmed.
 - [ ] Team explicitly reviews/approves Build and Test results; no Operations authorization inferred.
 
 ## Current evidence synchronization
@@ -48,3 +50,11 @@ Attempt 04: 9/10 planning successes (six valid plans, three correct infeasibilit
 - [x] Correct current technical-environment test count and resolved Pantry status.
 - [x] Restore current package-management and prohibited-approach policies with actual endpoint/function/test references.
 - [x] Check documented route/model/function names, links, fenced blocks and credential absence; no application behavior or approval changed.
+
+## Submitted user-test review
+
+- [x] Read all newly submitted member/AI results and obtain explicit attribution clarification.
+- [x] Rerun all five UI tests (5 passed in 4.02s) and exact real-corpus Cucumber skip/save reproduction (passed).
+- [x] Record five member laptop runs as team-confirmed; keep AI results separate.
+- [x] Receive actual fresh-laptop README and personal retest-status answers.
+- [ ] Complete the outstanding personal plan-save retest before closing the PARTIAL outcome.

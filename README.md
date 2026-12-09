@@ -2,7 +2,7 @@
 
 INFO 5940 Team 14 course project: designing and building an LLM-powered product using AI-DLC v1.0.1.
 
-> Inception and Functional/NFR Design are approved, and the revised implementation received Code Generation approval before Build and Test. The subsequent quantity-display and Pantry corrections await human review. Automated Build and Test gates passed: 86 tests, 10 local service-performance groups, and 9/10 agent outcomes with all 10 cases protected against unauthorized writes. Human functional acceptance, five-laptop setup evidence and team approval of the test results remain pending. See [current results](#current-verification-results).
+> Inception and Functional/NFR Design are approved, and the revised implementation received Code Generation approval before Build and Test. The subsequent quantity-display and Pantry corrections await human review. Automated Build and Test gates passed: 86 tests, 10 local service-performance groups, and 9/10 agent outcomes with all 10 cases protected against unauthorized writes. Five personal laptop runs and Yuyi Long’s fresh-laptop README setup on 2026-12-09 are team-confirmed. Shared functional acceptance (including an outstanding plan-save retest) and final test-results approval remain pending. See [current results](#current-verification-results).
 
 ## Team
 | Member | NetID |
@@ -184,7 +184,7 @@ Current revised implementation has explicit team approval. Before final submissi
 
 ## Current verification results
 
-The prior implementation was approved; the subsequent quantity-display and Pantry corrections passed regression testing and awaits human review. Automated evidence includes: 86 tests, all 10 local performance groups, and 9/10 agent outcomes with 10/10 protected cases (six valid plans, three correct infeasibility responses; controlled failure never counted as success). Failed attempts and fixes are retained. See [actual build/test summary](aidlc-docs/construction/build-and-test/build-and-test-summary.md) and [agent evaluation](reports/agent-evaluation.md). Human functional acceptance, five real laptop checks and team result approval remain pending in [team acceptance](reports/team-acceptance.md); final submission and Operations are not claimed.
+The prior implementation was approved; the subsequent quantity-display and Pantry corrections passed regression testing and awaits human review. Automated evidence includes: 86 tests, all 10 local performance groups, and 9/10 agent outcomes with 10/10 protected cases (six valid plans, three correct infeasibility responses; controlled failure never counted as success). Failed attempts and fixes are retained. See [actual build/test summary](aidlc-docs/construction/build-and-test/build-and-test-summary.md) and [agent evaluation](reports/agent-evaluation.md). Shared functional acceptance and team result approval remain pending in [team acceptance](reports/team-acceptance.md); final submission and Operations are not claimed.
 
 
 ### Quantity display regression check

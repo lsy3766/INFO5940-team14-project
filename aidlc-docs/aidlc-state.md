@@ -6,7 +6,7 @@
 - Project Type: Greenfield
 - Start Date: 2026-11-20T18:18:18Z
 - Current Stage: CONSTRUCTION — Build and Test (Automated Gates Passed; Human Acceptance / Review Pending)
-- Current Status: Revised implementation approved at the recorded Code Generation gate; subsequent quantity-display and Pantry corrections await human review. Current offline suite: 86 tests pass, 10 performance groups pass, final frozen agent run 9/10 planning outcomes and 10/10 protected cases. Earlier failed runs retained. Build/test instructions and actual summary generated. Human functional acceptance and five-laptop evidence plus team result review pending; Construction not finally accepted, Operations outside scope.
+- Current Status: Revised implementation approved at the recorded Code Generation gate; subsequent quantity-display and Pantry corrections await human review. Current offline suite: 86 tests pass, 10 performance groups pass, final frozen agent run 9/10 planning outcomes and 10/10 protected cases. Earlier failed runs retained. Build/test instructions and actual summary generated. Five own-laptop runs explicitly confirmed by team; Yuyi Long fresh-laptop README setup confirmed for 2026-12-09; shared functional acceptance and final result review pending; Construction not finally accepted, Operations outside scope.
 - Scope: Latest user instruction authorizes final-project continuation through Construction/Build and Test with explicit stage gates; stop before Operations. Prior Inception-only scope is historical, not an active prohibition.
 - Current repository language: English. Historical discussion and extension prompts used Chinese; the audit now provides a labelled English translation with original Git provenance.
 
@@ -421,3 +421,11 @@ Recorded 2026-12-09T06:32:50Z. Codex executed an isolated browser journey plus 2
 ## Technical Environment and Trial Metadata Correction
 
 Recorded 2026-12-09T18:41:38Z. Current technical environment now states 86 passing tests and resolved Pantry correction, with current package/prohibited-use/API/function/test references. AI-trial runtime corrected to project Python 3.12.16 based on actual launch chain; original 3.9.13 report-generator value and cause retained in a dated note with separate verification evidence. No code/model/approval or human-acceptance change.
+
+## Submitted Member-Test Review
+
+Recorded 2026-12-09T22:21:05Z. All five personal own-laptop launches confirmed by team; separate Codex test is not being assigned to members. Received partial/manual-input/cancel outcomes rather than full feature acceptance. The reported Cucumber skip/save issue did not reproduce in the isolated real-corpus run (zero remaining open meals, save successful, stock unchanged); five UI tests also pass. Fresh-laptop README evidence and personal retest clarification remain pending, as does explicit final Build and Test approval.
+
+## Member-Test Attribution Correction and Fresh Setup Confirmation
+
+Recorded 2026-12-09T22:22:47Z. Removed incorrect current-table paragraphs claiming member test flows came from one shared Codex session. Team confirmed five personal runs and Yuyi Long fresh-laptop README setup on 2026-12-09. Earlier isolated AI report remains separate genuine evidence. Danying has not personally retested skip/save; PARTIAL remains open, as do shared functional acceptance and final Build and Test approval. No approval inferred or historical audit rewritten.

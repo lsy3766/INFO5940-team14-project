@@ -1891,3 +1891,24 @@ The follow-up answer A is validated and the Functional Design plan is finalized.
 **AI Response / Actions**: Explicit authorization to commit/push current technical environment corrections, corrected AI-trial interpreter metadata, separate interpreter verification and associated plan/state/audit. Changed-file configured-key and whitespace checks passed. No application logic change or human/final acceptance approval implied. Actual Git result will be reported after execution.
 
 ---
+
+## Submitted User Test Review and Attribution Confirmation
+**Timestamp**: 2026-12-09T22:21:05Z
+**User Inputs** (English translations, not verbatim English): User test has been filled in; process it. Follow-up: check what issues remain. Clarification reply: all five personally ran it; the AI paragraph is just another separate test.
+**AI Response / Actions**: Read 79adece team acceptance update. Initially flagged member rows versus separate Codex attribution ambiguity, asked and received the explicit team confirmation; recorded all five own-laptop runs based on that statement, not an invented independent observation. Do not infer fresh-laptop installation, complete functional acceptance or final approval. Five UI tests passed in 4.02s. Exact real-corpus Cucumber add/skip/save AppTest passed: 45 recipes, all fourteen empty meals skipped, save enabled/succeeded, stock unchanged. Stored sanitized follow-up JSON and retained original PARTIAL observation pending personal retest. Asked fresh-laptop/name/date and personal skip/save retest questions; awaiting answers. Updated team evidence, plan/state and question file. No app change, live model call, human/member test fabrication, final approval, commit/push or Operations.
+
+---
+
+## Correction of Member-Test Attribution / Received Clarifications
+**Timestamp**: 2026-12-09T22:22:47Z
+**User Inputs** (English translations, not verbatim English): Fresh-laptop README check: Yuyi Long, 2026-12-09. Personal skip/save retest: not yet performed, keep pending. Follow-up correction: the claim that these steps came from a single Codex session is incorrect; delete those paragraphs.
+**AI Response / Actions**: Removed the erroneous duplicate member-flow attribution/list from the current team acceptance document and Shuyue row. Retained genuine separate isolated AI trial report without attributing member actions to it. Recorded five member personal runs and the explicitly confirmed Yuyi fresh setup, answered Q2 A/Q3 C without inventing dates/versions or final approval, synchronized current state/plan/README/baseline/preparation. Original PARTIAL outcome is not overwritten by automated retest success. Historical audit ambiguity remains as historical investigation, superseded by this explicit correction; no original replies/approvals deleted. Final shared functional acceptance and team Build and Test approval remain pending. No code change, model call, commit/push or Operations.
+
+---
+
+## Acceptance Record Correction Publication
+**Timestamp**: 2026-12-09T22:23:32Z
+**User Input** (English translation, not verbatim English): Commit and push these changes.
+**AI Response / Actions**: Explicit authorization to publish member-test attribution corrections, confirmed five personal laptop runs/Yuyi fresh setup, actual clarification answers and isolated follow-up evidence with synchronized state/plans/docs. Whitespace and changed-file configured-key checks passed. Danying personal retest and final Build and Test approval remain pending; no approval or Operations inferred. Git outcome reported after execution.
+
+---

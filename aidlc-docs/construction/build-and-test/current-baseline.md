@@ -24,7 +24,7 @@ The audit entry "Code Approval / Build and Test Start" at 2026-12-09T01:44:05Z r
 
 Human functional acceptance may use the mouse; dedicated and embedded mandatory keyboard checks are excluded by the user's subsequent scope decision. Existing keyboard support is retained but not specifically verified. No accessibility certification is claimed.
 
-Pending: actual human functional acceptance, each of five members running on their own laptop, at least one fresh-laptop README setup verification, final team review/approval of Build and Test. Video, public-link checks, individual peer evaluation and Canvas submission require actual external evidence. Stop before Operations. No commit or push is performed by this correction.
+Team confirmed all five personal laptop runs and Yuyi Long fresh-laptop README setup on 2026-12-09. Pending: shared human functional acceptance, Danying’s personal plan-save retest, and final team review/approval of Build and Test. Video, public-link checks, individual peer evaluation and Canvas submission require actual external evidence. Stop before Operations. No commit or push is performed by this correction.
 
 Pantry custom selection now reruns outside the explicit-submit form; custom naming, first successful save and invalid-name recovery are covered. Automated AppTest evidence does not count as human acceptance.
 

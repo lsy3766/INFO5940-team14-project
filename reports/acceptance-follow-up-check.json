@@ -1,0 +1,12 @@
+{
+  "executor": "Codex / isolated Streamlit AppTest with real in-process API",
+  "recipe": "Cucumber and daikon salad",
+  "catalogue_count": 45,
+  "save_disabled_before_skip": true,
+  "empty_unskipped_meals_after_skip": 0,
+  "save_enabled_after_skip": true,
+  "saved_plan_count": 1,
+  "skipped_meals": 14,
+  "inventory_version": 0,
+  "result": "PASS; reported partial result not reproduced in settled isolated UI run"
+}
