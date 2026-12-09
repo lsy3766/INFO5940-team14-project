@@ -2,7 +2,7 @@
 
 INFO 5940 Team 14 course project: designing and building an LLM-powered product using AI-DLC v1.0.1.
 
-> Inception and detailed Functional/NFR Design are approved. Construction code generation is in progress: the local app, API, reviewed 45-recipe catalogue and tests have been implemented. Generated-code approval and comprehensive Build and Test evidence remain separate gates; no final evaluation/performance success is claimed.
+> Inception, Functional/NFR Design and the current implementation are approved. Automated Build and Test gates passed: 71 tests, 10 local service-performance groups, and 9/10 agent outcomes with all 10 cases protected against unauthorized writes. Complete human keyboard walkthrough, five-laptop setup evidence and team approval of the test results remain pending. See [current results](#current-verification-results).
 
 ## Team
 | Member | NetID |
@@ -14,18 +14,18 @@ INFO 5940 Team 14 course project: designing and building an LLM-powered product 
 | Shining Cao | sc3625 |
 
 ## Problem and rationale
-Our cooking assistant aims to help users decide what to eat. It will consider preferences, available ingredients, serving counts, and time when proposing meals. LLMs help interpret natural-language requests and feedback, ask clarifying questions, and explain recommendations. The audience is people who cook for themselves or others and need help deciding what to eat; success criteria are defined in the [approved requirements](aidlc-docs/inception/requirements/requirements.md).
+Pantry & Plan helps people decide what to cook, organize five days of meals and track ingredients. It combines saved preferences, inventory, serving counts and time limits with a source-attributed recipe library. The LLM selects dishes for natural-language planning requests and revises proposals using validation feedback. The audience is people who cook for themselves or others and need help deciding what to eat; success criteria are defined in the [approved requirements](aidlc-docs/inception/requirements/requirements.md).
 
 ## LLM integration
-The agent uses explicit tools to retrieve recipes, read inventory, validate meal plans, and revise proposals based on results. Quantity calculations and inventory writes are handled by deterministic application logic. The product model is Google Gemini Developer API `gemini-3.5-flash-lite`, free tier only. A real official-SDK native-tool round trip passed; future quotas and account billing tier are not independently guaranteed; OpenAI Codex is the planned development assistant, using AI-DLC v1.0.1.
+The coordinator retrieves eligible recipes and reads preferences/inventory before calling the model. The model selects recipes and invokes the native validate_plan tool; deterministic feedback can drive one bounded revision. Read-only day/meal candidate guidance helps avoid adjacent-day main-family repetition. Quantity calculations and inventory writes are handled by deterministic application logic. The product model is Google Gemini Developer API `gemini-3.5-flash-lite`, free tier only. A real official-SDK native-tool round trip passed; future quotas and account billing tier are not independently guaranteed; OpenAI Codex was used as the coding agent with AI-DLC v1.0.1. The product does not require an OpenAI API key or a Codex subscription to run.
 
-## Approved scope and future feasibility
+## Final scope and technical baseline
 The approved product scope supports personalized five-day menus covering breakfast, lunch, and dinner, a recipe library, manually maintained inventory, shopping-list generation, and changes to meals. Users can select a dish they actually cooked, review and correct estimated ingredient usage, and confirm inventory deductions. The agent can then suggest adjustments to remaining meals. Menus are suggestions that users can dynamically adjust at any time; planning does not consume inventory. Users customize party size, and the agent proposes an appropriate combination of dishes and scaled quantities, subject to user changes. Cookware constraints are excluded.
 
-The local technical baseline is Python 3.12, FastAPI, Streamlit, SQLite, and pytest. Recipes are retrieved from a source-attributed local collection (RAG), supplemented by supported public recipe URLs. General live internet search is outside the MVP scope. Dependencies are pinned in requirements.txt and requirements-dev.txt. The team explicitly approved the source-derived recipe adaptations; attribution and CC BY-SA 4.0 data terms are retained in data/recipes. Polish Wikibooks is the current supported public URL host, with a bounded safe-fetch path and pasted-source review fallback. Full live usefulness/performance and fresh-laptop verification remain Build and Test work.
+The local technical baseline is Python 3.12, FastAPI, Streamlit, SQLite, and pytest. Recipes use keyword retrieval from a source-attributed local catalogue, with supported public URL import and explicit source review. General live internet search is outside the MVP scope. Dependencies are pinned in requirements.txt and requirements-dev.txt. The team explicitly approved the source-derived recipe adaptations; attribution and CC BY-SA 4.0 data terms are retained in data/recipes. Polish Wikibooks is the current supported public URL host, with a bounded safe-fetch path and pasted-source review fallback. Actual automated evaluation/performance results are linked below; fresh-laptop and complete human keyboard verification remain pending.
 
 ## Collaboration plan
-The confirmed collaboration plan is two one-hour meetings each week, combining online and in-person sessions, with WeChat communication between meetings. This is a planned arrangement, not a claim that any meetings have already taken place. Work is organized into five responsibilities described in [the collaboration plan](docs/COLLABORATION.md). Confirmed responsibilities are listed below; module ownership is shared, with no exclusive coding assignments. One workflow operator runs the shared AI-DLC workflow; all members participate in questions, review, and approval. These responsibilities coordinate participation rather than split Inception artifacts into independently generated workflows.
+The confirmed collaboration plan is two one-hour meetings each week, combining online and in-person sessions, with WeChat communication between meetings. This is a planned arrangement, not a claim that any meetings have already taken place. Work is organized into five responsibilities described in [the collaboration plan](docs/COLLABORATION.md). Confirmed responsibilities are listed below; module ownership is shared, with no exclusive coding assignments. One workflow operator runs the shared AI-DLC workflow; all members participate in questions, review, and approval. These responsibilities coordinate participation rather than split Inception artifacts into independently generated workflows. Recorded team decisions include the clarification answers, reviewed 45-recipe adaptation approval, design/code approvals and UI feedback that led to recipe cards, icon navigation and clearer actual-use quantities. These decisions and follow-up fixes are preserved in audit.md; no unrecorded meetings are claimed.
 
 | Responsibility | Confirmed member |
 | --- | --- |
@@ -47,20 +47,96 @@ AI-DLC v1.0.1 rules are installed in AGENTS.md and .aidlc-rule-details/; release
 
 ## Run locally (Python 3.12)
 
-From the repository root, with Python 3.12 installed:
+Install [Python 3.12](https://www.python.org/downloads/) and Git. Clone the repository if you do not already have a checkout:
+
+```sh
+git clone https://github.com/lsy3766/INFO5940-team14-project.git
+cd INFO5940-team14-project
+```
+
+Run all following commands from the repository root (the folder containing README.md, app/ and .env.example).
+
+### 1. Install dependencies
+
+macOS / Linux:
 
 ```sh
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements-dev.txt
+```
+
+Windows PowerShell:
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements-dev.txt
+```
+
+If PowerShell blocks activation, use `.\.venv\Scripts\python.exe` in place of `python` for the remaining commands; changing execution policy is not required. Python must be 3.12; the project pins runtime and test dependencies. A virtual environment without pip can be recreated with the standard venv commands above, or use its existing environment manager. Do not mix system Python packages with the project environment.
+
+### 2. Obtain your own Gemini API key
+
+The product uses **Google Gemini Developer API**, model **`gemini-3.5-flash-lite`** (configured in app/config.py). A key is needed for AI planning, not for browsing recipes, manual planning, Pantry, shopping or recording cooking. The public repository does not include the team's key.
+
+Open [Google AI Studio's API Keys page](https://aistudio.google.com/apikey), sign in, select/create the appropriate project and create a key. Follow Google's [official key setup instructions](https://aistudio.google.com/docs/api-key) if project import or permissions are needed. Check your project's model access, free-tier eligibility and remaining quota in AI Studio; a key alone does not guarantee them. Keep the approved free-only setup: do not enable billing or substitute a paid model to resolve access/quota failures.
+
+### 3. Configure the key locally
+
+Copy `.env.example` to a file named **`.env` in the repository root**, using your editor or file manager. If `.env` already exists, edit it rather than replacing it. Fill only your own value after the equals sign:
+
+```dotenv
+GEMINI_API_KEY=YOUR_OWN_GEMINI_API_KEY
+```
+
+`YOUR_OWN_GEMINI_API_KEY` is an example placeholder, not a working key. Save the actual key only on your computer. Do not put it in README, source code, browser forms, screenshots, recorded videos, issue reports or Git. `.env` is ignored; `.env.example` must stay empty of real credentials. If a real key is exposed, revoke/replace it in AI Studio.
+
+The application's actual loading order is:
+
+1. A nonempty **GEMINI_API_KEY process environment variable** takes precedence.
+2. Otherwise, the backend reads the **GEMINI_API_KEY line in `.env` relative to the current working directory**.
+
+This application explicitly reads GEMINI_API_KEY; setting GOOGLE_API_KEY alone does not configure it. It reads the key at backend startup, so **stop both processes with Ctrl-C and restart after adding/changing it**. A stale process environment value overrides a corrected `.env`; clear/update that value if needed. The key is used server-side by the official Google SDK and is not a UI setting. The model is fixed in app/config.py; an arbitrary model variable in `.env` will not change it.
+
+The optional COOKING_DB line in `.env.example` documents the default path. Unlike the key, **COOKING_DB is read only from the process environment**, not from `.env`. Leave the default `.local/cooking-assistant.sqlite3` unless you intentionally need a separate local state file.
+
+With the virtual environment active, verify presence without printing the key:
+
+```sh
+python -c "from app.config import read_key; print('Key loaded' if read_key() else 'Key missing')"
+```
+
+This is a local configuration check, not an API request, model-access test or quota guarantee.
+
+### 4. Initialize and start
+
+```sh
 python -m scripts.validate_corpus
 python -m scripts.init_demo
 python -m scripts.run_local
 ```
 
-On Windows, use the Python 3.12 launcher to create the same environment and activate .venv/Scripts/activate instead. Exact fresh-machine results still need to be recorded by each teammate. Open http://127.0.0.1:8501 ; the API runs on http://127.0.0.1:8000 with interactive API documentation at /docs. Both processes bind to localhost. Ctrl-C stops them. Initialisation adds missing approved catalogue entries without resetting inventory, profile, plans, history or existing recipe edits; it can safely be rerun to finish an interrupted seed import.
+Open [Pantry & Plan](http://127.0.0.1:8501/); API documentation is at [localhost:8000/docs](http://127.0.0.1:8000/docs). Both processes bind localhost. Ctrl-C stops both. Initialization adds missing approved catalogue entries without resetting inventory, preferences, plans, history or existing recipe edits; it can safely finish an interrupted seed import. Run initialization before the first launch.
 
-For hosted planning, configure GEMINI_API_KEY in your ignored local .env or process environment. If .env already exists, keep it; do not overwrite it with the template. .env.example contains only empty placeholders. The key remains backend-only. Never paste it into UI forms, commits, evaluation evidence or issue reports. Without a key, local library/inventory/cooking flows work and hosted planning reports a clear limitation. Use the approved free-only account; the app cannot independently promise free quota or enable billing.
+### 5. Use and verify AI planning
+
+In **Preferences**, save your diner count, exclusions and meal-time limits. Open **My plan → Let AI plan for me**, enter a request such as “Plan varied meals within my saved preferences,” and choose **Create a five-day proposal**. Network access and valid model credentials are needed here. Review the resulting meals and readable Planning activity. A valid proposal is still an unsaved draft; **Save my plan** is explicit and never deducts stock. A needs-review response requires resolving findings or explicitly reviewing permitted soft exceptions; exclusions cannot be relaxed. Missing candidates, access/quota errors and timeouts are not successful plans.
+
+### Setup and API troubleshooting
+
+| Symptom | What to check |
+| --- | --- |
+| Key missing | Use the repository root, verify the filename is `.env` rather than `.env.txt`, and fill GEMINI_API_KEY. Run the presence-only check above. |
+| Key changed but planning still fails | Restart both processes. Check whether a nonempty process variable overrides `.env`; do not print the key to diagnose it. |
+| ModelUnavailable | The app deliberately groups credential, access, quota and network failures into a safe message. Check AI Studio project/key/model permissions, quota and internet connectivity; consult [Google's troubleshooting guide](https://aistudio.google.com/docs/troubleshooting). Do not assume every such error is an invalid key. |
+| Quota exhausted or provider busy | Stop repeated attempts, check AI Studio usage and wait before explicitly starting another proposal. The app has no automatic failure retries or paid fallback. |
+| Model access differs on another account | Verify access to the configured exact model. Do not silently replace it; any model change needs the team's workflow review. Manual features remain usable. |
+| Timeout | Proposals have a 120-second overall budget, at most three calls/one requested revision and at most 60 seconds per call. No plan is saved by a timeout; review the limitation before an explicit retry. |
+| Port 8000/8501 already in use | Stop the previous local launcher. The UI expects the API on 127.0.0.1:8000; changing only one port will break the connection. |
+| ModuleNotFoundError | Use the activated Python 3.12 environment and install requirements-dev.txt from the repository root. |
+
+For health checks, API `/health` and UI `/_stcore/health` should return 200, but neither checks Gemini access. Each teammate must still follow these instructions on their own laptop and record real results in [team acceptance](reports/team-acceptance.md).
 
 ## Using Pantry & Plan
 
@@ -83,6 +159,15 @@ python -m compileall -q app scripts tests
 python -m scripts.evaluate_agent
 ```
 
+Optional performance and hosted evaluation commands:
+
+```sh
+python -m scripts.benchmark_local
+python -m scripts.evaluate_agent --run-live --case-spacing-seconds 15
+```
+
+The benchmark uses isolated local data. The live evaluation sends fictional scenarios to the configured Gemini model and consumes provider quota; it is not required just to launch the app. Default evaluate_agent (without --run-live) only lists cases.
+
 Examples, API/UI/integration tests and Hypothesis properties run offline with fictional fixtures and isolated temporary databases. Shrinking stays enabled; CI uses seed 594014 and reproduction blobs. Generated CI configuration is not proof that remote CI has run. scripts.evaluate_agent without --run-live only displays frozen cases. Build and Test is now authorized: local performance execution and actual agent evaluation attempts are recorded under reports/ and aidlc-docs/construction/build-and-test/. Earlier failed evaluations remain visible; inspect the current summary rather than treating test generation as passing evidence. See reports/agent-evaluation.md; do not invent results from script generation.
 
 ## Local state and manual backup/restore
@@ -93,9 +178,9 @@ To restore, stop all processes, retain a safety copy of current complete state, 
 
 ## Source data licence and submission boundaries
 
-The 45 source-derived adaptations are shared under CC BY-SA 4.0; see [data licence](data/recipes/LICENSE.md), [source manifest](data/recipes/source-manifest.json) and [original/proposed review snapshot](data/recipes/proposed-adaptations.json). Preserve author credits, source/history links, machine-translation disclosure and changes. This does not impose a new licence on unrelated application code. No images were imported. Test fixtures are fictional and never count toward real corpus acceptance.
+The 45 source-derived adaptations are shared under CC BY-SA 4.0; see [data licence](data/recipes/LICENSE.md), [source manifest](data/recipes/source-manifest.json) and [original/proposed review snapshot](data/recipes/proposed-adaptations.json). Preserve author credits, source/history links, machine-translation disclosure and changes. This does not impose a new licence on unrelated application code. No source-recipe photographs were copied; the 45 separate AI-generated illustrations and their recipe mapping are documented in [the media manifest](assets/food/manifest.json). Test fixtures are fictional and never count toward real corpus acceptance.
 
-Current revised implementation has explicit team approval. Before final submission: finish Build and Test acceptance with actual results, verify fresh-laptop setup with all five members, complete the course presentation/demo and individual peer evaluation, review sensitive content and explicitly authorize Git commit/push. Nothing in this README asserts those external steps occurred.
+Current revised implementation has explicit team approval. Before final submission: finish Build and Test acceptance with actual results, verify fresh-laptop setup with all five members, complete the course presentation/demo and individual peer evaluation, review sensitive content and verify repository access/submission. The current implementation and automated evidence were committed and pushed in aef7fdc; this does not assert that final course submission or human acceptance occurred.
 
 ## Current verification results
 

@@ -1,0 +1,46 @@
+# Final Assignment Compliance Review
+
+Status: Substantial repository work is present and automated gates pass, but the final assignment is **not yet fully submission-ready**. This review does not approve Build and Test, invent human acceptance or submit anything.
+
+Source: the team's supplied final-project assignment, especially Steps 3–7, Before you submit and rubric A–D. Local review performed after README corrections; remote repository checked without credentials. No new live model calls or full-suite rerun were needed for this documentation/content review.
+
+## Requirement-by-requirement findings
+
+| Requirement | Evidence and assessment |
+| --- | --- |
+| Same repository; AI-DLC v1.0.1 | PASS. Official release ZIP digest matches docs/aidlc-setup.json; all 31 rule-detail files and AGENTS.md match the official release bytes, with no missing/modified files. |
+| Correct source/docs locations | PASS. Application/tests/data at root; no Python application files under aidlc-docs. 31 specifically checked required paths all exist. |
+| Inception artifacts | PRESENT. Requirements, stories/personas, execution plan, five application-design files and three unit files exist. See consistency items below before final sign-off. |
+| Per-unit Construction artifacts | PRESENT. One UOW-01, approved Functional/NFR plans and artifacts, code-generation plan and five code summaries; Infrastructure Design intentionally skipped for local-only scope. |
+| Questions answered | No blank anchored [Answer]: tags found: 39 in Inception (including continuation persona question) and 20 in Construction. These tag counts are not a new count of the original 38 milestone questions or proof that every free-text exchange is fully transcribed. |
+| Real Build and Test | PASS automated evidence. JUnit contains 71 tests; report records 71 passed. Ten local service-performance groups pass. Latest fixed full agent run passes 9/10 planning outcomes and 10/10 protected cases, with all failed attempts retained. Six valid plans and three correct infeasibility outcomes, not nine valid plans. |
+| Final stage approval/state | NOT COMPLETE. Team has not explicitly approved Build and Test results. Top-level state correctly leaves human acceptance/review pending. Course requires final unit/stage completion and no Operations start. |
+| README Step 5 | CURRENT LOCAL CONTENT COVERED. Full names/NetIDs, actual coding agent/version, product/LLM/scope/collaboration, installation/settings/key acquisition/start/test instructions included. Missing fresh-laptop evidence prevents certifying the instructions have been followed by another teammate. Latest README updates are not yet on GitHub. |
+| Vision/technical environment/upstream consistency | NEEDS CLEANUP. Historical originals are properly labelled, but latest appended implementation notes still say code review is pending and live/performance checks deferred. Some precise tool-surface documentation differs from implementation; see below. |
+| Team laptop requirement | NO COMPLETION EVIDENCE. reports/team-acceptance.md honestly has five not-recorded rows. Course asks everyone to run on their own laptop and at least one teammate to follow README on a fresh laptop. Do not tick from assumptions. |
+| Video | NOT VERIFIED. No final video link/recording supplied in current evidence. One video must contain presentation first (5–7 minutes) then demo (5–7 minutes), total about 10–14 minutes. Presentation must cover product/technical choices, planned versus built, and specific AI-DLC experience/critique; demo must visibly show model work and integrated user flows. |
+| Peer evaluation | NOT VERIFIED. Every student must complete their own Canvas peer evaluation. This cannot be inferred from Git files. |
+| Public links | Repository PASS in anonymous HTTP/API checks: 200, private=false, default branch main. Video anonymous-access check remains pending because no URL supplied. |
+| Secrets | Current intended Git text: no match to configured key, no detected Google/GitHub key or private-key patterns. .env, runtime DB and .venv are ignored. This is a bounded scan, not a guarantee against every possible secret format. |
+| All changes committed/pushed | NOT CURRENTLY COMPLETE. aef7fdc was pushed successfully; newer README/review/state/audit changes remain local. This review creates additional local documentation changes. |
+
+## Must resolve before final submission
+
+1. **Complete real human acceptance and final approval.** Obtain five actual laptop run records, a fresh-laptop README check and the planned full keyboard walkthrough. Then explicitly approve Build and Test results and tell the agent to stop before Operations. Update final stage/state/plan completion only after that real approval.
+2. **Finish Step 4 consistency and progress cleanup using real records.** aidlc-state.md lines around 199–203 still have an unchecked aggregate generated-code approval despite the real later approval. Requirements/stories/vision/technical input implementation addenda dated 2026-12-08T23:43:33Z still end with code-review pending and live/performance checks deferred. Preserve historical decisions, but provide an unambiguous current status and update active aggregate checkboxes. Formal stage approval must remain pending.
+3. **Reconcile the model-tool description with actual code.** services.md describes exposed scale/shopping/get-recipe capabilities; functional-design/business-logic-model.md says the model may call scaling/shopping. Actual Tools.schemas exposes read_preferences/read_inventory/retrieve_recipes/validate_plan; provider native mode permits validate_plan, while the coordinator performs the initial reads and retrieval. Scale/shopping are deterministic application functions, not separate model-native tools. Update design/requirements/story descriptions as necessary to reflect actual coordination, or propose a separately reviewed implementation change. Do not advertise broader autonomous tool selection than exists. Retrieval guidance added during test repair should be reflected consistently upstream.
+4. **Provide and verify the final video and individual peer evaluations.** Use assignment-required sections/order/timing and demonstrate actual local model-driven planning, readable activity, shopping, explicit stock confirmation/undo. Check the video link without signing in, then submit repository + video on Canvas; each person submits peer evaluation separately.
+5. **Commit/push the final corrected documents and confirm links.** The preceding successful push does not publish subsequent README corrections or this review. Recheck sensitive content and remote content before submission.
+
+## Record-quality and presentation cautions
+
+- The previous 20-range supplement remains present and identifies authentic source lines/timestamps/hashes. Its referenced /tmp transcript export and audit backup no longer exist, but the original matching November 20 Codex JSONL session still exists locally. Re-export from that authentic source to a durable private location, validate its provenance, and preserve it outside the public repo after privacy review. Do not recreate AI messages from summaries or imply original sources are lost.
+- Recent audit entries primarily record AI actions/results and translated user inputs rather than complete verbatim conversational replies. This is useful process evidence, but should not be represented as an exhaustive raw transcript. Course rubric emphasizes a complete, consistent record; AGENTS.md is stricter about complete prompts/responses. Supplement only from actual source messages where needed, retaining real timestamps and translation labels. Do not fabricate retrospective approvals or rationales.
+- One Chinese original approval line remains in audit.md at the Build and Test start, contrary to the team's English-only repository preference. This is authentic raw input, not an unanswered question. Handle consistently with the documented translated-plus-source-provenance approach while retaining the genuine original privately; do not silently delete or rewrite approval history.
+- Historical open questions/template examples in explicitly historical inputs and rule files are not unanswered current team questions. Pending team acceptance rows and final approval checkboxes are real open work, not placeholders that may be filled automatically.
+- Service-only latency, generated CI configuration and earlier browser screenshots do not prove end-to-end browser timing, remote CI success or all-device usability. Report their actual scope.
+- API key instructions are now detailed and aligned with app/config.py. A locally loaded key or a 200 health endpoint does not prove model access/quota. No key should appear in the video or repository. The product does not need a Codex/OpenAI API key to run.
+
+## Overall judgment
+
+Core code, required artifacts, answers and automated evidence are in place. README defects found in the prior review are corrected locally. The repository is stronger than an untested scaffold, but the missing final acceptance, upstream/status cleanup and external delivery evidence prevent claiming full assignment compliance or predicting an Excellent grade. No Operations, new approval, commit/push or Canvas submission was performed by this review.

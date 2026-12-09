@@ -1735,3 +1735,28 @@ The follow-up answer A is validated and the Functional Design plan is finalized.
 **AI Response / Actions**: User explicitly authorizes committing current project changes and pushing to origin/main (the existing INFO5940 Team 14 repository). Checked intended files for configured-key exposure and Git per-file size limits; ignored local secrets/runtime databases/dependencies remain excluded. Include approved implementation, individual generated images, workflow records and truthful automated test/evaluation evidence. Human keyboard/five-laptop acceptance and final Build and Test result approval remain pending; publishing does not approve those gates or authorize Operations. Commit/push attempted after this entry; success will be reported from actual Git output.
 
 ---
+
+## README Requirement and API Setup Review
+**Timestamp**: 2026-12-09T02:15:32Z
+**User Input** (English translation, not verbatim English): Check whether everything in README meets the requirements and needs updates/additions, especially API key setup and use.
+**Original User Text SHA-256**: ba8e3db291ccf2078dfc45e3ea3060812204965f1472bdfc834691a1c925f9e7
+**AI Response / Actions**: Compared course Step 5 and hosted-key requirement with README and actual config/launcher/provider/UI. Corrected stale code-generation/evaluation status and planned-agent wording. Added clone/macOS/Linux/Windows setup, official AI Studio key acquisition, root .env setup without real credentials, process-environment precedence, restart requirement, GOOGLE_API_KEY/model-variable limitations, COOKING_DB environment-only distinction, presence-only check versus actual UI request, expected states and safe troubleshooting. Documented independent live evaluation quota use and actual prior Git publication. Preserved pending human acceptance and final review; no new model call, model/billing change or app logic edit. Current request authorizes documentation corrections, not another commit/push.
+
+---
+
+**README review verification** (2026-12-09T02:16:24Z): Fictional temporary configuration checks passed for missing/file/process precedence and environment-only database behavior. README relative paths, English text, fences and configured-key absence passed. Added reports/readme-review.md course-coverage table and honest remaining acceptance items; updated state. No application code or live provider call changed.
+
+## Comprehensive Final Assignment Compliance Review
+**Timestamp**: 2026-12-09T02:20:37Z
+**User Input** (English translation, not verbatim English): Check everything for compliance with the assignment requirements.
+**Original User Text SHA-256**: d0893912be528e723c2ae4dabfac893b2277fe7a853ccc7f26c84ef2a736b858
+**AI Response / Actions**: Compared supplied final-assignment Steps 3–7 and rubric A–D to local artifacts/code/reports/README/state/answers. Downloaded official v1.0.1 archive read-only: release hash, all 31 rule-detail bytes and AGENTS matched. Anonymous repository HTTP/API both 200, private=false. Checked 31 required artifact paths, no Python code under workflow docs, no blank answer tags (39 Inception including continuation and 20 Construction), JUnit 71 cases and final agent report 9/10 with 10 protected, valid local Markdown paths and credential-pattern/configured-key absence. No new paid/live model calls or full test rerun. Found pending human/final approval/video/peer/submission evidence, stale aggregate state/upstream current-status addenda, precise tool-surface drift and unpushed README corrections. Historical 20-range supplement remains; temporary exports missing but actual original November session found, so authentic re-export is possible. Reported translated/summary record limits without inventing raw replies or approvals. Saved reports/final-submission-review.md with must-fix versus caution items. No decision/code change, commit/push or Operations.
+
+---
+
+## Documentation Publication Authorization
+**Timestamp**: 2026-12-09T02:22:45Z
+**User Input** (English translation, not verbatim English): Commit and push the current changes first.
+**AI Response / Actions**: Explicit authorization received to commit/push current README corrections, README/final compliance reviews, state and audit updates to origin/main. Configured-key scan and whitespace check passed. Publication does not approve pending Build and Test/human acceptance or authorize Operations. Git completion will be reported from actual command results.
+
+---

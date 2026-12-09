@@ -367,3 +367,10 @@ Earlier progress-gate notes are historical checkpoints; current status is here a
 - [ ] Team explicitly approves Build and Test results.
 
 Automated execution/report generation is complete, but final Construction acceptance remains pending. No Operations, commit or push.
+
+## README Setup Review
+
+- [x] Compare README with final-assignment Step 5 and hosted-key acquisition requirement.
+- [x] Correct stale implementation/test/publication status and add cross-platform key/setup/use/troubleshooting instructions aligned with actual config.
+- [x] Verify loader behavior using fictional temporary values and check Markdown/links/credential absence.
+- Human acceptance and Build and Test result approval remain pending; no additional live model call, commit/push or Operations. Findings in reports/readme-review.md.
