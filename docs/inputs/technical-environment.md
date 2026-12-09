@@ -6,6 +6,41 @@ Python 3.12.x, FastAPI/Pydantic v2, Streamlit, SQLite, HTTPX, Beautiful Soup 4, 
 
 From the repository root, initialize approved recipes with `python -m scripts.init_demo`, then run `python -m scripts.run_local`. API binds 127.0.0.1:8000 and UI binds 127.0.0.1:8501. SQLite remains local. There is no cloud deployment, vector database, independent microservice deployment or agent framework dependency.
 
+## Package management
+
+Use Python's standard `venv` and `pip` with the project interpreter; runtime and development versions are pinned in [requirements.txt](../../requirements.txt) and [requirements-dev.txt](../../requirements-dev.txt). See [README setup](../../README.md#run-locally-python-312) for macOS/Linux and Windows commands. Create a Python 3.12 environment, activate it, then run `python -m pip install -r requirements-dev.txt`. No Node, Docker or cloud provisioning is required. The existing agent-managed environment has no pip module; dependency metadata checks were used there. That is not a requirement that end users install an additional package manager, nor evidence that a fresh-laptop install has been performed.
+
+## Prohibited approaches and current alternatives
+
+These preserve the existing input-safety and free-only policies; they are not a ban on every transitive package installed by the UI framework.
+
+| Prohibited use | Reason | Current alternative |
+| --- | --- | --- |
+| `pickle` deserialization of imported/user data | Can execute untrusted objects | JSON with typed Pydantic validation |
+| Unsafe `yaml.load` loaders on untrusted content | Arbitrary object construction | JSON; if YAML is ever approved, use safe parsing and schema validation |
+| Executing model/imported text using `eval` or `exec` | Gives untrusted content code authority | Explicit typed Python functions and allowlisted model validation |
+| Paid search/model fallback or automatic billing enablement | Conflicts with the approved free-only scope | Local catalogue retrieval, configured free-tier account and clear unavailability errors |
+
+## Actual endpoint, function and test examples
+
+**Endpoint:** [app/api.py](../../app/api.py) defines `POST /cooking-previews`, accepting the [CookingSelection contract](../../app/contracts/cooking.py). An example request using an approved catalogue identity is:
+
+```json
+{"recipe_id":"orc-plwb-11550","recipe_revision":1,"servings":1,"links":[]}
+```
+
+The preview may report shortages and does not deduct stock. `POST /cooking-confirmations` separately accepts the bound preview/request identifiers and explicit cooking intent; the server revalidates before committing. Inspect the actual OpenAPI schemas at `http://127.0.0.1:8000/docs` while the app is running. These are current routes, unlike the archived illustrative `/api/cooking-events/preview` path.
+
+**Function:** [scaled(recipe, servings)](../../app/policies/quantities.py) computes each approved ingredient amount using Decimal arithmetic and compatible canonical units. It validates integer servings from 1 to 10 and returns ingredient lines; read-only formatting is separately implemented in [quantity_display.py](../../app/quantity_display.py). Display rounding does not alter stored/calculated quantities.
+
+**Test:** [test_exact_shared_scaling_and_dimension_findings](../../tests/examples/test_planning_shopping.py) verifies scaling and incompatible-dimension behavior. Run its actual test function with:
+
+```sh
+python -m pytest tests/examples/test_planning_shopping.py::test_exact_shared_scaling_and_dimension_findings -q
+```
+
+[UI flow tests](../../tests/integration/test_ui_flows.py) cover the Pantry correction, manual plan/save boundaries and cancelled cooking. These examples point to implemented code, not unimplemented draft conventions.
+
 ## Product model and configuration
 
 Configured model: Gemini Developer API `gemini-3.5-flash-lite`. Prior metadata/text/native-function probes and the frozen live evaluation are recorded; they do not guarantee future account access, quota or independently verified free-tier billing status. Preserve the free-only policy: no billing enablement, paid fallback or automatic failure retries. Ollama is not an implemented fallback.
@@ -30,8 +65,12 @@ A planning proposal has a 120-second total budget, at most three provider calls 
 
 ## Verification and remaining acceptance
 
-Offline pytest/Hypothesis tests cover contracts, arithmetic, exclusions, planning/shopping, atomic cooking/undo, idempotency, failures and selected UI flows, with shrinking and seed 594014. Current recorded regression: 84 passed in 2.84 seconds; 45 eligible recipes validated. Prior benchmark: 10/10 service groups; prior live evaluation: 9/10 outcomes and 10/10 protected (six valid proposals, three correct infeasibility outcomes and one controlled provider failure). Neither live evaluation nor performance was rerun for this documentation edit.
+Offline pytest/Hypothesis tests cover contracts, arithmetic, exclusions, planning/shopping, atomic cooking/undo, idempotency, failures and selected UI flows, with shrinking and seed 594014. Current recorded regression: 86 passed in 6.34 seconds (36 examples, 31 integration and 19 property/stateful tests), with refreshed JUnit in reports/test-results.xml; 45 eligible recipes validated. Prior benchmark: 10/10 service groups; prior live evaluation: 9/10 outcomes and 10/10 protected (six valid proposals, three correct infeasibility outcomes and one controlled provider failure). Neither live evaluation nor performance was rerun for this documentation edit.
 
-Human functional acceptance, five individual laptop runs, one fresh-laptop README validation and final team approval remain pending. Keyboard support is retained but not specifically verified; no keyboard test is required for this acceptance scope. The known custom-ingredient Pantry form issue remains open for a separate code correction. No Operations or final submission is claimed.
+Human functional acceptance, five individual laptop runs, one fresh-laptop README validation and final team approval remain pending. Keyboard support is retained but not specifically verified; no keyboard test is required for this acceptance scope. The custom-ingredient Pantry first-submit issue is fixed: its selector reruns outside the explicit-submit form, and two integration regressions cover first save/catalogue switching and blank-name recovery. This automated verification does not approve human acceptance. No Operations or final submission is claimed.
 
 See [README](../../README.md), [current evidence](../../aidlc-docs/construction/build-and-test/current-baseline.md) and the [historical technical input](history/technical-environment-before-body-reconciliation.md).
+
+## Environment-record correction
+
+The AI browser trial used the project `.venv/bin/python` (Python 3.12.16), propagated through `sys.executable` to initializer, launcher, backend and UI. Its original report incorrectly stated 3.9.13 because the Markdown report generator ran under the system Python. See [corrected trial report](../../reports/agent-user-flow-test.md) and [separate interpreter verification](../../reports/user-flow-environment-verification.json). This metadata correction is not a new browser test or human sign-off.

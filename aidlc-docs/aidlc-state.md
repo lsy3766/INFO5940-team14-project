@@ -417,3 +417,7 @@ No human/member evidence invented, no new live model/performance run, commit or 
 ## AI-Operated User-Flow Trial
 
 Recorded 2026-12-09T06:32:50Z. Codex executed an isolated browser journey plus 22 selected automated checks, all passed. Browser saved one manual plan with explicit skips, saved fictional stock, blocked insufficient-stock cooking, cancelled without history, confirmed cooking, undid it and verified balances restored. One actual hosted 15-slot AI proposal passed validation and remained unsaved. Report: ../reports/agent-user-flow-test.md. Human/member/fresh-laptop evidence and final team approval remain pending. No new implementation or Operations.
+
+## Technical Environment and Trial Metadata Correction
+
+Recorded 2026-12-09T18:41:38Z. Current technical environment now states 86 passing tests and resolved Pantry correction, with current package/prohibited-use/API/function/test references. AI-trial runtime corrected to project Python 3.12.16 based on actual launch chain; original 3.9.13 report-generator value and cause retained in a dated note with separate verification evidence. No code/model/approval or human-acceptance change.

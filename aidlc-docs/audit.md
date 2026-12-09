@@ -1870,3 +1870,24 @@ The follow-up answer A is validated and the Functional Design plan is finalized.
 **AI Response / Actions**: Explicit authorization to publish AI-operated user-flow report, 22-case JUnit, sanitized fictional state and associated plan/state/audit/team-evidence references. Changed-file credential and whitespace checks passed. Human/member acceptance and final Build and Test approval remain pending; no new implementation or Operations authorization. Actual Git outcome reported after command execution.
 
 ---
+
+## Verification of Technical Environment / Trial Metadata Findings
+**Timestamp**: 2026-12-09T18:39:30Z
+**User Request** (English translation, not verbatim English): Do these reported issues actually exist?
+**AI Response / Verified Evidence**: Current 0b6a79c technical-environment.md indeed still says 84 passed and Pantry issue open, contrary to current 86-test/implemented fix evidence. AI user-flow report indeed labels Python 3.9.13. Actual trial launcher and selected pytest were invoked with .venv/bin/python; launcher passes sys.executable to initialization/run_local, which passes its interpreter to both servers. Current project interpreter is 3.12.16, whereas plain python is Anaconda 3.9.13. The report generator used platform.python_version() and was executed with plain python, explaining wrong report-generator metadata being labelled as application runtime. This was an assistant reporting error, not proof the app ran under 3.9. Archived technical input retains prohibited-library/example sections; restoring links/current examples is documentation clarity, not evidence code lacks endpoints/tests or an independent hard Final requirement. Final acceptance/approval remains actually pending. This entry records verification only; no runtime, design or report correction yet, no commit/push.
+
+---
+
+## Authorized Correction of Three Documentation Issues
+**Timestamp**: 2026-12-09T18:41:38Z
+**User Input** (English translation, not verbatim English): OK, fix the first three issues.
+**AI Response / Actions**: Updated current technical environment from stale 84-test/open-Pantry wording to actual 86-test/verified-fixed status. Read-only interpreter queries confirmed .venv Python 3.12.16 and plain system Python 3.9.13. Corrected AI trial metadata using recorded .venv launch/pytest and sys.executable propagation; retained the original erroneous value/cause in a correction note and saved interpreter verification JSON with its own timestamp, not a fabricated historical measurement. Restored existing prohibited-untrusted-use/free-only policies and current venv/pip, implemented endpoint/function/test examples and links. No application logic, original decisions/answers/approval timestamps, model request, human acceptance, final approval, commit/push or Operations changed.
+
+---
+
+## Technical Documentation Correction Publication
+**Timestamp**: 2026-12-09T19:05:55Z
+**User Input** (English translation, not verbatim English): Commit and push these changes.
+**AI Response / Actions**: Explicit authorization to commit/push current technical environment corrections, corrected AI-trial interpreter metadata, separate interpreter verification and associated plan/state/audit. Changed-file configured-key and whitespace checks passed. No application logic change or human/final acceptance approval implied. Actual Git result will be reported after execution.
+
+---

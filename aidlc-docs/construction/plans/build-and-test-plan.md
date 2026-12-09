@@ -41,3 +41,10 @@ Attempt 04: 9/10 planning successes (six valid plans, three correct infeasibilit
 - [x] Execute one live browser AI proposal, verify skeleton/readable validation and no auto-save.
 - [x] Stop temporary server, preserve sanitized evidence and write AI-labelled report.
 - [ ] Human team personally accepts latest functionality and explicitly approves final results; AI trial does not complete this gate.
+
+## Technical environment/report correction
+
+- [x] Verify application versus report-generator interpreter paths/versions from actual command chain; retain original incorrect value in a correction note.
+- [x] Correct current technical-environment test count and resolved Pantry status.
+- [x] Restore current package-management and prohibited-approach policies with actual endpoint/function/test references.
+- [x] Check documented route/model/function names, links, fenced blocks and credential absence; no application behavior or approval changed.

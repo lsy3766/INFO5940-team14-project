@@ -1,0 +1,17 @@
+{
+  "verified_at_utc": "2026-12-09T18:41:38Z",
+  "scope": "Read-only interpreter metadata verification; not a rerun of the historical browser test.",
+  "application_interpreter": {
+    "executable": "/Users/lishuyue/Cornell/2026Fall/INFO5940/INFO5940-team14-project/.venv/bin/python",
+    "version": "3.12.16"
+  },
+  "original_report_generation_interpreter": {
+    "executable": "/Users/lishuyue/opt/anaconda3/bin/python",
+    "version": "3.9.13"
+  },
+  "recorded_trial_launch_command": ".venv/bin/python /tmp/run_cooking_user_test.py",
+  "recorded_pytest_interpreter": ".venv/bin/python",
+  "temporary_launcher_uses_sys_executable": true,
+  "project_launcher_uses_sys_executable_for_both_servers": true,
+  "cause": "Original report generator called platform.python_version() under plain python, labelling the reporting interpreter as the application runtime."
+}

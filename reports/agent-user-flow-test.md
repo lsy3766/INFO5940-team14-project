@@ -3,7 +3,7 @@
 **Executor:** OpenAI Codex (AI operator), not Shuyue Li or another human teammate.  
 **Local test date/time:** 2026-12-09T01:32:50-05:00 (America/New_York).  
 **Application commit:** 80ab2d6.  
-**Environment:** Existing macOS laptop environment, Python 3.9.13, local FastAPI/Streamlit, newly initialized temporary SQLite database with 45 approved recipes. This is not a fresh-laptop installation.
+**Environment:** Existing macOS laptop environment, project Python 3.12.16 (`.venv/bin/python`), local FastAPI/Streamlit, newly initialized temporary SQLite database with 45 approved recipes. This is not a fresh-laptop installation.
 
 ## Outcome
 
@@ -47,3 +47,9 @@ python -m pytest tests/integration/test_ui_flows.py tests/examples/test_story_wo
 ## What remains for the human team
 
 Shuyue/the team must personally try the app and confirm whether the experience is acceptable, record actual member/fresh-laptop evidence, and explicitly review/approve final Build and Test results. This report may support that review but cannot fill anyone's human-test row. It does not authorize Operations, commit/push or final submission.
+
+## Interpreter metadata correction
+
+Corrected at 2026-12-09T18:41:38Z. The original Environment line incorrectly said Python 3.9.13. The actual browser trial was launched with `.venv/bin/python /tmp/run_cooking_user_test.py`; selected pytest checks also used `.venv/bin/python`. The temporary launcher invoked initializer/run_local using `sys.executable`, and scripts/run_local.py starts both Uvicorn and Streamlit using that same interpreter.
+
+The original Markdown generator was run using plain `python` and inserted its own `platform.python_version()` (Anaconda 3.9.13), which was not the app runtime. Separate read-only verification confirms the project interpreter is 3.12.16 and plain system Python is 3.9.13; see [verification details](user-flow-environment-verification.json). This note preserves the incorrect original value and its cause. No original test date/result/executor, human acceptance or application behavior was changed, and the historical browser trial was not rerun for this correction.
