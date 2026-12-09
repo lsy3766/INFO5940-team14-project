@@ -1791,3 +1791,34 @@ The follow-up answer A is validated and the Functional Design plan is finalized.
 **Recorded at**: 2026-12-09T02:50:19+00:00
 **User input (English translation)**: Restore .example, update README, and commit without pushing. Should .env be ignored? I will perform human acceptance next.
 **Actions**: Restored .env.example with an empty key and default database path. Verified .env is ignored and untracked without displaying its contents. Updated README to 84 passing tests and distinguished the new offline regression run from earlier performance/live-model evidence. Human acceptance remains pending. Local commit authorized for the quantity correction, tests, associated workflow records and README; unrelated .vscode settings excluded. No push authorized or performed.
+
+
+## Acceptance procedure clarification
+**Timestamp**: 2026-12-09T03:23:27.484113+00:00
+**User request (English translation of the final instruction; the preceding pasted teammate review is context, not reproduced as a verbatim transcript)**: Review and summarize the teammate feedback, list needed changes, determine whether a separate keyboard walkthrough is necessary, and adjust the relevant documents if human acceptance is sufficient.
+**Actions / scope**: Checked the supplied final assignment, QN-14/NFR-09/AC-06, current tool schemas, provider allowlist and coordinator. Replaced the separate exhaustive keyboard-walkthrough wording with integrated human functional acceptance including core keyboard checks. Preserved product keyboard requirements, five individual laptop runs, at least one fresh-laptop README validation, and pending final team approval. Updated README, QN-14, e2e instructions, test summary, state wording and team evidence template. No application code change or completed human/team approval is asserted. Model-tool design drift and historical status cleanup remain separate pending work.
+**Partial assistant browser evidence**: A temporary isolated test copy used separate API/UI ports and its own SQLite database; only endpoint addresses were adjusted in that copy. Search for scrambled returned four recipes; Scrambled eggs in butter details showed ingredients, method and source/credit links. Inventory, plan save, cooking/undo, live AI planning and full keyboard acceptance were not completed in this pass. This is assistant evidence, not a team member sign-off.
+
+
+## Human acceptance scope revision
+**Timestamp**: 2026-12-09T03:26:56.898740+00:00
+**User input (English translation; original Chinese retained in the chat)**: "Agreed: retain human functional acceptance and cancel dedicated keyboard acceptance."
+**Actions**: Updated the current NFR-09, AC-06, Q-04 and QN-14 acceptance scope and propagated it through current design, instructions, README, state and team evidence. Mouse-based human functional acceptance is sufficient; no mandatory embedded keyboard check remains. Existing implementation is unchanged and keyboard accessibility is explicitly not specifically verified. Historical answers/approvals and prior scope notes are preserved with a current superseding notice. No human pass or final team approval fabricated. Documentation-only review; no new application tests, live model calls, commit or push.
+
+
+## Documentation consistency correction
+**Timestamp**: 2026-12-09T03:31:55.405734+00:00
+**User input (English translation; original retained in chat)**: "Okay, please progressively fix the places you previously said needed correction."
+**Actions / results**: Reconciled model tool scope from app/orchestration/tools.py, planner.py and app/adapters/provider.py; propagated a current implementation/evidence baseline upstream. Corrected aggregate generated-code approval only from the existing 2026-12-09T01:44:05Z audit entry. Marked older status/review statements historical. Reran offline suite: 84 passed in 2.84s, refreshed reports/test-results.xml; corpus validator passed 45 eligible records. No live model or performance rerun and no independent remote CI claim. Targeted Construction gate review is recorded in reports/documentation-consistency-review.md; complete raw transcript coverage is not claimed and no historical reply/approval reconstructed. Actual human acceptance and final team approval remain pending; no code change, commit, push or Operations.
+
+
+## Final assignment cross-check
+**Timestamp**: 2026-12-09T03:37:05.173812+00:00
+**User input (English translation; original retained in chat)**: "Why could my teammate find so many problems before? Can you carefully and perfectly compare against the requirements to check compliance?"
+**Actions / actual findings**: Compared supplied final assignment and rubric to repository/code/design/evidence. Verified official v1.0.1 archive hash and 32 local rule files; 59 Answer fields nonempty; local JUnit 84/0 failures; bounded tracked-file secret scan clear without exposing values. Anonymous GitHub API verified public main 82f4998 and successful run 48216361081 (dependency/test/corpus steps; full logs not fetched). New isolated AppTest reproduction confirms custom Pantry ingredient needs a failing first submit before name entry becomes visible; no stock mutation on failure. Found remaining numbered requirement/story and active status drift despite prior baseline banners. Report saved to reports/final-requirements-cross-check.md. No app fix, live model call, full-suite rerun, fabricated approval, commit/push or submission. Final acceptance remains pending; exhaustive original-chat completeness not certified.
+
+
+## Direct document contradiction correction
+**Timestamp**: 2026-12-09T03:43:13.220616+00:00
+**User input (English translation; original retained in chat)**: "Fix the contradictions first; human acceptance can wait."
+**Actions**: Updated numbered requirements/stories and duplicated design mappings directly: coordinator reads/retrieval versus model-native validate_plan; 60-second per-call/120-second proposal and three-call/one-revision budgets; prior verified model access versus future quota uncertainty; implemented test/CI evidence. Corrected active README/state/unit approval and execution status. Current vision/environment now replace drafts, with linked archived inputs. Local historical gate sections retain original decisions. No application code or Pantry fix, no human testing, no live requests, no new approval, no commit/push. Checks: changed-file links and Markdown structure, contradiction search and application diff.

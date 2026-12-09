@@ -1,3 +1,5 @@
+> Current acceptance scope (confirmed 2026-12-09T03:26:56.898740+00:00): Human functional acceptance is required. Dedicated keyboard testing, including a mandatory core-keyboard check within that pass, is not a release gate for this submission. Existing keyboard support is retained but not specifically verified; no keyboard-accessibility pass or certification is claimed. This supersedes earlier mandatory keyboard-acceptance wording, without rewriting historical answers or approvals. Five individual laptop runs, at least one fresh-laptop README setup verification, and actual team approval of Build and Test remain required and pending.
+
 # Components
 
 Status: Explicitly approved by the team, recorded at 2026-11-20T19:42:32Z. Documentation only; no implementation or external connection performed. Unit artifacts require separate approval.
@@ -8,7 +10,7 @@ Approved choices A/A/A/B/A: capability-centered modules; typed success results w
 
 | ID | Component | Purpose and responsibilities | State and boundaries | Story coverage |
 | --- | --- | --- | --- | --- |
-| C01 | Local UI/API boundary | Streamlit renders English keyboard-operable forms and waiting states; FastAPI validates typed requests and maps typed errors. Derives confirmation context from explicit user actions, never from model text. | Transient forms and request context; no direct DB/model-key access. | All US-01–US-19 |
+| C01 | Local UI/API boundary | Streamlit renders labelled English forms and waiting states; existing keyboard support is retained but not specifically verified; FastAPI validates typed requests and maps typed errors. Derives confirmation context from explicit user actions, never from model text. | Transient forms and request context; no direct DB/model-key access. | All US-01–US-19 |
 | C02 | Preferences | Owns profile preferences, exclusions, diner count 1–10 and meal overrides; defaults 15/45/45 minutes. | Logical profile ownership; persisted through C10. | US-01 |
 | C03 | Recipes | Owns catalog, provenance/completeness eligibility, local keyword/ingredient/tag retrieval, source imports and approved variants; maintains 45-record coverage assessment. | Recipe/provenance ownership; C09 handles untrusted fetch, C10 persists. | US-03–US-05, US-18 |
 | C04 | Inventory | Exposes versioned stock snapshots and explicit manual add/correct/remove; never hides deduction inside a read. | Logical ingredient stock ownership; all writes through C10. | US-02, US-09, US-11–US-16 |

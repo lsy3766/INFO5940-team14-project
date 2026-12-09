@@ -1,8 +1,8 @@
 # Team Acceptance Evidence
 
-Status: Pending actual human evidence. Current UI/implementation was explicitly approved in chat; that approval does not prove keyboard completion or five-device installation.
+Status: Pending actual human evidence. Current UI/implementation was explicitly approved in chat; that approval does not prove human functional acceptance or five-device run evidence.
 
-| Member | Fresh-machine install/launch | OS/Python/date evidence | Core-flow / keyboard walkthrough |
+| Member | Own-laptop launch | OS/Python/date/commit evidence | Core-flow result / issues |
 | --- | --- | --- | --- |
 | Shuyue Li | Not recorded | Not supplied | Not recorded |
 | Shining Cao | Not recorded | Not supplied | Not recorded |
@@ -15,3 +15,11 @@ After each real check, record the environment/date, commands or README route use
 Human walkthrough scope is in aidlc-docs/construction/build-and-test/e2e-test-instructions.md. The automated AppTest suite is separate evidence and does not complete this table.
 
 Presentation, product demo, individual peer evaluation, repository-access verification and actual course submission remain team delivery actions. No meeting, installation, presentation or submission is asserted by this file.
+
+## Shared acceptance evidence (pending)
+
+- Human functional acceptance: Not recorded. Record tester, date, commit, steps, actual outcomes and defects. One coordinated team pass is sufficient; each member need not repeat a separate exhaustive keyboard audit.
+- Fresh-laptop README validation: Not recorded. Identify at least one teammate, machine previously without this product, commands used, setup/launch result and documentation fixes. This is distinct from the five individual laptop runs above.
+- Final team review and Build and Test approval: Not recorded. Only actual team approval can complete this gate; stop before Operations.
+
+The course does not explicitly require a separate full keyboard walkthrough. Under the revised acceptance scope, mouse-based human functional testing is sufficient; no dedicated or embedded keyboard check is mandatory. Existing keyboard support is retained but not specifically verified, and no keyboard-accessibility pass is claimed.

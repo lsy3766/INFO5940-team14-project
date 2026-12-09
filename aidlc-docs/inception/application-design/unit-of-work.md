@@ -1,6 +1,8 @@
+> Current acceptance scope (confirmed 2026-12-09T03:26:56.898740+00:00): Human functional acceptance is required. Dedicated keyboard testing, including a mandatory core-keyboard check within that pass, is not a release gate for this submission. Existing keyboard support is retained but not specifically verified; no keyboard-accessibility pass or certification is claimed. This supersedes earlier mandatory keyboard-acceptance wording, without rewriting historical answers or approvals. Five individual laptop runs, at least one fresh-laptop README setup verification, and actual team approval of Build and Test remain required and pending.
+
 # Unit of Work Definition
 
-Status: Explicitly approved by the team, recorded at 2026-11-20T19:58:21Z. Units Generation and Inception are complete. STOP before Construction. Documentation only; no application or test files created.
+Status: Unit artifacts were approved at 2026-11-20T19:58:21Z. The subsequent final-project authorization resumed Construction; implementation and automated Build and Test are now present. Human functional acceptance and final team approval remain pending. Stop before Operations. Original November scope decisions remain historical evidence, not an active stop before Construction.
 
 ## UOW-01 — Local Cooking Assistant
 
@@ -14,11 +16,11 @@ One local profile/inventory without login or concurrent editing; 1–10 diners w
 
 ### Exclusions and feasibility
 
-No original recipe authoring requirement, general live search, separate profiles, independent service scaling, cloud hosting, payment/pricing, cookware matching, image recognition, medical nutrition advice, leftover portion inventory or paid dependency. Dataset/source permissions, 45-record corpus availability, free Gemini access/tool quotas, exact releases, runtime performance and detailed algorithms remain future Construction checkpoints. No access, downloads, tests or implementation happen here; a failed checkpoint must be reported rather than silently weakening scope.
+No original recipe authoring requirement, general live search, separate profiles, independent service scaling, cloud hosting, payment/pricing, cookware matching, image recognition, medical nutrition advice, leftover portion inventory or paid dependency. The implemented catalogue has 45 reviewed records, dependencies are pinned, and prior Gemini access/tool and service-performance evidence is recorded. Future quotas/billing-tier status and human usability are not guaranteed. Report failures without silently weakening scope.
 
 ## Module catalog and code organization strategy
 
-All paths in this document are planned future repository-relative locations, not existing files created by this stage. Application code belongs at repository root, never inside aidlc-docs/. Supporting modules do not become primary owners of user business outcomes.
+Paths describe repository-relative implementation responsibilities; concrete files are indexed in the code summaries. Application code belongs at repository root, never inside aidlc-docs/. Supporting modules do not become primary owners of user business outcomes.
 
 | Module | Name | Design component | Responsibility | Future path |
 | --- | --- | --- | --- | --- |
@@ -52,9 +54,9 @@ The approved component-methods.md is the initial authoritative design contract c
 
 ## Delivery and verification responsibility
 
-UOW-01 is accountable for all future acceptance; primary story modules coordinate user outcomes, not isolated independent releases. M07/M10 support arithmetic, round-trip, invariant, idempotency and stateful Hypothesis verification; critical example tests remain required. Runtime checks are future work: local actions target 2 seconds, model requests time out within 60 seconds, English keyboard operation; 10 fixed agent scenarios with at least 8 valid-plan/correct-infeasibility successes, all 10 preserving exclusions/confirmation, trace inspection and feasible save within one requested revision. No test results or implementation compliance are claimed.
+UOW-01 is accountable for all future acceptance; primary story modules coordinate user outcomes, not isolated independent releases. M07/M10 support arithmetic, round-trip, invariant, idempotency and stateful Hypothesis verification; critical example tests remain required. Current acceptance requires English functional operation; keyboard support is not specifically verified. Local actions target 2 seconds; provider calls have a 60-second cap within a 120-second overall budget and three-call/one-revision caps; 10 fixed agent scenarios with at least 8 valid-plan/correct-infeasibility successes, all 10 preserving exclusions/confirmation, trace inspection and feasible save within one requested revision. Recorded automated results are in the Build and Test summary; human acceptance remains pending.
 
-Detailed precision/rounding, ingredient identity/duplicate detection, multi-dish time interpretation, preview lifetime/binding mechanics, safe-undo predicates, schemas and loop/fetch caps remain listed in approved application-design.md for future Functional Design; material product tradeoffs must return to the team. No Construction work is started by mapping these responsibilities.
+Detailed precision, identity, meal-time totals, preview binding, undo guards, schemas and loop/fetch caps are specified by the Construction Functional/NFR designs and implemented in app/. Material product tradeoffs still require explicit review; this responsibility map does not approve final acceptance.
 
 ## Approval gate
 

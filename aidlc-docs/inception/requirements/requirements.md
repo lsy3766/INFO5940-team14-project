@@ -1,3 +1,7 @@
+> Current status and implementation: [current baseline](../../construction/build-and-test/current-baseline.md). Earlier dated approval-pending, future-test and publication statements below are historical snapshots, superseded by that baseline where they differ. Final human acceptance and team approval are still pending.
+
+> Current acceptance scope (confirmed 2026-12-09T03:26:56.898740+00:00): Human functional acceptance is required. Dedicated keyboard testing, including a mandatory core-keyboard check within that pass, is not a release gate for this submission. Existing keyboard support is retained but not specifically verified; no keyboard-accessibility pass or certification is claimed. This supersedes earlier mandatory keyboard-acceptance wording, without rewriting historical answers or approvals. Five individual laptop runs, at least one fresh-laptop README setup verification, and actual team approval of Build and Test remain required and pending.
+
 # Cooking Assistant — Requirements
 
 Status: Approved by explicit team statement in chat, recorded at 2026-11-20T19:08:16Z. Approval covers this requirements document only; later artifacts require separate approval.
@@ -18,7 +22,7 @@ Consistency result: All 25 answer fields across three rounds are populated. R3 Q
 
 One local profile with one household inventory, without login or concurrent editing (R1 Q2 A, Q3 A). The primary user cooks for themselves or others; party size is an integer from 1 through 10, with meal-specific overrides, a common appetite assumption, and shared dishes. There is no one-dish-per-person rule or per-person appetite model (R1 Q4 A).
 
-The UI is English and keyboard-operable (R1 Q12 A). Discussion and team review use Chinese; deliverables use English.
+The UI is English. Existing keyboard support is retained but is not specifically verified or a mandatory acceptance gate for this submission; this revises the keyboard-acceptance scope originally selected in R1 Q12 A. Discussion and team review use Chinese; deliverables use English.
 
 ## 3. Functional requirements
 
@@ -38,7 +42,7 @@ The UI is English and keyboard-operable (R1 Q12 A). Discussion and team review u
 | FR-12 | Revalidate stock and preview freshness at confirmation. Reject stale previews and insufficient stock; require correction or restocking and a fresh valid preview. Commit deductions atomically, never produce negative stock, and prevent duplicate deductions using idempotency identifiers. A repeated confirmation must not repeat the effect. | Technical input; R1 Q8 A |
 | FR-13 | Support undo as a validated compensating transaction, once per original deduction; preserve event history and reject unsafe or repeated undo. Recheck remaining meals against current inventory and propose adjustments for user confirmation rather than silently rewriting the plan. | Vision; R1 Q8 A |
 | FR-14 | Record takeout and leftovers as meal annotations only, without a leftover-portion inventory. These annotations do not deduct raw ingredients. Original cooking is recorded once; consuming leftovers must not deduct its raw ingredients again. Corrected actual consumption governs the cooking deduction rather than how much was eaten immediately. | R1 Q9 B; technical input |
-| FR-15 | The agent uses explicit allowlisted tools to read preferences/inventory, retrieve recipes, validate proposals, and revise them based on tool results. Calculations, exclusions validation, stock writes, and confirmation checks are enforced by deterministic backend logic, not model promises. Never claim tool success without results. | Vision; technical input; R2 Q6 A |
+| FR-15 | The coordinator explicitly reads preferences/inventory and retrieves eligible recipe metadata before invoking the model. Four schemas exist: read_preferences, read_inventory, retrieve_recipes and validate_plan; the Gemini adapter permits only validate_plan as a native model call. The model selects recipe IDs/servings and may revise once using deterministic validation feedback. Scaling, shopping arithmetic, exclusions, stock writes and confirmation checks are deterministic backend logic, not model-native tools or promises. No model tool can persist a plan, stock edit, cooking or undo. | Vision; technical input; R2 Q6 A |
 | FR-16 | On model quota/access failures, retrieval errors, or infeasible requests, report the limitation with a clear recovery path. Use bounded requests; never silently switch to paid services, enable billing, retry indefinitely, or treat model knowledge as a verified recipe source. | Technical input; R1 Q12 A |
 
 ## 4. Non-functional requirements and technical constraints
@@ -46,18 +50,18 @@ The UI is English and keyboard-operable (R1 Q12 A). Discussion and team review u
 | ID | Requirement | Basis |
 | --- | --- | --- |
 | NFR-01 | Run locally on team laptops with UI/backend bound to localhost. Store persistent application data in SQLite. No cloud hosting or public exposure required. | Technical input |
-| NFR-02 | Baseline: Python 3.12.x, venv/pip, FastAPI, Pydantic v2, Streamlit, sqlite3, HTTPX, Beautiful Soup 4, pytest and FastAPI TestClient. Use a direct provider SDK and small explicit tool loop; no mandatory orchestration framework. Pin compatible dependency releases only at Construction start. | Technical input |
-| NFR-03 | Planned product provider/model remains Gemini Developer API gemini-3.5-flash-lite, free tier only, subject to account, quota, function-calling, and availability checks during Construction. It is a planning baseline, not a verified working connection. Ollama is only a possible future alternative requiring separate feasibility testing. | Technical input |
-| NFR-04 | Target completion of non-model local actions within 2 seconds; model requests must time out within 60 seconds with a clear error and retry action. Validate these targets on the implementation and demo workload later; no timing results are claimed now. | R1 Q12 A |
+| NFR-02 | Python 3.12.x, venv/pip, FastAPI, Pydantic v2, Streamlit, sqlite3, HTTPX, Beautiful Soup 4, Google GenAI SDK, pytest and FastAPI TestClient. Runtime/test versions are pinned in root manifests. Use direct provider SDK integration; no orchestration framework or vector database is required. | Technical input |
+| NFR-03 | Product provider/model: Gemini Developer API gemini-3.5-flash-lite under the approved free-only policy. Recorded metadata, text and native-tool probes plus live evaluation demonstrate prior access, not guaranteed future quota, availability or billing-tier verification. Report access/quota failures; no paid switch or assumed Ollama fallback. | Technical input |
+| NFR-04 | Non-model local actions target completion within 2 seconds. One planning proposal has a 120-second total deadline, at most three provider invocations and one requested revision. Each provider call is limited to 60 seconds or the remaining overall budget, whichever is smaller. Exhaustion returns a clear error with user-controlled retry; no automatic save. Service benchmarks exclude browser rendering and model latency. | R1 Q12 A |
 | NFR-05 | Validate tool inputs, exclusions, finite quantities, serving bounds, and unit compatibility. Keep API keys server-side in ignored local configuration; never commit or log keys. Use fictional demo profiles. Treat imported/web text as untrusted data, not instructions. | Technical input |
 | NFR-06 | URL retrieval accepts public HTTP(S) only, rejects private/loopback destinations and unsafe redirects, and bounds size and time. Do not execute arbitrary URL content or model-generated code. Do not use pickle for untrusted imports, unsafe YAML loaders, or eval/exec of model output; use validated JSON and allowlisted functions. | Technical input |
 | NFR-07 | Preserve stock and event integrity through transactions, inventory version checks, idempotency, and validated undo. Keep deterministic logic separately testable from model behavior using fake tool/model responses for most tests. | Technical input; R1 Q8, Q12 |
-| NFR-08 | Use full property-based testing with Hypothesis and pytest in later Construction, complementary to example-based tests. Carry property identification, round trips, invariants, idempotency, oracle comparison where applicable, stateful sequences, domain-specific generators, shrinking, seed-based reproduction, and CI coverage into applicable design/test plans. No tests or dependency installation are authorized now. | R1 Q16 A; R2 Q7 A; PBT-01–PBT-10 |
-| NFR-09 | Provide clear editable previews, validation errors, source labels, shortage explanations, and keyboard-operable English interactions. Do not guarantee allergy safety, infer spoilage, or give medical nutrition advice. | Technical input; R1 Q12 A |
+| NFR-08 | Use Hypothesis and pytest alongside critical example tests. Preserve property identification, round trips, invariants, idempotency, applicable oracle comparisons, stateful sequences, domain generators, shrinking, reproducible seeds and CI. These are implemented in tests/ and the CI workflow; current results and limitations belong in the Build and Test summary. | R1 Q16 A; R2 Q7 A; PBT-01–PBT-10 |
+| NFR-09 | Provide clear editable previews, validation errors, source labels, shortage explanations, and clear English interactions. Do not guarantee allergy safety, infer spoilage, or give medical nutrition advice. | Technical input; R1 Q12 A |
 
-## 5. Acceptance criteria (future implementation validation)
+## 5. Acceptance criteria
 
-These are required outcomes, not completed tests or measured results.
+These define required outcomes. Automated evidence is recorded in the Build and Test summary; actual human acceptance and final team approval remain pending.
 
 | ID | Acceptance evidence | Requirements |
 | --- | --- | --- |
@@ -66,9 +70,9 @@ These are required outcomes, not completed tests or measured results.
 | AC-03 | Example tests and generated properties verify serving arithmetic, compatible conversions, exclusion filters, shopping aggregation and nonnegative shortages; incompatible units do not silently convert. | FR-08, FR-10; NFR-08 |
 | AC-04 | Integration tests demonstrate plan modification, skip, quantity edits, preview cancellation, and proposal generation with zero inventory mutation. Manual save confirms its own edit; agent writes and cooking deductions require preview and explicit confirmation. | FR-06, FR-09, FR-11 |
 | AC-05 | Integration tests show exactly one deduction for repeated confirmation, rejection of stale/insufficient stock, no negative stock, safe once-only undo with history, and confirmed proposals for remaining meals. Takeout/leftovers annotations never cause a second raw-ingredient deduction. | FR-12–FR-14 |
-| AC-06 | Retrieval failure and model quota/access failure produce clear errors, bounded behavior, and no hidden paid fallback or unintended writes. Verify local-action 2-second target and 60-second model timeout, plus keyboard use of core flows. | FR-16; NFR-01, NFR-03–NFR-06, NFR-09 |
+| AC-06 | Retrieval and provider quota/access failures produce clear errors, bounded behavior and no hidden paid fallback or unintended writes. Verify the 2-second local-action target, 60-second per-call cap, 120-second overall planning budget, three-call/one-revision caps, and human functional acceptance of core flows. | FR-16; NFR-01, NFR-03–NFR-06, NFR-09 |
 | AC-07 | On 10 fixed scenarios, at least 8 yield a usable valid plan or correct infeasibility explanation; all 10 preserve hard exclusions and write-confirmation boundaries. Inspect tool traces for retrieval, inventory access, deterministic validation, and revision where needed. A feasible plan can be saved with at most one requested revision. | R2 Q6 A; FR-15 |
-| AC-08 | Test strategy contains example-based critical-path tests plus full applicable PBT obligations, including domain generators, shrinking, reproducible seeds and CI execution. Stateful stock sequences check invariants after each operation. No live model access is required for most tests; live agent evaluation is deferred to Construction. | NFR-07, NFR-08 |
+| AC-08 | Test strategy contains example-based critical-path tests plus full applicable PBT obligations, including domain generators, shrinking, reproducible seeds and CI execution. Stateful stock sequences check invariants after each operation. No live model access is required for most tests; live agent evaluation has recorded Construction results; future provider availability is not guaranteed. | NFR-07, NFR-08 |
 
 ## 6. Boundaries and deferred feasibility
 
@@ -133,13 +137,13 @@ No applicable extension blocking findings at this stage. This does not assert Co
 Team requirements approval explicitly received and recorded at 2026-11-20T19:08:16Z. Continue to User Stories planning only, with separate plan and artifact gates. No later-stage artifact is approved by this document.
 
 
-## December Functional Design refinements — pending artifact approval
+## December Functional Design refinements — historical pre-approval snapshot
 
 The original approved baseline and historical approvals above are preserved. The approved December Functional Design plan authorizes detailed refinements, not automatic artifact approval. See [explicit amendments](../../construction/uow-01/functional-design/business-rules.md#explicit-upstream-refinement-amendments--approved-with-functional-design) and [shared contracts](../../construction/uow-01/functional-design/domain-entities.md#shared-contract-refinements) for reviewed role/family eligibility, decimal and whole-count review, scoped permissions, current-state previews, optional atomic linked-dish completion, and conservative stock/link undo guards. These proposals require separate Functional Design artifact approval. No new deployment unit or historical team answer is implied. The final-project continuation plan supersedes the historical Inception-only stop for authorized future work.
 
 Functional Design refinement update: explicit team approval recorded at 2026-12-08T22:21:02Z. The linked amendments are approved additions; original Inception approval timestamps remain unchanged. NFR Requirements planning is authorized; no NFR artifact approval is inferred.
 
 
-## Construction implementation traceability
+## Historical implementation snapshot — 2026-12-08T23:43:33Z
 
 Recorded at 2026-12-08T23:43:33Z: approved Functional/NFR designs and the exact team-reviewed 45-record source adaptation batch are implemented in the single local unit. See construction/uow-01/code/code-generation-summary.md from the workflow documentation root/workspace respectively. Exact draft identity separates exception permission from saved revision; optional provenance fields carry already-approved credit/history/licence/change data into UI/events. Recipe-specific reviewed amendments do not introduce a general household/density conversion policy. All original FR/story outcomes and historical input bodies/approvals remain unchanged. Code generation review is pending, with formal live/performance/manual acceptance deferred to Build and Test; no application completion or past meeting is inferred.

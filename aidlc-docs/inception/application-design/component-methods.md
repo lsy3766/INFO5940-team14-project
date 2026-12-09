@@ -1,3 +1,5 @@
+> Current status and implementation: [current baseline](../../construction/build-and-test/current-baseline.md). Earlier dated approval-pending, future-test and publication statements below are historical snapshots, superseded by that baseline where they differ. Final human acceptance and team approval are still pending.
+
 # Component Methods and Contracts
 
 Status: Explicitly approved by the team, recorded at 2026-11-20T19:42:32Z. Documentation only; no implementation or external connection performed. Unit artifacts require separate approval.
@@ -54,7 +56,7 @@ Signatures below are design notation, not executable application code. Inputs/ou
 | C08 | propose(request: MealPlanningRequest) -> PlanningProposal | Bounded tool loop using C02–C05/C07/C09; validated draft plus trace, no persistent domain writes. |
 | C08 | revise_remaining(plan: PlanRef, inventory_version: Version) -> PlanningProposal | Read latest saved plan/stock, detect impacts and propose changes; saving remains separate C05 action. |
 | C08 | dispatch_tool(call: ModelToolCall) -> ToolResult | Allowlist and typed argument validation; only exposed read/compute tools, no commits. |
-| C09 provider | next_turn(context: RetrievedContext, tools: ToolSchemas, deadline: Deadline) -> ModelTurn | Native function-call/text response; bounded free-tier provider call only after future access verification. |
+| C09 provider | next_turn(context: RetrievedContext, tools: ToolSchemas, deadline: Deadline) -> ModelTurn | Native function-call/text response; bounded configured-provider call with recorded prior access verification; future quota/access not guaranteed. |
 | C09 recipe | fetch_parse(url: PublicUrl, limits: FetchLimits) -> UntrustedRecipeDocument | Validate public destination/redirects, size/time and supported source; parse JSON-LD when available, no arbitrary execution. |
 | C10 | read_profile() -> Preferences; read_stock() -> InventorySnapshot; read_plan(ref: PlanRef) -> SavedPlan; read_recipe(id: RecipeId) -> RecipeRecord | Typed persistence reads; add catalog/history reads as required by C03/C06 without exposing SQL. |
 | C10 | save_profile(command: ValidatedProfileWrite) -> Preferences; save_recipe(command: ValidatedRecipeWrite) -> RecipeRecord; save_plan(command: ValidatedPlanWrite) -> SavedPlan | Only application services pass backend-authorized validated commands; raw model arguments are not valid commands. |
@@ -76,10 +78,10 @@ Signatures below are design notation, not executable application code. Inputs/ou
 | UnsafeUndoError / AlreadyUndoneError | No second compensation or history deletion; return safe recorded outcome for identical successful request replay. |
 | ProviderUnavailableError / ToolFailureError / TimeoutError | Report failure with bounded user-controlled recovery; no false success, paid fallback or indefinite retry. |
 
-HTTP status values, exact schemas, preview lifetime, duplicate-key storage, decimal precision, undo conflict rules and loop/fetch caps are deferred detailed-design decisions. Categories and invariants are fixed here; all numeric caps must preserve the existing 60-second model limit and approved usability targets. No new user/product decisions are silently substituted for approved requirements.
+At the original Inception handoff, HTTP status values, exact schemas, preview lifetime, duplicate-key storage, decimal precision, undo conflict rules and loop/fetch caps were deferred. They are now specified in Construction Functional/NFR Design and implemented in app/. Categories and invariants are fixed here; numeric caps follow the approved 60-second per-call and 120-second total planning limits and three-call/one-revision caps. No new user/product decisions are silently substituted for approved requirements.
 
 
-## December Functional Design refinements — pending artifact approval
+## December Functional Design refinements — historical pre-approval snapshot
 
 The original approved baseline and historical approvals above are preserved. The approved December Functional Design plan authorizes detailed refinements, not automatic artifact approval. See [explicit amendments](../../construction/uow-01/functional-design/business-rules.md#explicit-upstream-refinement-amendments--approved-with-functional-design) and [shared contracts](../../construction/uow-01/functional-design/domain-entities.md#shared-contract-refinements) for reviewed role/family eligibility, decimal and whole-count review, scoped permissions, current-state previews, optional atomic linked-dish completion, and conservative stock/link undo guards. These proposals require separate Functional Design artifact approval. No new deployment unit or historical team answer is implied. The final-project continuation plan supersedes the historical Inception-only stop for authorized future work.
 

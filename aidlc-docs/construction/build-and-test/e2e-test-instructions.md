@@ -2,11 +2,15 @@
 
 ## Automated scope
 
-The full passing suite contains API/domain critical paths and Streamlit AppTest flows using an in-process real API with isolated data. This verifies behavior but does not replace a complete browser keyboard or five-device test. Prior local browser review verified responsive rail/cards, toast, skeleton waits and loading of visible individual recipe images.
+The full passing suite contains API/domain critical paths and Streamlit AppTest flows using an in-process real API with isolated data. This verifies behavior but does not replace human functional acceptance or five-device run evidence. Prior local browser review verified responsive rail/cards, toast, skeleton waits and loading of visible individual recipe images.
 
 ## Human walkthrough — not yet recorded complete
 
-Use fictional demo data and keyboard navigation. Review Discover/filter/details/source credits; add a dish; inspect unsaved plan/shopping; explicitly fill or skip meals; save only the reviewed plan. Check preferences and exclusions; manually edit Pantry; import/review a supported source; inspect failed source fallback. Cook from a saved dish, explicitly link completion, edit actual amounts, apply whole-count suggestions if appropriate, review balances and separately confirm. Check duplicate response/rerun protection, history, safe undo and blocked conflicting undo. Cancel previews and verify no write. Check visible focus, labels, form retention after errors and responsive readability. Do not run destructive acceptance against actual pantry state.
+Use fictional demo data for one human functional acceptance pass. Mouse-based operation is acceptable; dedicated keyboard testing and embedded mandatory keyboard checks are outside this submission acceptance scope. Existing keyboard support is retained but not specifically verified. Review Discover/filter/details/source credits; add a dish; inspect unsaved plan/shopping; explicitly fill or skip meals; save only the reviewed plan. Check preferences and exclusions; manually edit Pantry; import/review a supported source; inspect failed source fallback. Cook from a saved dish, explicitly link completion, edit actual amounts, apply whole-count suggestions if appropriate, review balances and separately confirm. Check duplicate response/rerun protection, history, safe undo and blocked conflicting undo. Cancel previews and verify no write. Check labels, form retention after errors and responsive readability. Do not run destructive acceptance against actual pantry state.
+
+## Scope and evidence
+
+The supplied Final Project assignment requires actual Build and Test, every member running the product on their own laptop at least once, and a teammate validating README setup on a laptop where the product was not previously set up. It does not explicitly mandate a separate full keyboard walkthrough. The user has revised the earlier NFR-09 / AC-06 / QN-14 acceptance scope: keyboard testing is not a mandatory gate. Human functional testing does not establish keyboard accessibility, and no such pass is claimed. A single coordinated human functional acceptance record is sufficient for the team. Keep each member's laptop-run evidence separate and genuine.
 
 ## Team installation evidence
 

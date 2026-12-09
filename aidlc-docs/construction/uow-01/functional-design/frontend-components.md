@@ -1,3 +1,5 @@
+> Current acceptance scope (confirmed 2026-12-09T03:26:56.898740+00:00): Human functional acceptance is required. Dedicated keyboard testing, including a mandatory core-keyboard check within that pass, is not a release gate for this submission. Existing keyboard support is retained but not specifically verified; no keyboard-accessibility pass or certification is claimed. This supersedes earlier mandatory keyboard-acceptance wording, without rewriting historical answers or approvals. Five individual laptop runs, at least one fresh-laptop README setup verification, and actual team approval of Build and Test remain required and pending.
+
 # UOW-01 Frontend Components and Interaction Contracts
 
 Status: Explicitly approved by the team; approval recorded at 2026-12-08T22:21:02Z. This is an approved design contract, not implemented behavior or passing test evidence.
@@ -88,3 +90,8 @@ Popover primary actions use white labels on forest green, darker hover/active ba
 Use one presentation-only formatter across shopping, recipe details, inventory, cooking balance previews, history and undo. Round displayed quantities half-up to at most two decimal places, strip trailing zeros, and prefix approximate results with ~. Nonzero magnitudes below 0.01 display as <0.01 (or >-0.01), never zero. Keep units unchanged and do not round fractional counts to whole items in read-only views. Calculations, API values, stored balances, confirmation payloads and existing whole-count validation remain unchanged. Editable cooking suggestions retain the existing three-decimal policy; tiny nonzero inputs use compact numeric scientific notation. Recipe editing must retain original exact amounts to avoid silent write changes. No new requirements or stories are needed: this implements the existing readable-preview usability requirement.
 
 Targeted generation plan: add app/quantity_display.py; replace read-only quantity renderers in app/ui.py; add tests/examples/test_quantity_display.py; update frontend summary and audit; run regression tests. User explicitly requested correction across all decimal displays. Final team acceptance remains pending.
+
+
+## Pantry custom-ingredient form correction
+
+The ingredient selector is outside the submission form so selecting Other ingredient triggers an immediate UI rerun and reveals New ingredient name before the first save. Name, unit, amount and change type remain inside the form; changing the selection never writes inventory. Only Save ingredient confirms the edit. A blank custom name fails validation without a write and preserves editable values for correction. Switching back to a catalogue ingredient uses that selected identity, not a previous custom name. This implements FR-06 / US-02 without changing backend contracts, confirmation rules or recipe eligibility.

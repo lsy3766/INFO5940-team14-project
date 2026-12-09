@@ -1,3 +1,7 @@
+> Current status and implementation: [current baseline](../../build-and-test/current-baseline.md). Earlier dated approval-pending, future-test and publication statements below are historical snapshots, superseded by that baseline where they differ. Final human acceptance and team approval are still pending.
+
+> Current acceptance scope (confirmed 2026-12-09T03:26:56.898740+00:00): Human functional acceptance is required. Dedicated keyboard testing, including a mandatory core-keyboard check within that pass, is not a release gate for this submission. Existing keyboard support is retained but not specifically verified; no keyboard-accessibility pass or certification is claimed. This supersedes earlier mandatory keyboard-acceptance wording, without rewriting historical answers or approvals. Five individual laptop runs, at least one fresh-laptop README setup verification, and actual team approval of Build and Test remain required and pending.
+
 # Frontend Generation Summary
 
 Status: revised generated code awaits explicit team approval before Build and Test. UI uses the local API only; no direct database, gateway, credential or provider SDK access.

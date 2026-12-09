@@ -1,49 +1,27 @@
-> **Historical input — superseded where later decisions differ.** Added 2026-11-20T20:05:59Z. The original text below is preserved unchanged as pre-Inception evidence; its pending-status statements and open questions describe that earlier snapshot, not the current project status. Inception is now complete. The [approved requirements](../../aidlc-docs/inception/requirements/requirements.md), [approved application design](../../aidlc-docs/inception/application-design/application-design.md) and [approved work unit](../../aidlc-docs/inception/application-design/unit-of-work.md) govern the final product/design baseline. See the [current collaboration plan](../COLLABORATION.md) for subsequent confirmed roles and meeting arrangements. No past meeting or approval is retroactively invented.
+# Product Vision — Current Product
 
-# Product Vision — Team Review Draft
+Pantry & Plan helps people who cook for themselves or others decide what to eat, organize five days of breakfast/lunch/dinner, and keep shopping needs and inventory consistent as meals change.
 
-Status: Pre-Inception input draft based on discussion with one team member. Not yet reviewed or approved by the full team.
+## Product scope
 
-## Product and users
-Help people decide what to cook and eat through personalized five-day meal planning covering breakfast, lunch, and dinner. The audience is people who cook for themselves or others and need help deciding what to eat.
+- Save one local profile with exclusions, 1–10 diners and meal-time preferences; allow meal-specific overrides.
+- Browse a library of 45 reviewed, source-attributed Chinese/Western recipe adaptations; manually maintain inventory.
+- Build a five-day plan manually or request an AI proposal. Replace, skip or adjust dishes and servings; save explicitly.
+- Calculate scaled ingredient requirements and shopping shortages using deterministic logic. Planning never deducts stock.
+- Review actual cooking quantities and separately confirm an atomic, once-only stock deduction. Link completion only to explicitly selected saved dishes.
+- Preserve history and support separately confirmed safe undo. Takeout/leftovers are annotations, not a separate portion inventory.
+- Request changes to remaining meals after stock changes; proposals do not overwrite saved plans automatically.
 
-## Main problem
-Users struggle to decide what to eat while accounting for preferences, available ingredients, and time. Plans also become outdated when users cook something different.
+## Why an LLM and how it works
 
-## Proposed MVP
-- Record preferences, dietary exclusions, serving counts, and available cooking time. Do not model cookware constraints.
-- Maintain a recipe library with ingredients, quantities, servings, instructions, and time estimates.
-- Let users manually maintain ingredient inventory.
-- Generate a personalized five-day meal plan covering all three daily meals using recipe search and inventory tools.
-- Treat menus as suggestions: users can dynamically replace, skip, or adjust meals and serving counts. Planning alone must not deduct inventory.
-- Aggregate required ingredients and generate a shopping list after subtracting inventory.
-- Let users select a dish actually cooked from the recipe library or plan.
-- Preview ingredient deductions and let users correct actual quantities. Deduct only after explicit confirmation.
-- Check remaining meals against updated inventory and propose adjustments for confirmation.
+The LLM interprets the planning request and chooses recipes from eligible attributed candidates. The coordinator first reads preferences/inventory and retrieves catalogue metadata. The model calls validate_plan and can revise once from deterministic feedback. It does not independently choose inventory/retrieval tools or perform authoritative arithmetic. Scaling, shopping, hard exclusions and writes belong to deterministic services; persistent changes require explicit user actions. Infeasible requests and provider errors must be reported honestly.
 
-## Agent behavior
-The LLM selects tools to read inventory and preferences, retrieve recipes, validate a proposed plan, and revise it based on tool results. Deterministic tools calculate quantities and shortages. Persistent writes require user confirmation. The agent must report infeasible requests rather than claim success.
+## Boundaries
 
-## Proposed boundaries for team review
-- Plan five days of breakfast, lunch, and dinner with adjustable servings. Users customize the number of people; the agent proposes the number and combination of dishes accordingly, subject to user changes. Do not assume one dish per person.
-- Intended recipe source: internet recipes, retrieved through an explicit search/retrieval tool and normalized into the recipe library with source links. An LLM connection alone is not internet access. Use source-attributed local recipe retrieval (RAG) as the reliable baseline; allow fetching recipes from user-provided public URLs. General live internet search remains conditional on a genuinely free, permitted provider and must not be assumed to come with the LLM. Missing information must be shown for confirmation rather than invented.
-- No cookware matching, purchasing/payment integration, live supermarket pricing, photo recognition, or medical nutrition advice.
-- No cloud deployment required; product runs locally.
+One local user/profile; no accounts, cloud deployment, general internet search, cookware matching, purchasing/pricing, image recognition or medical nutrition advice. Supported user-initiated recipe URL import and pasted-source review are separate from AI planning; new records require provenance, permission and completeness review. Generated illustrations are not source photographs. No guarantee of allergy safety or future model quota/access.
 
-## Open questions
-- Which priority user scenarios and measurable benefits distinguish the product from asking a general chatbot?
-- What practical upper limit for party size should the UI validate, and how should users specify appetite and shared dishes?
-- Which internet recipe sources permit the intended use, and what cuisine coverage and initial collection size should be curated?
-- Which units and substitutions are supported?
-- What if recorded inventory is insufficient? How are duplicate confirmations and undo handled?
-- How should takeout, leftovers, and partially eaten meals be recorded without double deduction?
-- How much variety is required, and which constraints may be relaxed with user permission?
-- Single local profile or multiple users?
-- What measurable criteria define a useful plan and successful agent behavior?
+## Current delivery state
 
-No team approval or Inception completion is claimed by this draft.
+Implementation and automated evidence are available. The earlier revised implementation received Code Generation approval; the quantity-display patch and final product still need human functional review and final team Build and Test approval. Each member must run locally and at least one teammate must validate README setup on a fresh laptop. Keyboard testing is not an acceptance gate and keyboard accessibility is not certified. Operations remains outside scope.
 
-
-## Construction implementation traceability
-
-Recorded at 2026-12-08T23:43:33Z: approved Functional/NFR designs and the exact team-reviewed 45-record source adaptation batch are implemented in the single local unit. See aidlc-docs/construction/uow-01/code/code-generation-summary.md from the workflow documentation root/workspace respectively. Exact draft identity separates exception permission from saved revision; optional provenance fields carry already-approved credit/history/licence/change data into UI/events. Recipe-specific reviewed amendments do not introduce a general household/density conversion policy. All original FR/story outcomes and historical input bodies/approvals remain unchanged. Code generation review is pending, with formal live/performance/manual acceptance deferred to Build and Test; no application completion or past meeting is inferred.
+See [requirements](../../aidlc-docs/inception/requirements/requirements.md), [current evidence](../../aidlc-docs/construction/build-and-test/current-baseline.md), [collaboration](../COLLABORATION.md), and the [historical input snapshot](history/vision-before-body-reconciliation.md). Historical questions/approvals have not been rewritten.

@@ -408,9 +408,9 @@ def inventory_page(recipes=None):
     if stock is None:return
     st.caption('Track ingredients and update quantities. Planning never deducts stock.')
     st.dataframe([{'Ingredient':x['ingredient'].capitalize(),'On hand':display_amount(x['amount'])+' '+x['unit']} for x in stock['lines']],hide_index=True,width='stretch')
+    names=sorted({x['ingredient'] for r in recipes or [] for x in r['ingredients']})
+    chosen=st.selectbox('Ingredient',['Choose an ingredient']+names+['Other ingredient'],key='stock-choice')
     with st.form('inventory-edit-form'):
-        names=sorted({x['ingredient'] for r in recipes or [] for x in r['ingredients']})
-        chosen=st.selectbox('Ingredient',['Choose an ingredient']+names+['Other ingredient'],key='stock-choice')
         name=st.text_input('New ingredient name',key='stock-name') if chosen=='Other ingredient' else (chosen if chosen!='Choose an ingredient' else '')
         unit=st.selectbox('Unit',['g','kg','ml','l','count'],key='stock-unit')
         amount=st.text_input('Amount',value='0',key='stock-amount')

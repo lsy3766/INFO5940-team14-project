@@ -1,3 +1,5 @@
+> Current acceptance scope (confirmed 2026-12-09T03:26:56.898740+00:00): Human functional acceptance is required. Dedicated keyboard testing, including a mandatory core-keyboard check within that pass, is not a release gate for this submission. Existing keyboard support is retained but not specifically verified; no keyboard-accessibility pass or certification is claimed. This supersedes earlier mandatory keyboard-acceptance wording, without rewriting historical answers or approvals. Five individual laptop runs, at least one fresh-laptop README setup verification, and actual team approval of Build and Test remain required and pending.
+
 # UOW-01 Technology Stack Decisions
 
 Status: Both NFR Requirements artifacts explicitly approved by the team; recorded at 2026-12-08T22:34:37Z. Requirements/evidence definitions are not measured results.

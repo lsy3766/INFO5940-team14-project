@@ -6,14 +6,14 @@
 - Project Type: Greenfield
 - Start Date: 2026-11-20T18:18:18Z
 - Current Stage: CONSTRUCTION — Build and Test (Automated Gates Passed; Human Acceptance / Review Pending)
-- Current Status: Current code explicitly approved; 71 tests pass, 10 performance groups pass, final frozen agent run 9/10 planning outcomes and 10/10 protected cases. Earlier failed runs retained. Build/test instructions and actual summary generated. Full keyboard and five-laptop evidence plus team result review pending; Construction not finally accepted, Operations outside scope.
+- Current Status: Revised implementation approved at the recorded Code Generation gate; subsequent quantity-display patch awaits human review. Current offline suite: 84 tests pass, 10 performance groups pass, final frozen agent run 9/10 planning outcomes and 10/10 protected cases. Earlier failed runs retained. Build/test instructions and actual summary generated. Human functional acceptance and five-laptop evidence plus team result review pending; Construction not finally accepted, Operations outside scope.
 - Scope: Latest user instruction authorizes final-project continuation through Construction/Build and Test with explicit stage gates; stop before Operations. Prior Inception-only scope is historical, not an active prohibition.
 - Current repository language: English. Historical discussion and extension prompts used Chinese; the audit now provides a labelled English translation with original Git provenance.
 
 ## Workspace State
 - Existing Code: Yes — Python contracts, policies, persistence and capability services generated
 - Programming Languages / Build System: Python 3.12.16 isolated venv; pinned pip manifests and pytest/Hypothesis
-- Project Structure: app/, tests/, root manifests plus workflow documentation; application generation in progress
+- Project Structure: app/, tests/, root manifests plus workflow documentation; application generated; final human acceptance and Build and Test approval pending
 - Reverse Engineering Needed: No
 - Workspace Root: /Users/lishuyue/Cornell/2026Fall/INFO5940/INFO5940-team14-project
 - Input drafts: README.md, docs/inputs/vision.md, docs/inputs/technical-environment.md, docs/COLLABORATION.md
@@ -196,11 +196,11 @@ Course-required User Stories inclusion and order are explicitly authorized by th
 - [x] UOW-01 NFR Design approval
 - Infrastructure Design: planned skip under approved local baseline, reassess if scope changes
 - [x] UOW-01 Code Generation plan approval
-- [ ] UOW-01 generated code review/approval
+- [x] UOW-01 generated code review/approval — audit: Code Approval / Build and Test Start, 2026-12-09T01:44:05Z; later patch acceptance is separate
 - [ ] Build and Test with real execution results and approval
 - [x] Carry implementation changes back to requirements/stories/vision/technical input
 - [ ] README fresh-laptop verification, presentation/demo and individual peer evaluation
-- [ ] Stop before Operations
+- [x] Operations not started; continue to stop before Operations
 
 ## Model Readiness
 - Provider/model unchanged: Gemini Developer API / gemini-3.5-flash-lite
@@ -345,7 +345,7 @@ Historical completion/stop entries above describe the approved November mileston
 - Catalogue remains empty; all candidates retain reviewed=false. No final application approval inferred.
 
 
-## Current Code Artifact Gate
+## Code Generation Gate — recorded outcome
 
 - [x] Exact recipe batch explicitly approved and 45 real-source adaptations validated with attribution retained.
 - [x] Steps 1–18 generated/checked; all 19 stories have implementation/scenario mapping.
@@ -353,20 +353,20 @@ Historical completion/stop entries above describe the approved November mileston
 - [x] Real SDK two-call tool probe and one actual valid 15-slot proposal after one revision, zero saves/stock mutations.
 - [x] README, preparation status, upstream implementation notes and five code summaries updated.
 - [x] Receive explicit generated-code approval; Code Generation stage approved.
-- [x] Start Build and Test after explicit approval; formal ten-case and performance execution now in progress.
+- [x] Start Build and Test after explicit approval; formal ten-case and performance execution subsequently completed with results below.
 - Remote CI, fresh-laptop checks by five members, presentation/demo/peer evaluation, final submission and commit/push not claimed. Operations outside scope.
 Earlier progress-gate notes are historical checkpoints; current status is here and at the top.
 
 ## Build and Test Current Gate
 
-- [x] Current revised code explicitly approved.
-- [x] Build/catalogue/media/dependency validation and 71 seeded tests passed.
+- [x] Revised implementation explicitly approved at the Code Generation gate (2026-12-09T01:44:05Z); subsequent quantity-display patch still awaits human review.
+- [x] Build/catalogue/media/dependency validation completed; current offline regression: 84 passed in 2.84s. The earlier 71-test run is historical.
 - [x] Local benchmark and frozen agent evaluation executed; defects repaired and all attempts retained.
 - [x] Seven build/test instruction/summary documents generated and upstream records updated.
-- [ ] Full human keyboard and five-laptop acceptance evidence supplied.
+- [ ] Human functional acceptance and five-laptop run evidence supplied.
 - [ ] Team explicitly approves Build and Test results.
 
-Automated execution/report generation is complete, but final Construction acceptance remains pending. No Operations, commit or push.
+Automated execution/report generation is complete, but final Construction acceptance remains pending. Operations not started; publication history is recorded separately. Current documentation edits are not committed/pushed.
 
 ## README Setup Review
 
@@ -383,3 +383,22 @@ Automated execution/report generation is complete, but final Construction accept
 
 ## Quantity readability correction
 Recorded at 2026-12-09T02:41:30+00:00. User-requested display-only correction implemented after frontend design update. Full seeded regression suite: 84 passed. Browser/human review remains pending; no change to model/performance evidence or final acceptance.
+
+
+## Acceptance procedure clarification
+Recorded at 2026-12-09T03:23:27.484113+00:00. The current request authorizes one integrated human functional acceptance pass with core keyboard checks instead of a separate exhaustive keyboard-only audit. NFR-09/AC-06/QN-14 keyboard operability remains required. Five individual laptop runs and at least one fresh-laptop README setup check remain distinct evidence requirements. No pending acceptance or final team approval box has been completed. The short assistant browser check is partial and does not substitute for human acceptance.
+
+
+## Revised human acceptance scope
+Current acceptance scope (confirmed 2026-12-09T03:26:56.898740+00:00): Human functional acceptance is required. Dedicated keyboard testing, including a mandatory core-keyboard check within that pass, is not a release gate for this submission. Existing keyboard support is retained but not specifically verified; no keyboard-accessibility pass or certification is claimed. This supersedes earlier mandatory keyboard-acceptance wording, without rewriting historical answers or approvals. Five individual laptop runs, at least one fresh-laptop README setup verification, and actual team approval of Build and Test remain required and pending.
+- [x] Synchronize requirements, stories, design, build/test instructions, README and evidence template with the confirmed scope.
+- [ ] Record actual human functional acceptance and required laptop setup evidence.
+- [ ] Obtain actual final team approval of Build and Test; stop before Operations.
+
+
+## Current documentation reconciliation
+Recorded at 2026-12-09T03:31:55.405734+00:00. Model/tool design and upstream current baseline synchronized to application commit 82f4998. Current offline regression: 84 passed in 2.84s, JUnit refreshed; 45-record corpus passed. Historical 71-test/live/performance results retained with their scope. Generated-code aggregate gate corrected from existing approval; final human acceptance and Build and Test approval remain pending. See construction/build-and-test/current-baseline.md and ../reports/documentation-consistency-review.md. No new code, remote verification, commit/push or Operations.
+
+
+## Direct body-text reconciliation
+Recorded 2026-12-09T03:43:13.220616+00:00. Numbered requirements/stories, model/timeout mappings, README/unit/current-gate status and current vision/environment synchronized directly. Original input snapshots and dated historical gates retained. No application change or new test execution: current offline evidence remains 84 passed in 2.84s. Pantry custom-ingredient first-submit defect is open; human acceptance and final team Build and Test approval remain pending.

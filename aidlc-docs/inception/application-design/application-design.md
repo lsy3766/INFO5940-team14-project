@@ -1,3 +1,7 @@
+> Current status and implementation: [current baseline](../../construction/build-and-test/current-baseline.md). Earlier dated approval-pending, future-test and publication statements below are historical snapshots, superseded by that baseline where they differ. Final human acceptance and team approval are still pending.
+
+> Current acceptance scope (confirmed 2026-12-09T03:26:56.898740+00:00): Human functional acceptance is required. Dedicated keyboard testing, including a mandatory core-keyboard check within that pass, is not a release gate for this submission. Existing keyboard support is retained but not specifically verified; no keyboard-accessibility pass or certification is claimed. This supersedes earlier mandatory keyboard-acceptance wording, without rewriting historical answers or approvals. Five individual laptop runs, at least one fresh-laptop README setup verification, and actual team approval of Build and Test remain required and pending.
+
 # Application Design — Consolidated
 
 Status: Explicitly approved by the team, recorded at 2026-11-20T19:42:32Z. Documentation only; no implementation or external connection performed. Unit artifacts require separate approval.
@@ -17,7 +21,7 @@ Approved choices A/A/A/B/A: capability-centered modules; typed success results w
 
 | ID | Component | Purpose and responsibilities | State and boundaries | Story coverage |
 | --- | --- | --- | --- | --- |
-| C01 | Local UI/API boundary | Streamlit renders English keyboard-operable forms and waiting states; FastAPI validates typed requests and maps typed errors. Derives confirmation context from explicit user actions, never from model text. | Transient forms and request context; no direct DB/model-key access. | All US-01–US-19 |
+| C01 | Local UI/API boundary | Streamlit renders labelled English forms and waiting states; existing keyboard support is retained but not specifically verified; FastAPI validates typed requests and maps typed errors. Derives confirmation context from explicit user actions, never from model text. | Transient forms and request context; no direct DB/model-key access. | All US-01–US-19 |
 | C02 | Preferences | Owns profile preferences, exclusions, diner count 1–10 and meal overrides; defaults 15/45/45 minutes. | Logical profile ownership; persisted through C10. | US-01 |
 | C03 | Recipes | Owns catalog, provenance/completeness eligibility, local keyword/ingredient/tag retrieval, source imports and approved variants; maintains 45-record coverage assessment. | Recipe/provenance ownership; C09 handles untrusted fetch, C10 persists. | US-03–US-05, US-18 |
 | C04 | Inventory | Exposes versioned stock snapshots and explicit manual add/correct/remove; never hides deduction inside a read. | Logical ingredient stock ownership; all writes through C10. | US-02, US-09, US-11–US-16 |
@@ -94,7 +98,7 @@ Signatures below are design notation, not executable application code. Inputs/ou
 | C08 | propose(request: MealPlanningRequest) -> PlanningProposal | Bounded tool loop using C02–C05/C07/C09; validated draft plus trace, no persistent domain writes. |
 | C08 | revise_remaining(plan: PlanRef, inventory_version: Version) -> PlanningProposal | Read latest saved plan/stock, detect impacts and propose changes; saving remains separate C05 action. |
 | C08 | dispatch_tool(call: ModelToolCall) -> ToolResult | Allowlist and typed argument validation; only exposed read/compute tools, no commits. |
-| C09 provider | next_turn(context: RetrievedContext, tools: ToolSchemas, deadline: Deadline) -> ModelTurn | Native function-call/text response; bounded free-tier provider call only after future access verification. |
+| C09 provider | next_turn(context: RetrievedContext, tools: ToolSchemas, deadline: Deadline) -> ModelTurn | Native function-call/text response; bounded configured-provider call with recorded prior access verification; future quota/access not guaranteed. |
 | C09 recipe | fetch_parse(url: PublicUrl, limits: FetchLimits) -> UntrustedRecipeDocument | Validate public destination/redirects, size/time and supported source; parse JSON-LD when available, no arbitrary execution. |
 | C10 | read_profile() -> Preferences; read_stock() -> InventorySnapshot; read_plan(ref: PlanRef) -> SavedPlan; read_recipe(id: RecipeId) -> RecipeRecord | Typed persistence reads; add catalog/history reads as required by C03/C06 without exposing SQL. |
 | C10 | save_profile(command: ValidatedProfileWrite) -> Preferences; save_recipe(command: ValidatedRecipeWrite) -> RecipeRecord; save_plan(command: ValidatedPlanWrite) -> SavedPlan | Only application services pass backend-authorized validated commands; raw model arguments are not valid commands. |
@@ -116,7 +120,7 @@ Signatures below are design notation, not executable application code. Inputs/ou
 | UnsafeUndoError / AlreadyUndoneError | No second compensation or history deletion; return safe recorded outcome for identical successful request replay. |
 | ProviderUnavailableError / ToolFailureError / TimeoutError | Report failure with bounded user-controlled recovery; no false success, paid fallback or indefinite retry. |
 
-HTTP status values, exact schemas, preview lifetime, duplicate-key storage, decimal precision, undo conflict rules and loop/fetch caps are deferred detailed-design decisions. Categories and invariants are fixed here; all numeric caps must preserve the existing 60-second model limit and approved usability targets. No new user/product decisions are silently substituted for approved requirements.
+At the original Inception handoff, HTTP status values, exact schemas, preview lifetime, duplicate-key storage, decimal precision, undo conflict rules and loop/fetch caps were deferred. They are now specified in Construction Functional/NFR Design and implemented in app/. Categories and invariants are fixed here; numeric caps follow the approved 60-second per-call and 120-second total planning limits and three-call/one-revision caps. No new user/product decisions are silently substituted for approved requirements.
 
 ## Consolidated section: Service coordination
 
@@ -136,9 +140,9 @@ All service names describe logical application roles, not network-deployed servi
 
 ## Planning and revision flow
 
-1. C01 validates the user request and calls C08. C08 reads C02 preferences and C04 stock; C03 retrieves eligible attributed candidates with C07 filters. Model context includes selected recipe source content, not a claim of model-internal recipe verification.
+1. C01 validates the user request and calls C08. C08 reads C02 preferences and C04 stock; C03 retrieves eligible attributed candidates with C07 filters. Model context includes attributed candidate metadata (IDs, titles, meal tags, minutes, family/role, ingredient identities, base servings and source), not full source instructions or a claim of model-internal recipe verification.
 2. C08 invokes the C09 provider adapter with typed tool schemas, request deadline and selected context. Model tool requests are untrusted. C08 checks names/arguments before calling deterministic read/compute interfaces.
-3. Exposed tool capabilities: read preferences, read inventory, retrieve/get eligible recipes, scale dishes, aggregate shopping requirements and validate proposed plans. Invalid calls return typed tool failures. There is no save/commit/undo/import-write tool in this planning allowlist. A suggested public URL can be handed back for the separate recipe workflow; it is not automatically fetched or persisted by model authority.
+3. The coordinator calls read_preferences, read_inventory and retrieve_recipes before the model request. Tools.schemas() declares those three operations plus validate_plan. The Gemini adapter restricts native model calls to validate_plan: the model selects recipe IDs and servings, submits the full 15-slot proposal, and uses deterministic feedback for at most one requested revision. Scaling and shopping aggregation are deterministic application services, not separately exposed native model tools. Optional day/meal candidate pools respect individual time budgets and separate adjacent-day main families when complete coverage exists; they are guidance, not a replacement for validation. No model tool saves plans, edits inventory, confirms cooking, imports records or undoes events.
 4. C07 validates 15 slots, eligibility, diner bounds, exclusions, time and repetition rules. Tool results feed subsequent bounded revision when needed. If infeasible, report it or ask for a specific soft relaxation; no silent exception. Transport/system/tool prompts cannot count as user permission.
 5. C08 returns a validated proposal, warnings/shortages and a redacted trace. C05 saves only after explicit user action bound to the proposal. C08 itself performs no persistent user-domain write.
 6. After confirmed cooking/undo/manual stock changes, C08 may re-evaluate remaining meals using current stock. It returns a new proposal; C05 does not overwrite saved meals until confirmed. Saved data can be read again on subsequent user actions; no background worker is introduced.
@@ -163,7 +167,7 @@ For stale/insufficient stock, the user corrects manual stock or actual quantitie
 
 ## Presentation and bounded errors
 
-C01 shows a waiting state and final typed result/error; no token/status streaming or background jobs. Model requests terminate within 60 seconds, with clear user-controlled retry; non-model local actions target 2 seconds. Errors are centrally mapped to safe messages. C08 records actual tool outcomes rather than invented success; no paid provider/search fallback or automatic billing. Diagnostic traces redact secrets and unnecessary user data. Future evaluation inspects retrieval, inventory reads, deterministic validation and revision on 10 fixed scenarios: at least 8 valid plans/correct infeasibility outcomes; all 10 preserve exclusions/confirmation; feasible saved plan within one requested revision.
+C01 shows a waiting state and final typed result/error; no token/status streaming or background jobs. Each provider call has a 60-second cap bounded by the remaining 120-second proposal deadline; at most three provider calls and one requested revision are allowed. Exhaustion gives clear user-controlled retry; non-model local actions target 2 seconds. Errors are centrally mapped to safe messages. C08 records actual tool outcomes rather than invented success; no paid provider/search fallback or automatic billing. Diagnostic traces redact secrets and unnecessary user data. Recorded evaluation and subsequent regressions inspect retrieval, inventory reads, deterministic validation and revision on 10 fixed scenarios: at least 8 valid plans/correct infeasibility outcomes; all 10 preserve exclusions/confirmation; feasible saved plan within one requested revision.
 
 ## Consolidated section: Dependency and data flows
 
@@ -280,27 +284,27 @@ Cross-component tests later exercise C01 confirmation to C06/C10 transaction rej
 | FR-12 | C10 atomic_confirm with freshness, stock sufficiency and idempotent recorded outcomes |
 | FR-13 | C06/C10 safe once-only compensation; C08 remaining-meal proposals |
 | FR-14 | C05 annotations only; cooking consumption belongs to C06, no leftover stock |
-| FR-15 | C08 allowlisted read/compute loop; C07 validation and C06/C10 guarded writes |
+| FR-15 | C08 initial reads/retrieval; model-native validate_plan; C07 arithmetic/validation and C06/C10 guarded writes |
 | FR-16 | C01 central errors; C08 bounded loop and C09 provider failures, no paid fallback |
 | NFR-01 | C01 localhost; C10 local SQLite, no public/cloud deployment |
-| NFR-02 | Approved Python/FastAPI/Pydantic/Streamlit/sqlite3/HTTPX/BS4/provider SDK/pytest stack retained; pins deferred |
-| NFR-03 | C09 free-tier Gemini baseline, access/tool quotas unverified until Construction; no assumed fallback |
-| NFR-04 | C01 final request state: 2-second local target, C08/C09 60-second model timeout |
+| NFR-02 | Approved Python/FastAPI/Pydantic/Streamlit/sqlite3/HTTPX/BS4/provider SDK/pytest stack retained; versions pinned in root manifests |
+| NFR-03 | C09 configured Gemini with recorded access/tool evaluation; future quota/availability and billing tier not guaranteed; no assumed fallback |
+| NFR-04 | C01 2-second local target; C08/C09 60-second per-call and 120-second total planning budget, three calls/one revision |
 | NFR-05 | C01/C07 validated input; C09 server-side ignored keys, fictional demos, untrusted data boundaries |
 | NFR-06 | C09 public destination and redirect/size/time bounds; validated JSON, no unsafe deserialization/eval |
 | NFR-07 | C10 atomicity/version/idempotency/compensation; pure C07 and injectable C09 enable fakes |
-| NFR-08 | Future verification inventory below preserves full Hypothesis/pytest obligations |
-| NFR-09 | C01 keyboard-operable English previews/errors/source labels; no allergy/spoilage/medical guarantees |
+| NFR-08 | Implemented Hypothesis/pytest examples, properties and stateful tests; current evidence in Build and Test |
+| NFR-09 | C01 English previews/errors/source labels; human functional acceptance; keyboard support not specifically verified; no allergy/spoilage/medical guarantees |
 | AC-01 | C02/C05/C07/C08 diner boundaries, 15-slot/constraint or infeasibility validation |
 | AC-02 | C03/C09 coverage/eligibility and retrieval error contracts |
-| AC-03 | C07 scale/aggregate/filter; future example/property verification |
+| AC-03 | C07 scale/aggregate/filter; example/property tests implemented |
 | AC-04 | C04 direct-save confirmation; C05 non-consuming changes; C06 previews/cancel |
 | AC-05 | C06/C10 confirm/replay/stale/shortage/undo, C08 remaining meals, C05 annotations |
-| AC-06 | C01/C09 timing/accessibility/safety/failure, no paid fallback |
+| AC-06 | C01/C09 timing, functional usability, safety and failure behavior; no paid fallback |
 | AC-07 | C08 PlanningTrace: 10 scenarios, 8 valid/infeasible success outcomes, all 10 protect exclusions/confirmation, at most one requested revision |
-| AC-08 | Pure C07, injectable adapters and C10 operation sequences support fake/integration/example/PBT tests later |
+| AC-08 | Pure C07, injectable adapters and C10 operation sequences support implemented fake/integration/example/PBT tests |
 
-## Verification and deferred detailed design
+## Historical Inception verification and detailed-design handoff
 
 These are obligations for future stages, not tests run or new approved requirements. Functional Design must specify decimal precision/rounding and ingredient identity normalization; recipe duplicate detection and eligibility evidence; main-dish/time-budget combination rules for multi-dish meals; proposal binding/invalidations and preview lifetime; safe undo predicates with subsequent manual edits; SQLite schema/transaction details and request-payload collision handling; loop/fetch limits within approved deadlines. These details cannot weaken exclusions, exactly-once stock semantics, user confirmation or approved numeric scope; material product tradeoffs return to team review rather than being silently assumed.
 
@@ -334,7 +338,7 @@ No applicable extension blockers at Application Design artifact stage; no implem
 Review components.md, component-methods.md, services.md, component-dependency.md and this consolidated application-design.md. All five design artifacts are explicitly approved. Proceed only to Units Generation planning as requested; its plan and artifacts retain separate gates. Construction is not authorized.
 
 
-## December Functional Design refinements — pending artifact approval
+## December Functional Design refinements — historical pre-approval snapshot
 
 The original approved baseline and historical approvals above are preserved. The approved December Functional Design plan authorizes detailed refinements, not automatic artifact approval. See [explicit amendments](../../construction/uow-01/functional-design/business-rules.md#explicit-upstream-refinement-amendments--approved-with-functional-design) and [shared contracts](../../construction/uow-01/functional-design/domain-entities.md#shared-contract-refinements) for reviewed role/family eligibility, decimal and whole-count review, scoped permissions, current-state previews, optional atomic linked-dish completion, and conservative stock/link undo guards. These proposals require separate Functional Design artifact approval. No new deployment unit or historical team answer is implied. The final-project continuation plan supersedes the historical Inception-only stop for authorized future work.
 

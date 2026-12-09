@@ -1,3 +1,5 @@
+> Historical review: this report describes its earlier inspection, not current publication or acceptance status. Later commits include README corrections (757397c) and quantity-display work (82f4998). Old "not pushed" statements are not a current remote-status check. This correction does not independently verify the remote branch. Current implementation, test counts and remaining acceptance are in [current baseline](../aidlc-docs/construction/build-and-test/current-baseline.md). Historical full-keyboard wording is superseded by the confirmed human-functional-only acceptance scope.
+
 # Final Assignment Compliance Review
 
 Status: Substantial repository work is present and automated gates pass, but the final assignment is **not yet fully submission-ready**. This review does not approve Build and Test, invent human acceptance or submit anything.

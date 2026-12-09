@@ -1,10 +1,10 @@
 # Unit of Work Story and Requirement Map
 
-Status: Explicitly approved by the team, recorded at 2026-11-20T19:58:21Z. Units Generation and Inception are complete. STOP before Construction. Documentation only; no application or test files created.
+Status: Unit artifacts were approved at 2026-11-20T19:58:21Z. The subsequent final-project authorization resumed Construction; implementation and automated Build and Test are now present. Human functional acceptance and final team approval remain pending. Stop before Operations. Original November scope decisions remain historical evidence, not an active stop before Construction.
 
 ## Assignment rules
 
-All stories belong to UOW-01. Each row has exactly one primary business module accountable for the user outcome plus supporting collaborators; these are responsibility mappings, not exclusive member assignments or independently deployed releases. Both P-01 and P-02 contexts remain supported. All original numbered acceptance scenarios remain binding; no scenario is removed or claimed tested.
+All stories belong to UOW-01. Each row has exactly one primary business module accountable for the user outcome plus supporting collaborators; these are responsibility mappings, not exclusive member assignments or independently deployed releases. Both P-01 and P-02 contexts remain supported. Current numbered scenarios in stories.md govern acceptance, including the explicit timeout and human-functional-acceptance revisions. Original decisions remain in the audit and Git history; mappings do not themselves establish test results.
 
 US-19 has M04 as primary owner for the planning/revision service-recovery outcome; M02 owns recipe-import recovery in US-05 and collaborates on shared error handling. This avoids an unowned generic failure story while preserving the approved cross-capability error contract. Supporting M06/M08/M09/M10 responsibilities do not change model or persistence authority.
 
@@ -52,38 +52,38 @@ UOW-01 is accountable for every row. Evidence below is carried from approved app
 | FR-12 | UOW-01 | C10 atomic_confirm with freshness, stock sufficiency and idempotent recorded outcomes |
 | FR-13 | UOW-01 | C06/C10 safe once-only compensation; C08 remaining-meal proposals |
 | FR-14 | UOW-01 | C05 annotations only; cooking consumption belongs to C06, no leftover stock |
-| FR-15 | UOW-01 | C08 allowlisted read/compute loop; C07 validation and C06/C10 guarded writes |
+| FR-15 | UOW-01 | C08 initial reads/retrieval; model-native validate_plan; C07 arithmetic/validation and C06/C10 guarded writes |
 | FR-16 | UOW-01 | C01 central errors; C08 bounded loop and C09 provider failures, no paid fallback |
 | NFR-01 | UOW-01 | C01 localhost; C10 local SQLite, no public/cloud deployment |
-| NFR-02 | UOW-01 | Approved Python/FastAPI/Pydantic/Streamlit/sqlite3/HTTPX/BS4/provider SDK/pytest stack retained; pins deferred |
-| NFR-03 | UOW-01 | C09 free-tier Gemini baseline, access/tool quotas unverified until Construction; no assumed fallback |
-| NFR-04 | UOW-01 | C01 final request state: 2-second local target, C08/C09 60-second model timeout |
+| NFR-02 | UOW-01 | Approved Python/FastAPI/Pydantic/Streamlit/sqlite3/HTTPX/BS4/provider SDK/pytest stack retained; versions pinned in root manifests |
+| NFR-03 | UOW-01 | C09 configured Gemini with recorded access/tool evaluation; future quota/availability and billing tier not guaranteed; no assumed fallback |
+| NFR-04 | UOW-01 | C01 2-second local target; C08/C09 60-second per-call and 120-second total planning budget, three calls/one revision |
 | NFR-05 | UOW-01 | C01/C07 validated input; C09 server-side ignored keys, fictional demos, untrusted data boundaries |
 | NFR-06 | UOW-01 | C09 public destination and redirect/size/time bounds; validated JSON, no unsafe deserialization/eval |
 | NFR-07 | UOW-01 | C10 atomicity/version/idempotency/compensation; pure C07 and injectable C09 enable fakes |
-| NFR-08 | UOW-01 | Future verification inventory below preserves full Hypothesis/pytest obligations |
-| NFR-09 | UOW-01 | C01 keyboard-operable English previews/errors/source labels; no allergy/spoilage/medical guarantees |
+| NFR-08 | UOW-01 | Implemented Hypothesis/pytest examples, properties and stateful tests; current evidence in Build and Test |
+| NFR-09 | UOW-01 | C01 English previews/errors/source labels; human functional acceptance; keyboard support not specifically verified; no allergy/spoilage/medical guarantees |
 | AC-01 | UOW-01 | C02/C05/C07/C08 diner boundaries, 15-slot/constraint or infeasibility validation |
 | AC-02 | UOW-01 | C03/C09 coverage/eligibility and retrieval error contracts |
-| AC-03 | UOW-01 | C07 scale/aggregate/filter; future example/property verification |
+| AC-03 | UOW-01 | C07 scale/aggregate/filter; example/property tests implemented |
 | AC-04 | UOW-01 | C04 direct-save confirmation; C05 non-consuming changes; C06 previews/cancel |
 | AC-05 | UOW-01 | C06/C10 confirm/replay/stale/shortage/undo, C08 remaining meals, C05 annotations |
-| AC-06 | UOW-01 | C01/C09 timing/accessibility/safety/failure, no paid fallback |
+| AC-06 | UOW-01 | C01/C09 timing, functional usability, safety and failure behavior; no paid fallback |
 | AC-07 | UOW-01 | C08 PlanningTrace: 10 scenarios, 8 valid/infeasible success outcomes, all 10 protect exclusions/confirmation, at most one requested revision |
-| AC-08 | UOW-01 | Pure C07, injectable adapters and C10 operation sequences support fake/integration/example/PBT tests later |
+| AC-08 | UOW-01 | Pure C07, injectable adapters and C10 operation sequences support implemented fake/integration/example/PBT tests |
 
 ## Cross-cutting quality ownership
 
-| Story quality obligation | Coordinating modules | Required future evidence, not present results |
+| Story quality obligation | Coordinating modules | Required evidence; recorded results in Build and Test, human acceptance pending |
 | --- | --- | --- |
 | Q-01 local stack | M06, M10, all consumers | Approved Python/local UI/API/SQLite stack, compatible pins later, localhost only, no cloud requirement |
 | Q-02 free model/data feasibility | M02, M08, M09 | Permitted complete attributed corpus of at least 45; both cuisine groups/all meals; free-tier model and native tool checks; no paid fallback or fabricated source |
 | Q-03 input/fetch safety | M06, M07, M09, M10 | Finite supported quantities, diner limits, server-side secrets, public-URL/redirect/size/time guards, no unsafe serialization/eval; untrusted content cannot authorize writes |
-| Q-04 usability/performance | M06 with all invoked modules | English keyboard core flows, editable previews, clear errors/sources; local-action 2-second target, model 60-second timeout; no medical/allergy/spoilage guarantees |
+| Q-04 usability/performance | M06 with all invoked modules | English functional flows, editable previews, clear errors/sources; keyboard acceptance not required; local-action 2-second target, 60-second per-call and 120-second total planning budgets; no medical/allergy/spoilage guarantees |
 | Q-05 agent evaluation | M04, M08, M07, M09 | 10 fixed scenarios: at least 8 usable valid plan/correct infeasibility successes; all 10 preserve exclusions/confirmation; actual tool-trace inspection; feasible save within one requested revision |
 | Q-06 tests/state integrity | M07, M10 and all workflow modules | Fake model/tools for most checks, example tests plus applicable full Hypothesis PBT, stateful reference model, structured generators/boundaries, shrinking, reproducible seeds and CI; live checks deferred |
 
-Full-PBT obligations: PBT-01 property identification in future Functional Design; PBT-02 round trips; PBT-03 invariants; PBT-04 idempotency; PBT-05 oracle comparison where applicable; PBT-06 stateful sequences; PBT-07 domain generators; PBT-08 shrinking/reproducibility/CI; PBT-09 Hypothesis framework/dependency configuration; PBT-10 complementary example coverage. Assign properties to relevant modules in later design without claiming tests exist now.
+Full-PBT obligations: PBT-01 property identification in Functional Design; PBT-02 round trips; PBT-03 invariants; PBT-04 idempotency; PBT-05 oracle comparison where applicable; PBT-06 stateful sequences; PBT-07 domain generators; PBT-08 shrinking/reproducibility/CI; PBT-09 Hypothesis framework/dependency configuration; PBT-10 complementary example coverage. Properties are assigned in Functional Design and implemented in tests/properties; actual results and limits are in the Build and Test summary.
 
 ## Coverage validation and extension applicability
 

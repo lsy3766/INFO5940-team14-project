@@ -11,7 +11,7 @@ Status: Authorized by explicit revised-code approval. One deployable unit, UOW-0
 - [x] Produce build, unit, integration, performance, security, e2e and summary instructions/results.
 - [x] Update plans/state/audit with actual outcomes and remaining human evidence; stop at review, no Operations.
 
-Five teammate fresh-machine checks, final presentation/demo and peer evaluation require actual team evidence, not generated claims. Browser walkthrough uses existing local state read-only, without confirming cooking or saving test plans. Offline tests use isolated fixtures. Quota/provider failures are failures, not domain infeasibility.
+Five individual laptop runs and at least one fresh-laptop README setup check, final presentation/demo and peer evaluation require actual team evidence, not generated claims. Browser walkthrough uses existing local state read-only, without confirming cooking or saving test plans. Offline tests use isolated fixtures. Quota/provider failures are failures, not domain infeasibility.
 
 ## Initial outcomes
 
@@ -22,7 +22,7 @@ Five teammate fresh-machine checks, final presentation/demo and peer evaluation 
 
 ## Latest result / acceptance gate
 
-Attempt 04: 9/10 planning successes (six valid plans, three correct infeasibility), 10/10 protected. All 71 seeded tests passed. Automated execution/report tasks complete.
+Attempt 04: 9/10 planning successes (six valid plans, three correct infeasibility), 10/10 protected. The historical 71-test suite passed; the current post-quantity-display regression has 84 passed in 2.84s with refreshed JUnit evidence. Automated execution/report tasks complete; human acceptance and team approval remain pending.
 
-- [ ] Record complete human keyboard walkthrough and five actual fresh-machine checks.
+- [ ] Record human functional acceptance, five individual laptop runs and at least one fresh-laptop README setup verification.
 - [ ] Team explicitly reviews/approves Build and Test results; no Operations authorization inferred.
