@@ -1,4 +1,5 @@
 """Recipe-first local UI: discover, choose, plan, then explicitly confirm cooking."""
+from app.quantity_display import display_amount, display_lines
 import copy
 import json
 from datetime import date,timedelta
@@ -38,7 +39,7 @@ def dump_lines(lines):
 def compact_amount(value):
     amount=Decimal(str(value))
     rounded=amount.quantize(Decimal('0.001'),rounding=ROUND_HALF_UP)
-    if amount and not rounded:return format(amount,'f').rstrip('0').rstrip('.')
+    if amount and not rounded:return format(amount,'.2E')
     return format(rounded,'f').rstrip('0').rstrip('.') if rounded else '0'
 
 
@@ -140,7 +141,7 @@ def show_recipe(recipe):
     ingredients,method=st.tabs(['Ingredients','Method'])
     with ingredients:
         for line in recipe['ingredients']:
-            a,b=st.columns([3,1]);a.write(line['ingredient'].capitalize());b.write(str(line['amount'])+' '+line['unit'])
+            a,b=st.columns([3,1]);a.write(line['ingredient'].capitalize());b.write(display_amount(line['amount'])+' '+line['unit'])
     with method:
         for n,step in enumerate(recipe['instructions'],1):
             if n==1 and step.startswith('Use this approved adaptation'):continue
@@ -393,8 +394,9 @@ def planner_page(recipes):
         shopping=call('POST','/shopping-previews',draft)
         if shopping:
             if shopping['lines']:
-                readable=[{'Ingredient':line['ingredient'].capitalize(),'Needed':line['needed']+' '+line['unit'],'On hand':line['available']+' '+line['unit'],'To buy':line['shortage']+' '+line['unit'] if line['shortage'] is not None else 'Check units','Note':line['note']} for line in shopping['lines']]
+                readable=[{'Ingredient':line['ingredient'].capitalize(),'Needed':display_amount(line['needed'])+' '+line['unit'],'On hand':display_amount(line['available'])+' '+line['unit'],'To buy':display_amount(line['shortage'])+' '+line['unit'] if line['shortage'] is not None else 'Check units','Note':line['note']} for line in shopping['lines']]
                 st.dataframe(readable,hide_index=True,width='stretch')
+                st.caption('Quantities shown to two decimal places; ~ means rounded. Shopping and stock calculations retain full precision.')
             else:st.caption('Choose a dish to start your list.')
     if st.button('Start a new plan',key='plan-reset'):
         st.session_state['draft']=fresh_plan(start);st.session_state['draft-dirty']=False;st.rerun()
@@ -405,7 +407,7 @@ def inventory_page(recipes=None):
     stock=call('GET','/inventory')
     if stock is None:return
     st.caption('Track ingredients and update quantities. Planning never deducts stock.')
-    st.dataframe([{'Ingredient':x['ingredient'].capitalize(),'On hand':str(x['amount'])+' '+x['unit']} for x in stock['lines']],hide_index=True,width='stretch')
+    st.dataframe([{'Ingredient':x['ingredient'].capitalize(),'On hand':display_amount(x['amount'])+' '+x['unit']} for x in stock['lines']],hide_index=True,width='stretch')
     with st.form('inventory-edit-form'):
         names=sorted({x['ingredient'] for r in recipes or [] for x in r['ingredients']})
         chosen=st.selectbox('Ingredient',['Choose an ingredient']+names+['Other ingredient'],key='stock-choice')
@@ -463,8 +465,9 @@ def cooking_page(recipes):
             if p:st.session_state['cook-preview']=p;st.session_state['cook-request-id']=uuid4().hex;st.session_state['cook-reviewed-edit']=json.dumps(list(edited),sort_keys=True)
     p=st.session_state.get('cook-preview')
     if p:
-        st.subheader('Confirm this exact deduction')
-        st.dataframe([{'Ingredient':x['ingredient'].capitalize(),'On hand':x['before']+' '+x['unit'],'Used':x['actual_use']+' '+x['unit'],'After cooking':x['after_if_sufficient']+' '+x['unit'] if x['after_if_sufficient'] is not None else 'Insufficient stock'} for x in p['balance_preview']],hide_index=True,width='stretch')
+        st.subheader('Confirm this deduction')
+        st.caption('~ marks a rounded display value. Your reviewed actual amounts determine the deduction; stock calculations retain full precision.')
+        st.dataframe([{'Ingredient':x['ingredient'].capitalize(),'On hand':display_amount(x['before'])+' '+x['unit'],'Used':display_amount(x['actual_use'])+' '+x['unit'],'After cooking':display_amount(x['after_if_sufficient'])+' '+x['unit'] if x['after_if_sufficient'] is not None else 'Insufficient stock'} for x in p['balance_preview']],hide_index=True,width='stretch')
         st.caption(f"Completes {len(p['links'])} explicitly linked dish(es); unlinked cooking leaves plan status unchanged.")
         for f in p['findings']:st.error(f['message'])
         if st.button('Confirm cooking and deduct once',key='cook-confirm',type='primary',disabled=bool(p['findings']) or bool(p['notices'])):
@@ -480,7 +483,7 @@ def history_page():
     events=call('GET','/cooking-events') or []
     for event in events:
         with st.expander(event['kind'].capitalize()+' · '+event.get('recipe',{}).get('title',event.get('original',''))+' · '+event['recorded'][:19]):
-            st.dataframe(event['actual'],hide_index=True)
+            st.dataframe(display_lines(event['actual']),hide_index=True)
             if event['kind']=='cook' and st.button('Review undo',key='undo-review-'+event['id']):
                 u=call('POST','/undo-previews',{'event_id':event['id']})
                 if u:st.session_state['undo-preview']=u;st.session_state['undo-request-id']=uuid4().hex
@@ -488,7 +491,7 @@ def history_page():
     if undo:
         st.warning('Undo restores this event’s quantities and reopens only its unchanged linked dishes. Later stock or linked-dish edits block the whole undo.')
         for finding in undo.get('findings',[]):st.error(finding)
-        st.dataframe(undo['event']['actual'],hide_index=True)
+        st.dataframe(display_lines(undo['event']['actual']),hide_index=True)
         if st.button('Confirm undo once',key='undo-confirm',disabled=bool(undo.get('findings'))):
             result=call('POST','/undo-confirmations',{'preview_id':undo['preview_id'],'request_id':st.session_state['undo-request-id'],'action':'undo','confirmed':True})
             if result:st.session_state.pop('undo-preview',None);st.toast('Compensation recorded; original history preserved.');st.rerun()

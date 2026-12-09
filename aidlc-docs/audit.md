@@ -1777,3 +1777,17 @@ The follow-up answer A is validated and the Functional Design plan is finalized.
 **AI Response / Results**: Current change is isolated popover CSS plus supporting design/state/audit. Full seeded regression 71 passed in 4.55s, compile/corpus/whitespace checks passed, 45 eligible recipes retained. Computed color-pair ratios: normal 7.64:1, hover 9.92:1, active 11.91:1, disabled 5.07:1; actual normal white label already verified in browser. Changed-file configured-key scan clean. Previous formal model/performance evidence remains valid for unchanged application logic; no chargeable live model rerun. No new technical blocker found for this patch; proceed with requested commit/push. Final assignment acceptance is NOT asserted: existing human/device checks, upstream/status consistency cleanup and explicit Build and Test approval remain pending as documented in final-submission-review.md. Publication does not supply those missing approvals or authorize Operations.
 
 ---
+
+
+## User-requested quantity display correction
+**Recorded at**: 2026-12-09T02:41:30+00:00
+**User input (English translation)**: The decimal problem here is serious. Round the values or find another solution, and fix all places with this problem; there must not be long strings of decimals. Screenshot shows shopping quantities including repeating decimals.
+**Assistant response and actions**:  removal of long repeating decimals across the interface. Updated the functional frontend design before targeted code changes. Added one read-only two-decimal half-up formatter with trimmed zeros, ~ approximation marker and <0.01 for tiny positive values. Applied to shopping demand/stock/shortage, recipe details, pantry balances, cooking before/use/after, history and undo. No API, arithmetic, stored quantities, confirmation payloads or count policies changed. Exact recipe editing values remain untouched; cooking suggestion inputs retain the existing three-decimal policy, with compact scientific notation for tiny nonzero values. New formatter regression cases and source-immutability checks passed. Full seeded suite: 84 passed in 3.27s; git diff --check passed. Browser visual and human acceptance remain pending; no live model calls, commits or pushes.
+
+**Authorization**: Explicit user request to fix the issue; repository write permission granted. Existing deleted .env.example and untracked .vscode were not modified. This correction does not constitute final team acceptance.
+
+
+## Configuration template restoration and local commit authorization
+**Recorded at**: 2026-12-09T02:50:19+00:00
+**User input (English translation)**: Restore .example, update README, and commit without pushing. Should .env be ignored? I will perform human acceptance next.
+**Actions**: Restored .env.example with an empty key and default database path. Verified .env is ignored and untracked without displaying its contents. Updated README to 84 passing tests and distinguished the new offline regression run from earlier performance/live-model evidence. Human acceptance remains pending. Local commit authorized for the quantity correction, tests, associated workflow records and README; unrelated .vscode settings excluded. No push authorized or performed.

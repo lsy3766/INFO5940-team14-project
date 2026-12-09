@@ -81,3 +81,10 @@ Actual generation verification: 68 seeded tests passed; browser checks covered d
 ## AI planning action contrast
 
 Popover primary actions use white labels on forest green, darker hover/active backgrounds and a visible focus outline. Disabled actions use a light neutral background with readable dark text. Streamlit popovers render outside stMain/stDialog; their labels require an explicit stPopoverBody style scope. This presentation correction adds no new model call or write behavior.
+
+
+## Quantity presentation correction — user-requested
+
+Use one presentation-only formatter across shopping, recipe details, inventory, cooking balance previews, history and undo. Round displayed quantities half-up to at most two decimal places, strip trailing zeros, and prefix approximate results with ~. Nonzero magnitudes below 0.01 display as <0.01 (or >-0.01), never zero. Keep units unchanged and do not round fractional counts to whole items in read-only views. Calculations, API values, stored balances, confirmation payloads and existing whole-count validation remain unchanged. Editable cooking suggestions retain the existing three-decimal policy; tiny nonzero inputs use compact numeric scientific notation. Recipe editing must retain original exact amounts to avoid silent write changes. No new requirements or stories are needed: this implements the existing readable-preview usability requirement.
+
+Targeted generation plan: add app/quantity_display.py; replace read-only quantity renderers in app/ui.py; add tests/examples/test_quantity_display.py; update frontend summary and audit; run regression tests. User explicitly requested correction across all decimal displays. Final team acceptance remains pending.

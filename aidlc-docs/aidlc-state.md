@@ -379,3 +379,7 @@ Automated execution/report generation is complete, but final Construction accept
 
 - [x] Correct popover primary-button label scope; live browser confirms white text on forest green.
 - No model request/domain write, new stage approval or commit/push. Human/final review remains pending.
+
+
+## Quantity readability correction
+Recorded at 2026-12-09T02:41:30+00:00. User-requested display-only correction implemented after frontend design update. Full seeded regression suite: 84 passed. Browser/human review remains pending; no change to model/performance evidence or final acceptance.

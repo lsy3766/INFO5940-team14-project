@@ -2,7 +2,7 @@
 
 INFO 5940 Team 14 course project: designing and building an LLM-powered product using AI-DLC v1.0.1.
 
-> Inception, Functional/NFR Design and the current implementation are approved. Automated Build and Test gates passed: 71 tests, 10 local service-performance groups, and 9/10 agent outcomes with all 10 cases protected against unauthorized writes. Complete human keyboard walkthrough, five-laptop setup evidence and team approval of the test results remain pending. See [current results](#current-verification-results).
+> Inception, Functional/NFR Design and the current implementation are approved. Automated Build and Test gates passed: 84 tests, 10 local service-performance groups, and 9/10 agent outcomes with all 10 cases protected against unauthorized writes. Complete human keyboard walkthrough, five-laptop setup evidence and team approval of the test results remain pending. See [current results](#current-verification-results).
 
 ## Team
 | Member | NetID |
@@ -184,4 +184,9 @@ Current revised implementation has explicit team approval. Before final submissi
 
 ## Current verification results
 
-Current implementation explicitly approved. Build and Test automated gates pass: 71 tests, all 10 local performance groups, and 9/10 agent outcomes with 10/10 protected cases (six valid plans, three correct infeasibility responses; controlled failure never counted as success). Failed attempts and fixes are retained. See [actual build/test summary](aidlc-docs/construction/build-and-test/build-and-test-summary.md) and [agent evaluation](reports/agent-evaluation.md). Full keyboard walkthrough, five real laptop checks and team result approval remain pending in [team acceptance](reports/team-acceptance.md); final submission and Operations are not claimed.
+The prior implementation was approved; the subsequent quantity-display correction passed regression testing and awaits human review. Automated evidence includes: 84 tests, all 10 local performance groups, and 9/10 agent outcomes with 10/10 protected cases (six valid plans, three correct infeasibility responses; controlled failure never counted as success). Failed attempts and fixes are retained. See [actual build/test summary](aidlc-docs/construction/build-and-test/build-and-test-summary.md) and [agent evaluation](reports/agent-evaluation.md). Full keyboard walkthrough, five real laptop checks and team result approval remain pending in [team acceptance](reports/team-acceptance.md); final submission and Operations are not claimed.
+
+
+### Quantity display regression check
+
+Following the quantity-display correction, the seeded offline suite passed all 84 tests (latest rerun: 2.79 seconds). Syntax compilation of 78 Python files and validation of all 45 eligible recipes also passed. This rerun did not repeat live agent evaluation or performance benchmarks; their results above refer to the earlier recorded runs. Read-only quantities display at most two decimal places, with `~` indicating rounding and `<0.01` preserving tiny positive values. Internal calculations and stored amounts retain precision. Exact recipe-editor values are preserved; cooking suggestions retain their three-decimal policy. Human keyboard and team acceptance remain pending.

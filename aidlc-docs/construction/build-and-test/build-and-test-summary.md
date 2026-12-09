@@ -38,3 +38,8 @@ PBT-01: property inventory and repair clarifications recorded. PBT-02/03: round 
 ## Deliverables and remaining acceptance
 
 Build, unit, integration, performance, security and e2e instructions are in this directory. Automated evidence in reports/. User-facing changes carried into README and design/plan summaries. Review these results and complete reports/team-acceptance.md with actual keyboard and five-laptop evidence. Team presentation/demo/peer evaluation and repository-access/submission checks remain external delivery tasks. No commit/push, deployment or Operations. Do not mark all final acceptance complete from automated evidence alone.
+
+
+## Quantity display correction
+
+User requested removal of long repeating decimals across the interface. Updated the functional frontend design before targeted code changes. Added one read-only two-decimal half-up formatter with trimmed zeros, ~ approximation marker and <0.01 for tiny positive values. Applied to shopping demand/stock/shortage, recipe details, pantry balances, cooking before/use/after, history and undo. No API, arithmetic, stored quantities, confirmation payloads or count policies changed. Exact recipe editing values remain untouched; cooking suggestion inputs retain the existing three-decimal policy, with compact scientific notation for tiny nonzero values. New formatter regression cases and source-immutability checks passed. Full seeded suite: 84 passed in 3.27s; git diff --check passed. Browser visual and human acceptance remain pending; no live model calls, commits or pushes.
