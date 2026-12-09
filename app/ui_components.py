@@ -39,6 +39,14 @@ header[data-testid="stHeader"]{background:transparent;height:0;pointer-events:no
 h1,h2,h3{color:var(--ink);letter-spacing:-.04em!important}h1{font-size:clamp(32px,3.1vw,46px)!important;font-weight:650!important;line-height:1.1!important}h2{font-size:27px!important}h3{font-size:20px!important}
 p{color:#3f503d} [data-testid="stMain"] [data-testid="stCaptionContainer"] p,[data-testid="stDialog"] [data-testid="stCaptionContainer"] p{font-size:15px!important;line-height:1.55!important;color:#52614e!important} [data-testid="stWidgetLabel"] p{font-size:15px!important;color:#3f503d!important}button{border-radius:11px!important;transition:background .15s,transform .15s!important}button:hover{transform:translateY(-1px)}
 [data-testid="stMain"] button[kind="primary"] p,[data-testid="stDialog"] button[kind="primary"] p{color:#fff!important}
+[data-testid="stPopoverBody"] button[kind="primary"]{background:#315c45!important;border-color:#315c45!important;color:#fff!important;font-weight:600}
+[data-testid="stPopoverBody"] button[kind="primary"] p,[data-testid="stPopoverBody"] button[kind="primary"] span{color:#fff!important}
+[data-testid="stPopoverBody"] button[kind="primary"]:hover:not(:disabled){background:#264a37!important;border-color:#264a37!important}
+[data-testid="stPopoverBody"] button[kind="primary"]:active:not(:disabled){background:#1f3d2d!important}
+[data-testid="stPopoverBody"] button[kind="primary"]:focus-visible{outline:3px solid #9ab38a!important;outline-offset:3px}
+[data-testid="stPopoverBody"] button[kind="primary"]:disabled{background:#dce4d7!important;border-color:#dce4d7!important;opacity:1!important}
+[data-testid="stPopoverBody"] button[kind="primary"]:disabled p,[data-testid="stPopoverBody"] button[kind="primary"]:disabled span{color:#52614e!important}
+
 [data-testid="stTextInput"] input{border-radius:12px!important}
 .eyebrow{font-size:15px;letter-spacing:.16em;color:#52614e;font-weight:700;text-transform:uppercase;margin-bottom:10px}
 .food-description{font-size:15px;color:#52614e;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:6px 0 10px}

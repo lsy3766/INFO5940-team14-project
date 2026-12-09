@@ -374,3 +374,8 @@ Automated execution/report generation is complete, but final Construction accept
 - [x] Correct stale implementation/test/publication status and add cross-platform key/setup/use/troubleshooting instructions aligned with actual config.
 - [x] Verify loader behavior using fictional temporary values and check Markdown/links/credential absence.
 - Human acceptance and Build and Test result approval remain pending; no additional live model call, commit/push or Operations. Findings in reports/readme-review.md.
+
+## AI Action Contrast Follow-up
+
+- [x] Correct popover primary-button label scope; live browser confirms white text on forest green.
+- No model request/domain write, new stage approval or commit/push. Human/final review remains pending.

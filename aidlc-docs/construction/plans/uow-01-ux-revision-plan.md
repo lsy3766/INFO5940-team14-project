@@ -80,3 +80,9 @@ These are actual user requests, not inferred approvals of the revised code.
 - [x] Check rounding boundaries and existing UI safety flows; source recipe, precise scaling and stock gateway policies unchanged.
 
 Current revised implementation explicitly approved; Build and Test authorized at 2026-12-09T01:44:05Z. Earlier pending-review statements are historical checkpoints.
+
+## AI popover button contrast correction
+
+- [x] Inspect actual computed styles: popover primary label inherited dark paragraph color on green background because existing white-label rule covered main/dialog only.
+- [x] Apply popover primary states: white label on dark green, darker hover/active, visible focus; disabled state distinct and legible.
+- [x] Verify actual browser colors without starting a model request; update record/state.

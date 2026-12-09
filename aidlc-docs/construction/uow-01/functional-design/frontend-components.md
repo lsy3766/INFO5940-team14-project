@@ -77,3 +77,7 @@ Two locally generated six-tile food atlases provide twelve illustrative categori
 Proposal/import requests show structural shimmer skeletons with reduced-motion support. Successful actions show rounded black/white native toasts; errors and consent findings remain persistent. Native controls retain stable widget keys and accessible labels.
 
 Actual generation verification: 68 seeded tests passed; browser checks covered desktop/narrow layout, image delivery, raised selected rail, toast colors/corners, and skeleton visibility during a real model request. The resulting proposal stayed unsaved; temporary test draft cleared. Formal ten-case evaluation, performance and fresh-machine evidence remain future Build and Test work. Revised code approval remains pending.
+
+## AI planning action contrast
+
+Popover primary actions use white labels on forest green, darker hover/active backgrounds and a visible focus outline. Disabled actions use a light neutral background with readable dark text. Streamlit popovers render outside stMain/stDialog; their labels require an explicit stPopoverBody style scope. This presentation correction adds no new model call or write behavior.

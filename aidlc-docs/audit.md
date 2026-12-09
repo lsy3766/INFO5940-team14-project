@@ -1760,3 +1760,20 @@ The follow-up answer A is validated and the Functional Design plan is finalized.
 **AI Response / Actions**: Explicit authorization received to commit/push current README corrections, README/final compliance reviews, state and audit updates to origin/main. Configured-key scan and whitespace check passed. Publication does not approve pending Build and Test/human acceptance or authorize Operations. Git completion will be reported from actual command results.
 
 ---
+
+## UI Correction — AI Create Button Contrast
+**Timestamp**: 2026-12-09T02:29:23Z
+**User Input** (English translation, not verbatim English): The My plan AI-create button design has a problem; its text is too pale. Please fix it.
+**AI Actions**: Inspected live popover button: paragraph rgb(63,80,61) on rgb(49,92,69), caused by scope excluding portal popover. Added explicit popover white-label primary styles with darker hover/active, focus outline and legible disabled state. No model request triggered, no domain state saved. Updated design and checklist; final human/stage approval remains pending.
+
+---
+
+**Contrast verification** (2026-12-09T02:29:45Z): Live Create a five-day proposal label now rgb(255,255,255) on rgb(49,92,69); screenshot visually checked. Hover/active/focus/disabled styles defined, not independently simulated in browser. Python syntax and Git whitespace checks passed. Temporary inspection tab closed; no model generation or save/cooking action triggered.
+
+## Current Change Acceptance Check and Conditional Publication
+**Timestamp**: 2026-12-09T02:32:46Z
+**User Input** (English translation, not verbatim English): Check overall issues and acceptance criteria; if there are no problems, commit and push.
+**Original User Text SHA-256**: 72c891b54458737cce63c03c852b1fe2c9d6be781bb5ee654bde545340e09cdf
+**AI Response / Results**: Current change is isolated popover CSS plus supporting design/state/audit. Full seeded regression 71 passed in 4.55s, compile/corpus/whitespace checks passed, 45 eligible recipes retained. Computed color-pair ratios: normal 7.64:1, hover 9.92:1, active 11.91:1, disabled 5.07:1; actual normal white label already verified in browser. Changed-file configured-key scan clean. Previous formal model/performance evidence remains valid for unchanged application logic; no chargeable live model rerun. No new technical blocker found for this patch; proceed with requested commit/push. Final assignment acceptance is NOT asserted: existing human/device checks, upstream/status consistency cleanup and explicit Build and Test approval remain pending as documented in final-submission-review.md. Publication does not supply those missing approvals or authorize Operations.
+
+---
