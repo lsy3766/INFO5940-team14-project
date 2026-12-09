@@ -1,3 +1,5 @@
+> Current follow-up (2026-12-09T06:10:25Z): This is a historical review. The tool/timeout/upstream/status contradictions were reconciled in f3fa6d0 and are published in 8414f4d. The Pantry defect is also fixed in code and now verified by two passing UI regressions; latest full suite 86 passed in 6.34s. Old findings below describe their original inspection state. Human acceptance/final approval remain pending. Current evidence-synchronization edits are local until separately committed/pushed.
+
 > Historical review: this report describes its earlier inspection, not current publication or acceptance status. Later commits include README corrections (757397c) and quantity-display work (82f4998). Old "not pushed" statements are not a current remote-status check. This correction does not independently verify the remote branch. Current implementation, test counts and remaining acceptance are in [current baseline](../aidlc-docs/construction/build-and-test/current-baseline.md). Historical full-keyboard wording is superseded by the confirmed human-functional-only acceptance scope.
 
 # README Submission and API Setup Review

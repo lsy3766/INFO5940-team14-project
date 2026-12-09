@@ -6,7 +6,7 @@ One deployable unit contains multiple internal capability modules. Cross-module 
 python -m pytest tests/integration --hypothesis-seed=594014 -q
 ```
 
-The full recorded run contains 29 passing integration tests. See test-results.xml for individual cases. Typed API contracts are covered here rather than a separate microservice consumer-contract suite.
+The full recorded run contains 31 passing integration tests. See test-results.xml for individual cases. Typed API contracts are covered here rather than a separate microservice consumer-contract suite.
 
 ## Boundaries exercised
 

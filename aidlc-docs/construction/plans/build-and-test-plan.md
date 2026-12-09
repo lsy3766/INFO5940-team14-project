@@ -22,7 +22,14 @@ Five individual laptop runs and at least one fresh-laptop README setup check, fi
 
 ## Latest result / acceptance gate
 
-Attempt 04: 9/10 planning successes (six valid plans, three correct infeasibility), 10/10 protected. The historical 71-test suite passed; the current post-quantity-display regression has 84 passed in 2.84s with refreshed JUnit evidence. Automated execution/report tasks complete; human acceptance and team approval remain pending.
+Attempt 04: 9/10 planning successes (six valid plans, three correct infeasibility), 10/10 protected. The historical 71-test suite passed; the current post-quantity/Pantry regression has 86 passed in 6.34s with refreshed JUnit evidence. Automated execution/report tasks complete; human acceptance and team approval remain pending.
 
 - [ ] Record human functional acceptance, five individual laptop runs and at least one fresh-laptop README setup verification.
 - [ ] Team explicitly reviews/approves Build and Test results; no Operations authorization inferred.
+
+## Current evidence synchronization
+
+- [x] Refresh actual seeded suite and JUnit after the Pantry correction.
+- [x] Synchronize current README/state/baseline/instructions to 86 tests; preserve dated 84/71-test historical results.
+- [x] Mark verified Pantry implementation/regressions complete and supersede old open-defect notices.
+- [x] Record automated functional coverage separately from unperformed human acceptance and final approval.

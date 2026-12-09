@@ -28,3 +28,7 @@ Current implementation explicitly approved, superseding older pending-code-revie
 ## Quantity display correction
 
 User requested removal of long repeating decimals across the interface. Updated the functional frontend design before targeted code changes. Added one read-only two-decimal half-up formatter with trimmed zeros, ~ approximation marker and <0.01 for tiny positive values. Applied to shopping demand/stock/shortage, recipe details, pantry balances, cooking before/use/after, history and undo. No API, arithmetic, stored quantities, confirmation payloads or count policies changed. Exact recipe editing values remain untouched; cooking suggestion inputs retain the existing three-decimal policy, with compact scientific notation for tiny nonzero values. New formatter regression cases and source-immutability checks passed. Full seeded suite: 84 passed in 3.27s; git diff --check passed. Browser visual and human acceptance remain pending; no live model calls, commits or pushes.
+
+## Latest verified correction status
+
+Pantry custom selector is outside the form and first-save/catalogue-switching/blank-name recovery pass. Full seeded suite: 86 passed in 6.34s; JUnit updated. Earlier 84-test notes are historical. Latest patches still need actual human review and final team results approval.

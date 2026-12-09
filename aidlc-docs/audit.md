@@ -1828,3 +1828,31 @@ The follow-up answer A is validated and the Functional Design plan is finalized.
 **AI Response / Actual Findings**: Verified local HEAD is 82f4998 and worktree was initially clean. Independently executed seeded offline suite: 84 passed in 4.67s; corpus validator passed 45 distinct eligible records, Chinese/Western and all meals. Did not independently fetch remote Actions logs, restart the app, use a key or invoke the provider. Confirmed Tools.schemas has four tools; provider native allowlist restricts validate_plan; coordinator preloads preferences/inventory/retrieval. services.md and business-logic-model.md describe extra model-callable scaling/shopping and broader tool selection, a genuine design-description mismatch, not evidence that the product lacks an LLM. Requirements FR-15/story US-06 broadly describe agent-system reads/retrieval/validation, so do not infer a mandatory product-scope change from that wording alone. Confirmed stale code-review/live-test addenda in requirements/stories/vision/technical input, unchecked aggregate code approval at state line 199 despite later approval, 71-test primary status alongside later 84-test appendices, and outdated unpushed-README claims in historical reviews despite subsequent commits. Final Build and Test approval remains actually pending and cannot be invented. Audit summaries/translations remain record-completeness caveats, not unanswered question evidence. Recommended targeted current-baseline/doc reconciliation preserving actual approvals/history and existing implementation, followed by genuine result review. Only this audit entry changed; no application/design edit, commit/push or excluded external-delivery check.
 
 ---
+
+## Final Project Recheck — Midterm Excluded
+**Timestamp**: 2026-12-09T06:01:57Z
+**User Request** (English translation, not verbatim English): Recheck whether previous issues are resolved and what remains for the Final Project; ignore the midterm for now.
+**AI Response / Actual Findings**: Reviewed current 8414f4d after remote f3fa6d0 fixes. Confirmed numbered requirements/story/design and current vision/technical environment now match coordinator prereads, native validate_plan scope and 60-second per-call/120-second overall limits. Active generated-code approval is checked and Operations remains unstarted. Pantry selector is outside the form; two integration regressions cover first custom save/catalogue switching and blank-name recovery. Fresh full seeded suite: 86 passed in 6.07s; 45 eligible corpus validation passed. Local Markdown targets valid; tracked configured-key scan clear. Earlier model/performance evidence retained, not rerun; 9/10 outcomes and 10 protected still correctly distinguished from nine valid plans. Remaining project-local record gaps: README/state/current baseline/test summary still headline 84, pantry-form plan retains four unchecked implementation/test/evidence tasks despite actual code/tests, older cross-check still calls Pantry open, and final team result/patch human acceptance is actually pending. No new functional blocker found in these bounded checks; no guarantee of bug-free operation. No midterm display/regrade review, model invocation, code/design edit, approval inference, commit or push.
+
+---
+
+## Final Project Record / Evidence Closeout
+**Timestamp**: 2026-12-09T06:10:25Z
+**User Input** (English translation, not verbatim English): Address the issues that still exist now.
+**AI Response / Actions**: Refreshed full seeded suite and JUnit: 86 passed in 6.34s. Confirmed two Pantry regressions and reactive selector implementation. Synchronized current README/state/baseline/build-test instructions/summary to 86; preserved dated historical 84/71 results. Marked verified Pantry plan steps complete; added current-resolution notices to historical reviews and automated-functional-acceptance.md distinguishing automated evidence from human testing. No application logic changed, model/performance rerun, user database mutation, team/member evidence or approval fabricated. Human functional acceptance/latest-patch review and final team Build and Test approval remain explicitly pending; no commit/push or Operations.
+
+---
+
+## Final Assignment Recheck Before Team Trial
+**Timestamp**: 2026-12-09T06:19:07Z
+**User Request** (English translation, not verbatim English): Confirm the next step is team members trying the app; reread the newly supplied final assignment and identify anything else noncompliant besides presentation/demo and later member testing.
+**AI Response / Findings**: Newly supplied assignment text byte-matches the prior source. Rechecked current required artifact folders (four Functional Design, two NFR Requirements, two NFR Design, five code summaries), 31 rule details, 86-case JUnit and current state/plan. Previous tool/timeout/upstream/current baseline and Pantry defects are reconciled and regression-evidenced; dated historical pending notes remain provenance. Excluding the requested external/member-testing tasks, final Build and Test result approval/state closure and publication of current uncommitted evidence/docs are still required. Audit contains real gate evidence plus translated/action summaries; exhaustive raw-chat coverage is not certified and this remains a record-quality review limit, not a claim that all answers are missing or that chat.html is a mandatory course artifact. No new functional defect or missing required artifact found in this bounded review. No provider invocation, new human acceptance, approval, code edit, commit/push or Operations.
+
+---
+
+## Final Evidence Synchronization Publication
+**Timestamp**: 2026-12-09T06:21:29Z
+**User Inputs** (English translations, not verbatim English): Commit the changes just made first. Follow-up: pushing them is also allowed.
+**AI Response / Actions**: Explicit authorization to commit and push current documentation/evidence updates. Whitespace and changed-file configured-key checks passed. Publish refreshed 86-test evidence, verified Pantry plan completion and current/historical status clarification. No application logic change or final team acceptance/approval inferred; Operations remains unstarted. Actual Git outcome reported after execution.
+
+---

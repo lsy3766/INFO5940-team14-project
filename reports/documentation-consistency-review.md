@@ -1,3 +1,5 @@
+> Current follow-up (2026-12-09T06:10:25Z): This is a historical review. The tool/timeout/upstream/status contradictions were reconciled in f3fa6d0 and are published in 8414f4d. The Pantry defect is also fixed in code and now verified by two passing UI regressions; latest full suite 86 passed in 6.34s. Old findings below describe their original inspection state. Human acceptance/final approval remain pending. Current evidence-synchronization edits are local until separately committed/pushed.
+
 # Documentation Consistency Review
 
 Scope: local application commit 82f4998 plus uncommitted documentation corrections. This is not a final submission approval or an independent remote-CI check.

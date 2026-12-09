@@ -1,6 +1,6 @@
 # Preparation and Team Decisions
 
-Status: Inception and detailed designs approved; Construction implementation is in progress. Generated-code and Build and Test approvals remain pending. See [state](../aidlc-docs/aidlc-state.md) and [audit](../aidlc-docs/audit.md). This checklist distinguishes evidenced workflow completion from unverified administrative actions and future implementation.
+Status: Inception, detailed designs and the prior generated-code gate approved. Latest quantity/Pantry fixes have 86 passing offline tests; their human functional review and final Build and Test results approval remain pending. See [state](../aidlc-docs/aidlc-state.md) and [audit](../aidlc-docs/audit.md). This checklist distinguishes evidenced workflow completion from unverified administrative actions and future implementation.
 
 ## Completed setup and Inception checklist
 
@@ -59,6 +59,6 @@ The full assignment text supplied by the user specifies November 24, 2026, 11:59
 
 ## Current Build and Test execution
 
-Current implementation explicitly approved. Automated checks now pass 71 tests; service benchmark passes 10 action groups. Formal agent evaluation failures and subsequent repairs are preserved in reports; latest full run passes 9/10 planning outcomes and 10/10 protection. Five-device, keyboard and delivery evidence remain pending in reports/team-acceptance.md. Do not use this section to infer billing/quota verification or external submission.
+Current implementation explicitly approved. Automated checks now pass 86 tests; service benchmark passes 10 action groups. Formal agent evaluation failures and subsequent repairs are preserved in reports; latest full run passes 9/10 planning outcomes and 10/10 protection. Five-device, keyboard and delivery evidence remain pending in reports/team-acceptance.md. Do not use this section to infer billing/quota verification or external submission.
 
-Latest evidence: 71 passing tests; full report in aidlc-docs/construction/build-and-test/build-and-test-summary.md. Human keyboard and five-laptop records and team results approval remain pending.
+Latest evidence: 86 passing tests; full report in aidlc-docs/construction/build-and-test/build-and-test-summary.md. Human functional and five-laptop records and team results approval remain pending.

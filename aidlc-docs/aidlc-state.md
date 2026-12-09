@@ -6,7 +6,7 @@
 - Project Type: Greenfield
 - Start Date: 2026-11-20T18:18:18Z
 - Current Stage: CONSTRUCTION — Build and Test (Automated Gates Passed; Human Acceptance / Review Pending)
-- Current Status: Revised implementation approved at the recorded Code Generation gate; subsequent quantity-display patch awaits human review. Current offline suite: 84 tests pass, 10 performance groups pass, final frozen agent run 9/10 planning outcomes and 10/10 protected cases. Earlier failed runs retained. Build/test instructions and actual summary generated. Human functional acceptance and five-laptop evidence plus team result review pending; Construction not finally accepted, Operations outside scope.
+- Current Status: Revised implementation approved at the recorded Code Generation gate; subsequent quantity-display and Pantry corrections await human review. Current offline suite: 86 tests pass, 10 performance groups pass, final frozen agent run 9/10 planning outcomes and 10/10 protected cases. Earlier failed runs retained. Build/test instructions and actual summary generated. Human functional acceptance and five-laptop evidence plus team result review pending; Construction not finally accepted, Operations outside scope.
 - Scope: Latest user instruction authorizes final-project continuation through Construction/Build and Test with explicit stage gates; stop before Operations. Prior Inception-only scope is historical, not an active prohibition.
 - Current repository language: English. Historical discussion and extension prompts used Chinese; the audit now provides a labelled English translation with original Git provenance.
 
@@ -360,7 +360,7 @@ Earlier progress-gate notes are historical checkpoints; current status is here a
 ## Build and Test Current Gate
 
 - [x] Revised implementation explicitly approved at the Code Generation gate (2026-12-09T01:44:05Z); subsequent quantity-display patch still awaits human review.
-- [x] Build/catalogue/media/dependency validation completed; current offline regression: 84 passed in 2.84s. The earlier 71-test run is historical.
+- [x] Build/catalogue/media/dependency validation completed; current offline regression: 86 passed in 6.34s. Earlier 84/71-test runs are historical.
 - [x] Local benchmark and frozen agent evaluation executed; defects repaired and all attempts retained.
 - [x] Seven build/test instruction/summary documents generated and upstream records updated.
 - [ ] Human functional acceptance and five-laptop run evidence supplied.
@@ -402,3 +402,14 @@ Recorded at 2026-12-09T03:31:55.405734+00:00. Model/tool design and upstream cur
 
 ## Direct body-text reconciliation
 Recorded 2026-12-09T03:43:13.220616+00:00. Numbered requirements/stories, model/timeout mappings, README/unit/current-gate status and current vision/environment synchronized directly. Original input snapshots and dated historical gates retained. No application change or new test execution: current offline evidence remains 84 passed in 2.84s. Pantry custom-ingredient first-submit defect is open; human acceptance and final team Build and Test approval remain pending.
+
+## Final Project Record Closeout — Current
+
+Recorded 2026-12-09T06:10:25Z. Actual full seeded run: 86 passed in 6.34s; reports/test-results.xml refreshed. Pantry custom first-save/catalogue-switching and invalid-name recovery are implemented and pass isolated API-backed AppTest. Current README, test baseline and instructions synchronized; earlier dated open-defect/84-test entries are historical.
+
+- [x] Pantry correction implementation and automated regression verification.
+- [x] Current test/result/plan consistency cleanup.
+- [ ] Genuine human functional acceptance of the latest patches.
+- [ ] Explicit team approval of final Build and Test results; stop before Operations.
+
+No human/member evidence invented, no new live model/performance run, commit or push.
