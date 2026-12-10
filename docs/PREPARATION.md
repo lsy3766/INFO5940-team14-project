@@ -1,6 +1,6 @@
 # Preparation and Team Decisions
 
-Status: Inception, detailed designs and the prior generated-code gate approved. Latest quantity/Pantry fixes have 86 passing offline tests; their human functional review and final Build and Test results approval remain pending. See [state](../aidlc-docs/aidlc-state.md) and [audit](../aidlc-docs/audit.md). This checklist distinguishes evidenced workflow completion from unverified administrative actions and future implementation.
+Status: Inception, detailed designs and the prior generated-code gate approved. Latest quantity/Pantry fixes have 89 passing offline tests; core human review is recorded and final Build and Test approval remains pending. See [state](../aidlc-docs/aidlc-state.md) and [audit](../aidlc-docs/audit.md). This checklist distinguishes evidenced workflow completion from unverified administrative actions and future implementation.
 
 ## Completed setup and Inception checklist
 
@@ -38,7 +38,7 @@ Status: Inception, detailed designs and the prior generated-code gate approved. 
 - [x] Obtain explicit Code Generation plan approval and implement the app/API/core tests.
 - [x] Finish same-stage generation checks; actual results in code-generation-summary.md.
 - [x] Obtain separate generated-code approval before Build and Test.
-- [x] Execute automated Build and Test, benchmark and ten-case live evaluation, recording actual results and failures; human acceptance separately pending.
+- [x] Execute automated Build and Test, benchmark and ten-case live evaluation, recording actual results and failures; core human acceptance separately recorded.
 - [x] Team confirmed all five members personally ran the app on their own laptops.
 - [x] Team confirmed Yuyi Long completed fresh-laptop README installation on 2026-12-09.
 - [ ] Complete final presentation/demo, individual peer evaluation and actual submission/access checks.
@@ -60,6 +60,6 @@ The full assignment text supplied by the user specifies November 24, 2026, 11:59
 
 ## Current Build and Test execution
 
-Current implementation explicitly approved. Automated checks now pass 86 tests; service benchmark passes 10 action groups. Formal agent evaluation failures and subsequent repairs are preserved in reports; latest full run passes 9/10 planning outcomes and 10/10 protection. Five-device, keyboard and delivery evidence remain pending in reports/team-acceptance.md. Do not use this section to infer billing/quota verification or external submission.
+Current implementation explicitly approved. Automated checks now pass 89 tests; service benchmark passes 10 action groups. Formal agent evaluation failures and subsequent repairs are preserved in reports; latest full run passes 9/10 planning outcomes and 10/10 protection. Core human functional walkthrough and the personal plan-save retest passed on 2026-12-09 (Danying, member-reported). Five personal laptop runs and Yuyi Long’s fresh-laptop README setup are team-confirmed. Coverage limits are retained in reports/team-acceptance.md. Final team Build and Test approval, final publication and external course delivery remain pending. Operations is not started. Dedicated keyboard testing is not required; no accessibility certification is claimed. Do not use this section to infer billing/quota verification or external submission.
 
-Latest evidence: 86 passing tests; full report in aidlc-docs/construction/build-and-test/build-and-test-summary.md. Human functional and five-laptop records and team results approval remain pending.
+Latest evidence: 89 passing tests; full report in aidlc-docs/construction/build-and-test/build-and-test-summary.md. Core human and five-laptop records are supplied; final team approval remains pending.

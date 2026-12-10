@@ -1,3 +1,5 @@
+> Historical report: findings and test counts below describe the original review. For current status, see [team acceptance](team-acceptance.md) and [current baseline](../aidlc-docs/construction/build-and-test/current-baseline.md). Earlier pending items are not new current requirements.
+
 # Corpus Readiness — Actual Acquisition Findings
 
 Status: Exact 45-record adaptation batch explicitly approved in chat; catalogue validation PASSED with both cuisines and three meal tags. Earlier candidate-investigation sections below are historical evidence; fictional tests never count.

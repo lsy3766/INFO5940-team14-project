@@ -104,15 +104,24 @@ def preferences_page(recipes):
 def manage_recipes_page(recipes):
     st.header('Manage recipes')
     st.caption('Import recipes and review their sources.')
+    archived=st.session_state.pop('recipe-archive-success',None)
+    if archived:
+        st.success(archived)
+        st.session_state['recipe-archive-review']=False
+        st.session_state.pop('recipe-selection',None)
     query=st.text_input('Search titles and ingredients',key='recipe-query')
-    found=[r for r in recipes if query.casefold() in (r['title']+' '+' '.join(x['ingredient'] for x in r['ingredients'])).casefold()]
+    found=[r for r in recipes if not r.get('archived',False) and query.casefold() in (r['title']+' '+' '.join(x['ingredient'] for x in r['ingredients'])).casefold()]
     if found:
         selected=st.selectbox('Choose recipe',found,format_func=label_recipe,key='recipe-selection');show_recipe(selected)
         if st.button('Prepare a substitution variant',key='recipe-variant'):
             st.session_state['recipe-seed']=selected;st.session_state['recipe-original']=selected;st.session_state['recipe-review-key']=uuid4().hex;st.rerun()
         if st.checkbox('I want to archive this recipe; history will remain',key='recipe-archive-review'):
             if st.button('Archive selected recipe',key='recipe-archive'):
-                if call('POST',f"/recipes/{selected['id']}/archive",{'expected':selected['revision'],'confirmed':True}):st.rerun()
+                if call('POST',f"/recipes/{selected['id']}/archive",{'expected':selected['revision'],'confirmed':True}):
+                    st.session_state['recipe-archive-success']='"'+selected['title']+'" has been archived.'
+                    st.rerun()
+    else:
+        st.info('No matching recipes.' if query else 'No active recipes. Import a recipe below.')
     with st.expander('Import from a supported URL or attributed source text'):
         source=st.text_input('Recipe source',key='import-source',help='Supported URL source: Polish Wikibooks. Other sources can be pasted for explicit review.')
         text=st.text_area('Pasted source text (optional)',key='import-text')
@@ -407,16 +416,42 @@ def inventory_page(recipes=None):
     stock=call('GET','/inventory')
     if stock is None:return
     st.caption('Track ingredients and update quantities. Planning never deducts stock.')
-    st.dataframe([{'Ingredient':x['ingredient'].capitalize(),'On hand':display_amount(x['amount'])+' '+x['unit']} for x in stock['lines']],hide_index=True,width='stretch')
+    pending=st.session_state.get('stock-delete')
+    if pending and pending['version']!=stock['version']:
+        st.session_state.pop('stock-delete',None)
+        st.warning('Pantry changed. Select Delete again to review the current ingredient.')
+        pending=None
+    if not stock['lines']:st.info('Your pantry is empty. Add an ingredient below.')
+    else:
+        heading=st.columns([3,2,1])
+        heading[0].markdown('**Ingredient**');heading[1].markdown('**On hand**')
+    for line in stock['lines']:
+        with st.container(border=True):
+            name_col,amount_col,action_col=st.columns([3,2,1])
+            name_col.write(line['ingredient'].capitalize())
+            amount_col.write(display_amount(line['amount'])+' '+line['unit'])
+            if action_col.button('Delete',key='stock-delete-'+line['ingredient'],width='stretch'):
+                st.session_state['stock-delete']={'line':dict(line),'version':stock['version']}
+                st.rerun()
+            if pending and pending['line']['ingredient']==line['ingredient']:
+                st.write('Delete '+line['ingredient'].capitalize()+' from your pantry?')
+                cancel_col,confirm_col=st.columns(2)
+                if cancel_col.button('Cancel',key='stock-delete-cancel',width='stretch'):
+                    st.session_state.pop('stock-delete',None);st.rerun()
+                if confirm_col.button('Delete',key='stock-delete-confirm',type='primary',width='stretch'):
+                    result=call('POST','/inventory/edits',{'line':pending['line'],'version':pending['version'],'remove':True,'add':False})
+                    st.session_state.pop('stock-delete',None)
+                    if result:
+                        st.toast('Ingredient deleted.');st.rerun()
     names=sorted({x['ingredient'] for r in recipes or [] for x in r['ingredients']})
     chosen=st.selectbox('Ingredient',['Choose an ingredient']+names+['Other ingredient'],key='stock-choice')
     with st.form('inventory-edit-form'):
         name=st.text_input('New ingredient name',key='stock-name') if chosen=='Other ingredient' else (chosen if chosen!='Choose an ingredient' else '')
         unit=st.selectbox('Unit',['g','kg','ml','l','count'],key='stock-unit')
         amount=st.text_input('Amount',value='0',key='stock-amount')
-        operation=st.selectbox('Change type',['Set amount','Add amount','Remove entry'],key='stock-operation')
+        operation=st.selectbox('Change type',['Set amount','Add amount'],key='stock-operation')
         if st.form_submit_button('Save ingredient'):
-            result=call('POST','/inventory/edits',{'line':{'ingredient':name,'amount':amount,'unit':unit},'version':stock['version'],'remove':operation=='Remove entry','add':operation=='Add amount'})
+            result=call('POST','/inventory/edits',{'line':{'ingredient':name,'amount':amount,'unit':unit},'version':stock['version'],'remove':False,'add':operation=='Add amount'})
             if result:st.toast('Inventory updated. Review a new cooking preview after stock changes.');st.rerun()
 
 def cooking_page(recipes):

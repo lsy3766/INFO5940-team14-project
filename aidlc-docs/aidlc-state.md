@@ -5,15 +5,15 @@
 - Rules: AI-DLC v1.0.1 (local provenance: docs/aidlc-setup.json)
 - Project Type: Greenfield
 - Start Date: 2026-11-20T18:18:18Z
-- Current Stage: CONSTRUCTION — Build and Test (Automated Gates Passed; Human Acceptance / Review Pending)
-- Current Status: Revised implementation approved at the recorded Code Generation gate; subsequent quantity-display and Pantry corrections await human review. Current offline suite: 86 tests pass, 10 performance groups pass, final frozen agent run 9/10 planning outcomes and 10/10 protected cases. Earlier failed runs retained. Build/test instructions and actual summary generated. Five own-laptop runs explicitly confirmed by team; Yuyi Long fresh-laptop README setup confirmed for 2026-12-09; shared functional acceptance and final result review pending; Construction not finally accepted, Operations outside scope.
+- Current Stage: CONSTRUCTION — Build and Test (Core Human Walkthrough Complete; Coverage / Final Team Review Pending)
+- Current Status: Core human walkthrough completed by Danying on 2026-12-09, including successful personal plan-save retest and updated Pantry/archive interactions. Current offline suite: 89 tests pass (4.66 seconds); previous performance/model evidence unchanged. Five laptop runs and Yuyi fresh setup are team-confirmed. See reports/team-acceptance.md for actual scope and unverified exception paths. Final team Build and Test approval remains pending; Construction is not finally accepted and Operations is not started.
 - Scope: Latest user instruction authorizes final-project continuation through Construction/Build and Test with explicit stage gates; stop before Operations. Prior Inception-only scope is historical, not an active prohibition.
 - Current repository language: English. Historical discussion and extension prompts used Chinese; the audit now provides a labelled English translation with original Git provenance.
 
 ## Workspace State
 - Existing Code: Yes — Python contracts, policies, persistence and capability services generated
 - Programming Languages / Build System: Python 3.12.16 isolated venv; pinned pip manifests and pytest/Hypothesis
-- Project Structure: app/, tests/, root manifests plus workflow documentation; application generated; final human acceptance and Build and Test approval pending
+- Project Structure: app/, tests/, root manifests plus workflow documentation; application generated; core human walkthrough recorded; final Build and Test approval pending
 - Reverse Engineering Needed: No
 - Workspace Root: /Users/lishuyue/Cornell/2026Fall/INFO5940/INFO5940-team14-project
 - Input drafts: README.md, docs/inputs/vision.md, docs/inputs/technical-environment.md, docs/COLLABORATION.md
@@ -199,7 +199,8 @@ Course-required User Stories inclusion and order are explicitly authorized by th
 - [x] UOW-01 generated code review/approval — audit: Code Approval / Build and Test Start, 2026-12-09T01:44:05Z; later patch acceptance is separate
 - [ ] Build and Test with real execution results and approval
 - [x] Carry implementation changes back to requirements/stories/vision/technical input
-- [ ] README fresh-laptop verification, presentation/demo and individual peer evaluation
+- [x] README fresh-laptop verification: Yuyi Long, 2026-12-09.
+- [ ] Presentation/demo, individual peer evaluation and course submission
 - [x] Operations not started; continue to stop before Operations
 
 ## Model Readiness
@@ -359,11 +360,11 @@ Earlier progress-gate notes are historical checkpoints; current status is here a
 
 ## Build and Test Current Gate
 
-- [x] Revised implementation explicitly approved at the Code Generation gate (2026-12-09T01:44:05Z); subsequent quantity-display patch still awaits human review.
-- [x] Build/catalogue/media/dependency validation completed; current offline regression: 86 passed in 6.34s. Earlier 84/71-test runs are historical.
+- [x] Revised implementation explicitly approved at the Code Generation gate (2026-12-09T01:44:05Z); subsequent UI patches have member-reported verification.
+- [x] Build/catalogue/media/dependency validation completed; current offline regression: 89 passed in 4.66s. Earlier 84/71-test runs are historical.
 - [x] Local benchmark and frozen agent evaluation executed; defects repaired and all attempts retained.
 - [x] Seven build/test instruction/summary documents generated and upstream records updated.
-- [ ] Human functional acceptance and five-laptop run evidence supplied.
+- [x] Core human walkthrough and five-laptop evidence supplied; coverage limits remain explicit.
 - [ ] Team explicitly approves Build and Test results.
 
 Automated execution/report generation is complete, but final Construction acceptance remains pending. Operations not started; publication history is recorded separately. Current documentation edits are not committed/pushed.
@@ -381,7 +382,7 @@ Automated execution/report generation is complete, but final Construction accept
 - No model request/domain write, new stage approval or commit/push. Human/final review remains pending.
 
 
-## Quantity readability correction
+## Historical Quantity readability correction
 Recorded at 2026-12-09T02:41:30+00:00. User-requested display-only correction implemented after frontend design update. Full seeded regression suite: 84 passed. Browser/human review remains pending; no change to model/performance evidence or final acceptance.
 
 
@@ -426,6 +427,16 @@ Recorded 2026-12-09T18:41:38Z. Current technical environment now states 86 passi
 
 Recorded 2026-12-09T22:21:05Z. All five personal own-laptop launches confirmed by team; separate Codex test is not being assigned to members. Received partial/manual-input/cancel outcomes rather than full feature acceptance. The reported Cucumber skip/save issue did not reproduce in the isolated real-corpus run (zero remaining open meals, save successful, stock unchanged); five UI tests also pass. Fresh-laptop README evidence and personal retest clarification remain pending, as does explicit final Build and Test approval.
 
-## Member-Test Attribution Correction and Fresh Setup Confirmation
+## Historical Member-Test Attribution Correction and Fresh Setup Confirmation
 
 Recorded 2026-12-09T22:22:47Z. Removed incorrect current-table paragraphs claiming member test flows came from one shared Codex session. Team confirmed five personal runs and Yuyi Long fresh-laptop README setup on 2026-12-09. Earlier isolated AI report remains separate genuine evidence. Danying has not personally retested skip/save; PARTIAL remains open, as do shared functional acceptance and final Build and Test approval. No approval inferred or historical audit rewritten.
+
+## Current closeout checklist
+
+- [x] Record core human walkthrough, successful personal plan-save retest, five laptop runs and one fresh setup.
+- [x] Synchronize current design, code summaries, inputs, README and latest 89-test JUnit evidence.
+- [ ] Team reviews coverage limits and explicitly approves final Build and Test results.
+- [ ] Commit/push final changes, verify public repository/video links and complete Canvas delivery/individual peer evaluation.
+- [x] Operations remains unstarted.
+
+Earlier dated unchecked entries are historical snapshots, not additional current tasks.

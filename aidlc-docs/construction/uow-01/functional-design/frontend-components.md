@@ -94,4 +94,12 @@ Targeted generation plan: add app/quantity_display.py; replace read-only quantit
 
 ## Pantry custom-ingredient form correction
 
-The ingredient selector is outside the submission form so selecting Other ingredient triggers an immediate UI rerun and reveals New ingredient name before the first save. Name, unit, amount and change type remain inside the form; changing the selection never writes inventory. Only Save ingredient confirms the edit. A blank custom name fails validation without a write and preserves editable values for correction. Switching back to a catalogue ingredient uses that selected identity, not a previous custom name. This implements FR-06 / US-02 without changing backend contracts, confirmation rules or recipe eligibility.
+The ingredient selector is outside the submission form so selecting Other ingredient triggers an immediate UI rerun and reveals New ingredient name before the first save. Name, unit, amount and change type remain inside the form; changing the selection never writes inventory. Save ingredient confirms setting or adding an amount; deletion uses the separate row confirmation described below. A blank custom name fails validation without a write and preserves editable values for correction. Switching back to a catalogue ingredient uses that selected identity, not a previous custom name. This implements FR-06 / US-02 without changing backend contracts, confirmation rules or recipe eligibility.
+
+## Pantry row deletion
+
+Each inventory row displays its ingredient, compact amount/unit and a Delete button. Clicking Delete opens an inline confirmation naming that ingredient, with Cancel and Delete actions. Opening or cancelling does not write inventory. Confirmation submits the selected stored line and its captured inventory version to the existing removal endpoint; changes since selection invalidate the confirmation and require a fresh selection. Success removes the row and clears confirmation state, so reruns cannot repeat the removal. The edit form offers only Set amount and Add amount. No recipe, cooking history or backend contract changes are required (FR-06 / US-02).
+
+## Recipe archive feedback
+
+Successful archival queues a named success message for the next render, after the archive request succeeds. The refreshed management view shows the message, excludes archived recipes and resets archive confirmation before another recipe can be selected for archival. An empty search result displays No matching recipes. Failed requests retain the existing error feedback and never show success. Historical recipe references remain preserved by the existing backend.

@@ -1,3 +1,5 @@
+> Historical report: findings and test counts below describe the original review. For current status, see [team acceptance](team-acceptance.md) and [current baseline](../aidlc-docs/construction/build-and-test/current-baseline.md). Earlier pending items are not new current requirements.
+
 # Implementation Readiness
 
 Code Generation plan approved. Python 3.12.16 provisioned in ignored .local/python; default system 3.11 left unchanged. Official google-genai supports async clients, explicit tools with automatic invocation disabled, HTTP retry options and client closure. HTTPX custom transports allow a guarded connection path; exact installed capabilities will be inspected and tested.

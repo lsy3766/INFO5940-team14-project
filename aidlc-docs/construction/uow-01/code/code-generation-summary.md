@@ -1,10 +1,10 @@
-> Current status and implementation: [current baseline](../../build-and-test/current-baseline.md). Earlier dated approval-pending, future-test and publication statements below are historical snapshots, superseded by that baseline where they differ. Final human acceptance and team approval are still pending.
+> Current status and implementation: [current baseline](../../build-and-test/current-baseline.md). Earlier dated approval-pending, future-test and publication statements below are historical snapshots, superseded by that baseline where they differ. Core human results are recorded; final team approval remains pending.
 
-> Current acceptance scope (confirmed 2026-12-09T03:26:56.898740+00:00): Human functional acceptance is required. Dedicated keyboard testing, including a mandatory core-keyboard check within that pass, is not a release gate for this submission. Existing keyboard support is retained but not specifically verified; no keyboard-accessibility pass or certification is claimed. This supersedes earlier mandatory keyboard-acceptance wording, without rewriting historical answers or approvals. Five individual laptop runs, at least one fresh-laptop README setup verification, and actual team approval of Build and Test remain required and pending.
+> Current acceptance scope (confirmed 2026-12-09T03:26:56.898740+00:00): Human functional acceptance is required. Dedicated keyboard testing, including a mandatory core-keyboard check within that pass, is not a release gate for this submission. Existing keyboard support is retained but not specifically verified; no keyboard-accessibility pass or certification is claimed. This supersedes earlier mandatory keyboard-acceptance wording, without rewriting historical answers or approvals. Five laptop runs and one fresh setup are team-confirmed; final team approval remains pending.
 
 # UOW-01 Code Generation Summary and Review Gate
 
-Status: Generated code is ready for explicit team review. Code Generation artifact approval and Build and Test are pending. Statements below separate actual generation checks from future acceptance evidence.
+Historical generation-time status: code review and Build and Test had not yet occurred. Statements below separate actual generation checks from future acceptance evidence.
 
 Recorded at 2026-12-08T23:43:33Z. Implementation and same-stage checks are complete; team code approval remains pending. The app is locally available at http://127.0.0.1:8501 when the launcher is running; API at http://127.0.0.1:8000. Start/restart using README if this session has ended.
 
@@ -124,6 +124,10 @@ Actual generation verification: 68 seeded tests passed; browser checks covered d
 
 All 45 approved recipes have separate generated PNG assets with unique SHA-256 hashes and recipe-ID mappings in assets/food/manifest.json. No recipe quantities/sources were changed. Category atlas reuse removed. Planning activity now renders readable ordered steps and reviewed plain-text export. Latest seeded generation suite: 69 passed; final scoped UI verification recorded in audit. Revised-code approval still pending, no Build and Test or commit/push.
 
-## Current approval and verification status
+## Historical approval and verification checkpoint
 
 Current implementation explicitly approved, superseding older pending-code-review notes above. Build and Test automated gates passed (71 tests, service benchmark, latest full agent run 9/10 planning and 10/10 protected). Human keyboard/five-laptop acceptance and team results approval remain pending; see construction/build-and-test/build-and-test-summary.md. No Operations or commit/push.
+
+## Current delivery and UI correction status
+
+Core human functional walkthrough and the personal plan-save retest passed on 2026-12-09 (Danying, member-reported). Five personal laptop runs and Yuyi Long’s fresh-laptop README setup are team-confirmed. Coverage limits are retained in reports/team-acceptance.md. Final team Build and Test approval, final publication and external course delivery remain pending. Operations is not started. Dedicated keyboard testing is not required; no accessibility certification is claimed. Latest offline verification: 89 tests passed in 4.66 seconds; refreshed reports/test-results.xml. Pantry row deletion uses explicit Cancel/Delete confirmation and captured inventory version; archive success is named and shown after rerun. Existing backend contracts and domain scope are unchanged. See the current build/test baseline for authoritative status.

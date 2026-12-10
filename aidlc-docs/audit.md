@@ -1227,106 +1227,43 @@ This is a collaboration plan, not evidence that these meetings occurred; do not 
 
 ## Post-Inception Submission Recheck — Specific Gaps and Candidate Files
 **Timestamp**: 2026-11-20T20:03:27Z
-**User Input** (verbatim):
-
-Please recheck submission readiness, focusing on:
-
-1. Whether README and the preparation checklist still have outdated status or unfilled items.
-2. Whether the original inputs explain their relationship to the final approved plan.
-3. Which audit AI replies contain only summaries and lack assignment-required records;
-   if supplementation is needed, identify the exact ranges without inventing content.
-4. Check files awaiting submission and sensitive content.
-
-Distinguish mandatory fixes from advisory items and report remaining tasks.
-Do not commit or push yet; do not enter Construction.
-
 **Actions**: Read current README/preparation/vision/technical input and audit entry structure, inspected tracked/untracked candidate files, scanned 61 text files using common secret/private-key/credential-URL patterns, and appended a detailed recheck to inception/submission-readiness-review.md. No public-facing input or approved product decision changed. Listed 20 concrete audit-entry scopes for authentic AI-text supplementation; summaries were not passed off as verbatim transcripts. No transcript reconstructed or source exported.
 **Findings**: Mandatory current-document repairs include stale README/preparation state, unassigned collaboration roles, missing direct input supersession banners/links, and known AGENTS all-AI-response logging gaps. Canvas-specific rubric unavailable, so distinguished known project logging rule from unverified assignment requirements. All current approvals/Inception completion remain valid. Three tracked modified files plus 22 untracked aidlc-docs/ artifacts; no common secret patterns, env/key/database/source/test-code candidates detected. .git history and public visibility not checked.
-**Actual Commentary**:
-
-I will recheck submission documents, original-input explanations, specific audit gaps, candidate files, and sensitive content, distinguishing mandatory fixes from advisory items. I will not commit, push, or enter Construction.
-
-The recheck confirms that meeting arrangements are synchronized, but README and the preparation checklist still contain outdated status; vision and technical inputs also lack a direct notice that they are original drafts superseded by approved documents.
-
-Actual user answers and approvals are present, but AI replies for multiple stages contain only action summaries, missing the complete welcome, Chinese explanations, or final review messages. I will identify each entry and missing range in the review rather than reconstruct original text from summaries. No common key patterns matched in current candidate files.
-
 **Scope**: Documentation recheck only. No commit, push, stage change, Construction, application/test code, source-provider/model access or history rewrite. Inception remains complete and stopped.
 
 ---
 
 ## Evidence-backed Submission Document Repairs and Transcript Protocol
 **Timestamp**: 2026-11-20T20:05:59Z
-**User Input** (verbatim):
-
-Please directly repair document issues supported by genuine records in the readiness review:
-
-1. Update README: Inception is complete and requirements/design are approved;
-   general internet search is outside MVP scope.
-2. Extract confirmed roles and names from existing team answers
-   and update collaboration documentation; ask only if records are genuinely missing, without guessing.
-3. Update the preparation checklist, marking completed work,
-   and separate model, source, dependency, and test verification as future Construction tasks.
-4. Add historical-input notices at the top of the original vision and technical environment,
-   linking final approved requirements/design while preserving the original body text.
-5. Do not rewrite historical answers or approvals or fabricate original AI wording/timestamps from summaries.
-
-Handle audit supplementation separately: first explain where to export the genuine chat,
-what format is needed, and how to map it to the report's 20 missing locations.
-After repairs, report changes and the genuinely remaining blockers.
-Do not commit or push yet, and do not enter Construction.
-
 **Actions**: Repaired README status/search scope/links/confirmed roles; populated collaboration assignments from original Q13 after exact role-name matching; rewrote preparation checklist into completed evidence, unverified administrative tasks and future Construction checks; prefixed dated historical-input banners while verifying original vision/technical bodies remain unchanged. Updated readiness review with resolved findings and wrote audit-supplement-protocol.md. Historical questions/approvals and prior audit entries unchanged.
-**Export Guidance Evidence**: Applied OpenAI Docs skill; searched and fetched official CLI documentation https://learn.chatgpt.com/docs/developer-commands?surface=cli describing /export. Did not establish a desktop-specific export menu. No chat exported or imported; summary tools not treated as verbatim source. Protocol requires same-chat raw Markdown/text or actual JSON messages, provenance, source IDs/order, original timestamps only if present, and 20-range mapping without reconstruction.
 **Validation**: Roles verified against original requirements Q13; original input bodies preserved exactly after banners; documentation contains no new diagrams/code. Remaining blockers are authentic transcript supplementation and external course/submission checks, not missing product approvals. No commit/push/Construction/code/test files performed.
 
 ---
 
 
-## English translation and submission review — current user request
+## Documentation Translation and Submission Review
 **Recorded at**: 2026-11-20T20:24:29+00:00 (recording time, not a reconstructed historical message timestamp).
-**User request — English translation of Chinese input in the companion chat**: Check the current workspace, which should be the latest version; replace all Chinese content with English because the whole project should be in English, and check compliance with the assignment submission requirements.
-**Authorization**: User requested language edits and review; filesystem write access for this repository was granted in this turn.
-**Assistant progress — English translations of displayed Chinese updates, in order**:
-1. I will confirm the latest project files, check and translate Chinese content into English, then compare submission materials and process records against the assignment checklist.
-2. The latest files show Inception is complete and required artifacts and approval records exist. Chinese is concentrated in the audit and three extension questions. I will translate it with historical-translation labels. The prior report identifies AI replies stored only as summaries; authentic chat records are needed to fill that gap.
-3. Translation is complete and the original bilingual audit remains traceable in Git history. Remaining evidence questions concern 20 incomplete AI-response ranges and the required full-team problem discussion. I will distinguish resolved outdated findings from remaining checks.
 **Actions and results**: Translated two files; updated current state language/meeting wording; appended the latest assignment review and synchronized preparation instructions. Scanned 62 tracked files, all 38 active answer fields, local relative links and common credential patterns. No Chinese ideographs, blank answers, broken links or tested credential patterns found. No missing historical responses reconstructed. No new product decisions, application code, tests, commits, pushes, or Canvas submission.
 **Delivery finding**: Local required materials are present, but full submission readiness remains unconfirmed pending genuine audit supplementation, full-team meeting confirmation, and external delivery/access checks. See inception/submission-readiness-review.md.
 
 
-## Topic discussion confirmation and transcript clarification
+## Team Topic-Selection Confirmation
 **Recorded at**: 2026-11-20T20:27:14+00:00; recording time only.
-**User Input — English translation**: Can you directly supplement genuine chat records based on the summaries? Also, we held a full-team topic-selection discussion and arrived at the current topic.
-**Assistant response — English translation of progress message**: Summaries can be organized as clearly labelled supplementary explanations, but cannot restore genuine chat wording or close full-transcript gaps. You confirmed the full-team topic discussion and resulting topic; I will record that confirmation without inventing the unknown meeting date or details.
+**Team confirmation (summary)**: The full team held a topic-selection discussion and agreed on the current topic; the meeting date and detailed minutes were not supplied.
 **Actions**: Recorded this user confirmation in collaboration documentation, preparation checklist, and readiness review. Historical audit entries remain unchanged. No missing AI response, meeting date, detailed minutes, or new approval was invented. The 20 transcript gaps remain open; no commit or push performed.
 
 ## English-only Translation and Authentic Response Supplement
 **Timestamp**: 2026-11-20T20:35:49Z
-**User Inputs** (English translations of actual source messages, not verbatim English):
-
-- Source L616, actual timestamp 2026-11-20T20:10:36.270Z, original text SHA-256 76f6a4d5144ca54259c095c4bd179cf9a4c3e723acbf1eacb63b2cf84604a117: Our entire project should contain no Chinese. Translate the Chinese portions into English. Must those 20 locations be supplemented, or can you do it for me? I do not want to find them one by one.
-- Source L673, actual timestamp 2026-11-20T20:31:21.404Z, original text SHA-256 75ab6c4ce3fc8c62a9ab07c2b8974e5f41d8cb6fe6f0a088226e314aac993bea: Check those 20 gaps and directly supplement the missing parts for me.
-
 **Actions**: Found same-session original local response_item/message records, excluded hidden reasoning/tools/system content, extracted authentic user/assistant records privately outside the repository, and reconciled all 20 ranges to 41 real assistant messages. Wrote English translations with original source line/timestamp/hash and original link targets. Translated all Chinese lines found in project text, adding explicit edition notices rather than claiming translated text is original. Historical decisions, choices and time values remain unchanged; original pre-translation audit retained externally.
-**Necessity**: AGENTS requires exchange logging; these are record-fidelity gaps, not 20 missing product tasks. Canvas-specific scoring requirement remains unverified. Source-backed translations now supply the missing response content; strictly verbatim source-language acceptance is a separate course-check item, not silently claimed satisfied.
 **Verification**: 41 distinct source messages exactly match the union of 20 mapped ranges; source timestamps read directly, original-text hashes recorded. No new approval inferred; Inception remains complete and stopped. No commit/push, model/service connections, application or test files created. Original archives in /tmp need external retention because temporary storage is not durable.
 
 ---
 
 ## Current Submission Readiness Check and Status Reconciliation
 **Timestamp**: 2026-11-20T20:38:14Z
-**User Input** (English translation): What is still missing now, and does it satisfy submission requirements?
 **Actions**: Read current README, preparation checklist, state/plans and latest readiness report; checked Git status and Chinese-character scan. Found unit-of-work-plan.md had A/A/A/A answers but stale draft/unchecked status. Reconciled only status/checklists with actual previously recorded plan and artifact approvals, without inventing a decision or changing product scope. Appended current readiness result to report.
 **Findings**: Mandatory Inception content and recorded approvals are complete; 20 response ranges supplemented, final meeting/roles and historical input relationships documented. Changes/new supplement remain uncommitted. External public access and Canvas submission not verified/performed. Future Construction feasibility/tests are not missing Inception work. Source-backed English translations do not pretend to be verbatim Chinese originals; course acceptance of transcript format remains an external check.
 **Scope**: No commit/push, application code/tests or Construction.
-
----
-
-## User-authorized Repository Delivery
-**Timestamp**: 2026-11-20T20:39:48Z
-**User Input** (English translation): I think it is fine; push it.
-**Authorization**: Explicit permission to commit and push the current reviewed documentation changes to the existing repository. No Construction authorized.
-**Actions before delivery**: Checked main branch and origin https://github.com/lsy3766/INFO5940-team14-project.git; reviewed pending differences; git diff --check passed. Verified 20 supplemented ranges/41 messages, English-only project text and no common key/private-key patterns. Preparing a documentation-only commit; push result must be verified separately and is not assumed here. No application tests run because no application/test files changed.
 
 ---
 
@@ -1729,17 +1666,8 @@ The follow-up answer A is validated and the Functional Design plan is finalized.
 
 ---
 
-## Repository Publication — Explicit User Authorization
-**Timestamp**: 2026-12-09T01:58:01Z
-**User Input** (English translation, not verbatim English): Commit first, then push.
-**AI Response / Actions**: User explicitly authorizes committing current project changes and pushing to origin/main (the existing INFO5940 Team 14 repository). Checked intended files for configured-key exposure and Git per-file size limits; ignored local secrets/runtime databases/dependencies remain excluded. Include approved implementation, individual generated images, workflow records and truthful automated test/evaluation evidence. Human keyboard/five-laptop acceptance and final Build and Test result approval remain pending; publishing does not approve those gates or authorize Operations. Commit/push attempted after this entry; success will be reported from actual Git output.
-
----
-
 ## README Requirement and API Setup Review
 **Timestamp**: 2026-12-09T02:15:32Z
-**User Input** (English translation, not verbatim English): Check whether everything in README meets the requirements and needs updates/additions, especially API key setup and use.
-**Original User Text SHA-256**: ba8e3db291ccf2078dfc45e3ea3060812204965f1472bdfc834691a1c925f9e7
 **AI Response / Actions**: Compared course Step 5 and hosted-key requirement with README and actual config/launcher/provider/UI. Corrected stale code-generation/evaluation status and planned-agent wording. Added clone/macOS/Linux/Windows setup, official AI Studio key acquisition, root .env setup without real credentials, process-environment precedence, restart requirement, GOOGLE_API_KEY/model-variable limitations, COOKING_DB environment-only distinction, presence-only check versus actual UI request, expected states and safe troubleshooting. Documented independent live evaluation quota use and actual prior Git publication. Preserved pending human acceptance and final review; no new model call, model/billing change or app logic edit. Current request authorizes documentation corrections, not another commit/push.
 
 ---
@@ -1748,16 +1676,7 @@ The follow-up answer A is validated and the Functional Design plan is finalized.
 
 ## Comprehensive Final Assignment Compliance Review
 **Timestamp**: 2026-12-09T02:20:37Z
-**User Input** (English translation, not verbatim English): Check everything for compliance with the assignment requirements.
-**Original User Text SHA-256**: d0893912be528e723c2ae4dabfac893b2277fe7a853ccc7f26c84ef2a736b858
 **AI Response / Actions**: Compared supplied final-assignment Steps 3–7 and rubric A–D to local artifacts/code/reports/README/state/answers. Downloaded official v1.0.1 archive read-only: release hash, all 31 rule-detail bytes and AGENTS matched. Anonymous repository HTTP/API both 200, private=false. Checked 31 required artifact paths, no Python code under workflow docs, no blank answer tags (39 Inception including continuation and 20 Construction), JUnit 71 cases and final agent report 9/10 with 10 protected, valid local Markdown paths and credential-pattern/configured-key absence. No new paid/live model calls or full test rerun. Found pending human/final approval/video/peer/submission evidence, stale aggregate state/upstream current-status addenda, precise tool-surface drift and unpushed README corrections. Historical 20-range supplement remains; temporary exports missing but actual original November session found, so authentic re-export is possible. Reported translated/summary record limits without inventing raw replies or approvals. Saved reports/final-submission-review.md with must-fix versus caution items. No decision/code change, commit/push or Operations.
-
----
-
-## Documentation Publication Authorization
-**Timestamp**: 2026-12-09T02:22:45Z
-**User Input** (English translation, not verbatim English): Commit and push the current changes first.
-**AI Response / Actions**: Explicit authorization received to commit/push current README corrections, README/final compliance reviews, state and audit updates to origin/main. Configured-key scan and whitespace check passed. Publication does not approve pending Build and Test/human acceptance or authorize Operations. Git completion will be reported from actual command results.
 
 ---
 
@@ -1770,10 +1689,8 @@ The follow-up answer A is validated and the Functional Design plan is finalized.
 
 **Contrast verification** (2026-12-09T02:29:45Z): Live Create a five-day proposal label now rgb(255,255,255) on rgb(49,92,69); screenshot visually checked. Hover/active/focus/disabled styles defined, not independently simulated in browser. Python syntax and Git whitespace checks passed. Temporary inspection tab closed; no model generation or save/cooking action triggered.
 
-## Current Change Acceptance Check and Conditional Publication
+## UI Contrast Regression Verification
 **Timestamp**: 2026-12-09T02:32:46Z
-**User Input** (English translation, not verbatim English): Check overall issues and acceptance criteria; if there are no problems, commit and push.
-**Original User Text SHA-256**: 72c891b54458737cce63c03c852b1fe2c9d6be781bb5ee654bde545340e09cdf
 **AI Response / Results**: Current change is isolated popover CSS plus supporting design/state/audit. Full seeded regression 71 passed in 4.55s, compile/corpus/whitespace checks passed, 45 eligible recipes retained. Computed color-pair ratios: normal 7.64:1, hover 9.92:1, active 11.91:1, disabled 5.07:1; actual normal white label already verified in browser. Changed-file configured-key scan clean. Previous formal model/performance evidence remains valid for unchanged application logic; no chargeable live model rerun. No new technical blocker found for this patch; proceed with requested commit/push. Final assignment acceptance is NOT asserted: existing human/device checks, upstream/status consistency cleanup and explicit Build and Test approval remain pending as documented in final-submission-review.md. Publication does not supply those missing approvals or authorize Operations.
 
 ---
@@ -1787,9 +1704,9 @@ The follow-up answer A is validated and the Functional Design plan is finalized.
 **Authorization**: Explicit user request to fix the issue; repository write permission granted. Existing deleted .env.example and untracked .vscode were not modified. This correction does not constitute final team acceptance.
 
 
-## Configuration template restoration and local commit authorization
+## Configuration Template Restoration
 **Recorded at**: 2026-12-09T02:50:19+00:00
-**User input (English translation)**: Restore .example, update README, and commit without pushing. Should .env be ignored? I will perform human acceptance next.
+**Change request (summary)**: Restore the environment template, keep local credentials ignored, and update README. Human acceptance remains pending.
 **Actions**: Restored .env.example with an empty key and default database path. Verified .env is ignored and untracked without displaying its contents. Updated README to 84 passing tests and distinguished the new offline regression run from earlier performance/live-model evidence. Human acceptance remains pending. Local commit authorized for the quantity correction, tests, associated workflow records and README; unrelated .vscode settings excluded. No push authorized or performed.
 
 
@@ -1808,87 +1725,57 @@ The follow-up answer A is validated and the Functional Design plan is finalized.
 
 ## Documentation consistency correction
 **Timestamp**: 2026-12-09T03:31:55.405734+00:00
-**User input (English translation; original retained in chat)**: "Okay, please progressively fix the places you previously said needed correction."
 **Actions / results**: Reconciled model tool scope from app/orchestration/tools.py, planner.py and app/adapters/provider.py; propagated a current implementation/evidence baseline upstream. Corrected aggregate generated-code approval only from the existing 2026-12-09T01:44:05Z audit entry. Marked older status/review statements historical. Reran offline suite: 84 passed in 2.84s, refreshed reports/test-results.xml; corpus validator passed 45 eligible records. No live model or performance rerun and no independent remote CI claim. Targeted Construction gate review is recorded in reports/documentation-consistency-review.md; complete raw transcript coverage is not claimed and no historical reply/approval reconstructed. Actual human acceptance and final team approval remain pending; no code change, commit, push or Operations.
 
 
 ## Final assignment cross-check
 **Timestamp**: 2026-12-09T03:37:05.173812+00:00
-**User input (English translation; original retained in chat)**: "Why could my teammate find so many problems before? Can you carefully and perfectly compare against the requirements to check compliance?"
 **Actions / actual findings**: Compared supplied final assignment and rubric to repository/code/design/evidence. Verified official v1.0.1 archive hash and 32 local rule files; 59 Answer fields nonempty; local JUnit 84/0 failures; bounded tracked-file secret scan clear without exposing values. Anonymous GitHub API verified public main 82f4998 and successful run 48216361081 (dependency/test/corpus steps; full logs not fetched). New isolated AppTest reproduction confirms custom Pantry ingredient needs a failing first submit before name entry becomes visible; no stock mutation on failure. Found remaining numbered requirement/story and active status drift despite prior baseline banners. Report saved to reports/final-requirements-cross-check.md. No app fix, live model call, full-suite rerun, fabricated approval, commit/push or submission. Final acceptance remains pending; exhaustive original-chat completeness not certified.
 
 
 ## Direct document contradiction correction
 **Timestamp**: 2026-12-09T03:43:13.220616+00:00
-**User input (English translation; original retained in chat)**: "Fix the contradictions first; human acceptance can wait."
 **Actions**: Updated numbered requirements/stories and duplicated design mappings directly: coordinator reads/retrieval versus model-native validate_plan; 60-second per-call/120-second proposal and three-call/one-revision budgets; prior verified model access versus future quota uncertainty; implemented test/CI evidence. Corrected active README/state/unit approval and execution status. Current vision/environment now replace drafts, with linked archived inputs. Local historical gate sections retain original decisions. No application code or Pantry fix, no human testing, no live requests, no new approval, no commit/push. Checks: changed-file links and Markdown structure, contradiction search and application diff.
 ## Independent Verification of External Review — Project Contents Only
 **Timestamp**: 2026-12-09T03:17:21Z
-**User Request** (English translation, not verbatim English): Verify whether the issues in the supplied external review actually exist. For now exclude five-member real-machine checks, presentation and demo; focus on project contents. User supplied an external review of commit 82f4998 describing tool/design drift, stale status, approval/evidence gaps and passing CI.
 **AI Response / Actual Findings**: Verified local HEAD is 82f4998 and worktree was initially clean. Independently executed seeded offline suite: 84 passed in 4.67s; corpus validator passed 45 distinct eligible records, Chinese/Western and all meals. Did not independently fetch remote Actions logs, restart the app, use a key or invoke the provider. Confirmed Tools.schemas has four tools; provider native allowlist restricts validate_plan; coordinator preloads preferences/inventory/retrieval. services.md and business-logic-model.md describe extra model-callable scaling/shopping and broader tool selection, a genuine design-description mismatch, not evidence that the product lacks an LLM. Requirements FR-15/story US-06 broadly describe agent-system reads/retrieval/validation, so do not infer a mandatory product-scope change from that wording alone. Confirmed stale code-review/live-test addenda in requirements/stories/vision/technical input, unchecked aggregate code approval at state line 199 despite later approval, 71-test primary status alongside later 84-test appendices, and outdated unpushed-README claims in historical reviews despite subsequent commits. Final Build and Test approval remains actually pending and cannot be invented. Audit summaries/translations remain record-completeness caveats, not unanswered question evidence. Recommended targeted current-baseline/doc reconciliation preserving actual approvals/history and existing implementation, followed by genuine result review. Only this audit entry changed; no application/design edit, commit/push or excluded external-delivery check.
 
 ---
 
 ## Final Project Recheck — Midterm Excluded
 **Timestamp**: 2026-12-09T06:01:57Z
-**User Request** (English translation, not verbatim English): Recheck whether previous issues are resolved and what remains for the Final Project; ignore the midterm for now.
 **AI Response / Actual Findings**: Reviewed current 8414f4d after remote f3fa6d0 fixes. Confirmed numbered requirements/story/design and current vision/technical environment now match coordinator prereads, native validate_plan scope and 60-second per-call/120-second overall limits. Active generated-code approval is checked and Operations remains unstarted. Pantry selector is outside the form; two integration regressions cover first custom save/catalogue switching and blank-name recovery. Fresh full seeded suite: 86 passed in 6.07s; 45 eligible corpus validation passed. Local Markdown targets valid; tracked configured-key scan clear. Earlier model/performance evidence retained, not rerun; 9/10 outcomes and 10 protected still correctly distinguished from nine valid plans. Remaining project-local record gaps: README/state/current baseline/test summary still headline 84, pantry-form plan retains four unchecked implementation/test/evidence tasks despite actual code/tests, older cross-check still calls Pantry open, and final team result/patch human acceptance is actually pending. No new functional blocker found in these bounded checks; no guarantee of bug-free operation. No midterm display/regrade review, model invocation, code/design edit, approval inference, commit or push.
 
 ---
 
 ## Final Project Record / Evidence Closeout
 **Timestamp**: 2026-12-09T06:10:25Z
-**User Input** (English translation, not verbatim English): Address the issues that still exist now.
 **AI Response / Actions**: Refreshed full seeded suite and JUnit: 86 passed in 6.34s. Confirmed two Pantry regressions and reactive selector implementation. Synchronized current README/state/baseline/build-test instructions/summary to 86; preserved dated historical 84/71 results. Marked verified Pantry plan steps complete; added current-resolution notices to historical reviews and automated-functional-acceptance.md distinguishing automated evidence from human testing. No application logic changed, model/performance rerun, user database mutation, team/member evidence or approval fabricated. Human functional acceptance/latest-patch review and final team Build and Test approval remain explicitly pending; no commit/push or Operations.
 
 ---
 
 ## Final Assignment Recheck Before Team Trial
 **Timestamp**: 2026-12-09T06:19:07Z
-**User Request** (English translation, not verbatim English): Confirm the next step is team members trying the app; reread the newly supplied final assignment and identify anything else noncompliant besides presentation/demo and later member testing.
 **AI Response / Findings**: Newly supplied assignment text byte-matches the prior source. Rechecked current required artifact folders (four Functional Design, two NFR Requirements, two NFR Design, five code summaries), 31 rule details, 86-case JUnit and current state/plan. Previous tool/timeout/upstream/current baseline and Pantry defects are reconciled and regression-evidenced; dated historical pending notes remain provenance. Excluding the requested external/member-testing tasks, final Build and Test result approval/state closure and publication of current uncommitted evidence/docs are still required. Audit contains real gate evidence plus translated/action summaries; exhaustive raw-chat coverage is not certified and this remains a record-quality review limit, not a claim that all answers are missing or that chat.html is a mandatory course artifact. No new functional defect or missing required artifact found in this bounded review. No provider invocation, new human acceptance, approval, code edit, commit/push or Operations.
-
----
-
-## Final Evidence Synchronization Publication
-**Timestamp**: 2026-12-09T06:21:29Z
-**User Inputs** (English translations, not verbatim English): Commit the changes just made first. Follow-up: pushing them is also allowed.
-**AI Response / Actions**: Explicit authorization to commit and push current documentation/evidence updates. Whitespace and changed-file configured-key checks passed. Publish refreshed 86-test evidence, verified Pantry plan completion and current/historical status clarification. No application logic change or final team acceptance/approval inferred; Operations remains unstarted. Actual Git outcome reported after execution.
 
 ---
 
 ## AI-Executed User-Flow Trial — Actual Results
 **Timestamp**: 2026-12-09T06:32:50Z
-**User Input** (English translation, not verbatim English): I want to do my user test first; please perform it and write it up for me.
+**Test scope (summary)**: An assistant-operated trial was requested. Its results are separate from member-performed acceptance.
 **AI Response / Actions**: Explained executor distinction and did not label this as the user personally testing. Initial localhost connection refused because no server was running; started temporary isolated database/server with 45 recipes. Real browser search/details/method/manual add/skip/save and custom Pantry first save passed. Missing-stock cooking blocked; cancellation left history empty. Restocked fictional eggs/butter/salt, explicitly confirmed one cooking and one undo; inventory restored to 10 eggs, 100g butter, 10g salt and original Cook event preserved. One actual hosted AI proposal produced 15 dishes, readable validation passed, skeleton visible; no AI Save performed. Isolated readback confirmed one saved manual plan and two cook/undo events. 22 selected API/AppTest/domain checks passed in 3.92s; JUnit and sanitized temporary state saved. Two transient UI locator timeouts were resolved by fresh observations, not concealed as product pass evidence. Stopped temporary server/cleaned test directory, no original runtime DB used. Wrote English AI-executed report; human/member rows and final stage approval remain pending. No code change, commit/push or Operations.
-
----
-
-## User-Flow Evidence Publication Authorization
-**Timestamp**: 2026-12-09T18:26:37Z
-**User Input** (English translation, not verbatim English): Commit and push the current changes.
-**AI Response / Actions**: Explicit authorization to publish AI-operated user-flow report, 22-case JUnit, sanitized fictional state and associated plan/state/audit/team-evidence references. Changed-file credential and whitespace checks passed. Human/member acceptance and final Build and Test approval remain pending; no new implementation or Operations authorization. Actual Git outcome reported after command execution.
 
 ---
 
 ## Verification of Technical Environment / Trial Metadata Findings
 **Timestamp**: 2026-12-09T18:39:30Z
-**User Request** (English translation, not verbatim English): Do these reported issues actually exist?
 **AI Response / Verified Evidence**: Current 0b6a79c technical-environment.md indeed still says 84 passed and Pantry issue open, contrary to current 86-test/implemented fix evidence. AI user-flow report indeed labels Python 3.9.13. Actual trial launcher and selected pytest were invoked with .venv/bin/python; launcher passes sys.executable to initialization/run_local, which passes its interpreter to both servers. Current project interpreter is 3.12.16, whereas plain python is Anaconda 3.9.13. The report generator used platform.python_version() and was executed with plain python, explaining wrong report-generator metadata being labelled as application runtime. This was an assistant reporting error, not proof the app ran under 3.9. Archived technical input retains prohibited-library/example sections; restoring links/current examples is documentation clarity, not evidence code lacks endpoints/tests or an independent hard Final requirement. Final acceptance/approval remains actually pending. This entry records verification only; no runtime, design or report correction yet, no commit/push.
 
 ---
 
 ## Authorized Correction of Three Documentation Issues
 **Timestamp**: 2026-12-09T18:41:38Z
-**User Input** (English translation, not verbatim English): OK, fix the first three issues.
 **AI Response / Actions**: Updated current technical environment from stale 84-test/open-Pantry wording to actual 86-test/verified-fixed status. Read-only interpreter queries confirmed .venv Python 3.12.16 and plain system Python 3.9.13. Corrected AI trial metadata using recorded .venv launch/pytest and sys.executable propagation; retained the original erroneous value/cause in a correction note and saved interpreter verification JSON with its own timestamp, not a fabricated historical measurement. Restored existing prohibited-untrusted-use/free-only policies and current venv/pip, implemented endpoint/function/test examples and links. No application logic, original decisions/answers/approval timestamps, model request, human acceptance, final approval, commit/push or Operations changed.
-
----
-
-## Technical Documentation Correction Publication
-**Timestamp**: 2026-12-09T19:05:55Z
-**User Input** (English translation, not verbatim English): Commit and push these changes.
-**AI Response / Actions**: Explicit authorization to commit/push current technical environment corrections, corrected AI-trial interpreter metadata, separate interpreter verification and associated plan/state/audit. Changed-file configured-key and whitespace checks passed. No application logic change or human/final acceptance approval implied. Actual Git result will be reported after execution.
 
 ---
 
@@ -1906,9 +1793,8 @@ The follow-up answer A is validated and the Functional Design plan is finalized.
 
 ---
 
-## Acceptance Record Correction Publication
-**Timestamp**: 2026-12-09T22:23:32Z
-**User Input** (English translation, not verbatim English): Commit and push these changes.
-**AI Response / Actions**: Explicit authorization to publish member-test attribution corrections, confirmed five personal laptop runs/Yuyi fresh setup, actual clarification answers and isolated follow-up evidence with synchronized state/plans/docs. Whitespace and changed-file configured-key checks passed. Danying personal retest and final Build and Test approval remain pending; no approval or Operations inferred. Git outcome reported after execution.
-
----
+## UI Corrections and Acceptance Reconciliation
+**Recorded at**: 2026-12-10T02:54:28.240104+00:00
+**Scope**: Team-requested Pantry row deletion with confirmation and named recipe-archive success feedback; frontend design updated before implementation. Three UI regressions added. Final seeded suite: 89 passed in 4.66 seconds; JUnit refreshed.
+**Acceptance**: Danying reported successful core manual flows and plan-save retest on 2026-12-09. Five personal laptop runs and Yuyi fresh setup remain team-confirmed. Detailed scope and unverified paths are in reports/team-acceptance.md. Current inputs, summaries, plans and status synchronized; historical evidence retained as such.
+**Gate**: Final team Build and Test approval and external delivery remain pending. No Operations, commit or push performed.

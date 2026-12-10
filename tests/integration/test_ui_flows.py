@@ -117,3 +117,66 @@ def test_pantry_blank_custom_name_preserves_values_for_retry(tmp_path,monkeypatc
         assert s.inventory.read().version==1
         assert s.inventory.read().lines[0].ingredient=='lentils'
     finally:tc.__exit__(None,None,None)
+
+
+def test_pantry_row_delete_cancel_confirm_and_rerun(tmp_path,monkeypatch,recipe):
+    s,tc,at=local_ui(tmp_path,monkeypatch,recipe)
+    try:
+        for name,version in [('lentils',0),('raw rice',1)]:
+            assert tc.post('/inventory/edits',json={'line':{'ingredient':name,'amount':'125','unit':'g'},'version':version}).status_code==200
+        at.run();at.button(key='rail-pantry').click().run()
+        assert at.selectbox(key='stock-operation').options==['Set amount','Add amount']
+        at.button(key='stock-delete-lentils').click().run()
+        assert not at.exception and s.inventory.read().version==2
+        assert any('Delete Lentils from your pantry?' in x.value for x in at.markdown)
+        at.button(key='stock-delete-cancel').click().run()
+        assert s.inventory.read().version==2 and len(s.inventory.read().lines)==2
+        at.button(key='stock-delete-lentils').click().run()
+        at.button(key='stock-delete-confirm').click().run()
+        assert not at.exception and not at.error
+        assert [x.ingredient for x in s.inventory.read().lines]==['raw rice']
+        version=s.inventory.read().version
+        at.run();assert s.inventory.read().version==version and s.cooking.history()==[]
+        at.button(key='stock-delete-raw rice').click().run()
+        at.button(key='stock-delete-confirm').click().run()
+        assert s.inventory.read().lines==[] and not at.exception
+        assert any('Your pantry is empty' in x.value for x in at.info)
+    finally:tc.__exit__(None,None,None)
+
+
+def test_pantry_delete_invalidated_by_stock_change(tmp_path,monkeypatch,recipe):
+    s,tc,at=local_ui(tmp_path,monkeypatch,recipe)
+    try:
+        line={'ingredient':'lentils','amount':'125','unit':'g'}
+        assert tc.post('/inventory/edits',json={'line':line,'version':0}).status_code==200
+        at.run();at.button(key='rail-pantry').click().run()
+        at.button(key='stock-delete-lentils').click().run()
+        line['amount']='200'
+        assert tc.post('/inventory/edits',json={'line':line,'version':1}).status_code==200
+        at.button(key='stock-delete-confirm').click().run()
+        assert not at.exception
+        assert str(s.inventory.read().lines[0].amount)=='200'
+        assert s.inventory.read().version==2
+        assert not any(b.key=='stock-delete-confirm' for b in at.button)
+        assert at.warning
+    finally:tc.__exit__(None,None,None)
+
+
+def test_archive_success_feedback_and_empty_search(tmp_path,monkeypatch,recipe):
+    s,tc,at=local_ui(tmp_path,monkeypatch,recipe)
+    try:
+        at.run();at.button(key='rail-manage-recipes').click().run()
+        title=at.selectbox(key='recipe-selection').value['title']
+        at.text_input(key='recipe-query').set_value(title).run()
+        at.checkbox(key='recipe-archive-review').check().run()
+        at.button(key='recipe-archive').click().run()
+        assert not at.exception and not at.error
+        assert any(x.value=='"'+title+'" has been archived.' for x in at.success)
+        assert any(x.value=='No matching recipes.' for x in at.info)
+        assert not any(b.key=='recipe-archive' for b in at.button)
+        assert not any(w.key=='recipe-selection' for w in at.selectbox)
+        assert at.session_state['recipe-archive-review'] is False
+        at.run();assert not at.exception and not at.success
+        at.button(key='rail-discover').click().run()
+        assert not any(b.key=='card-view-rice' for b in at.button)
+    finally:tc.__exit__(None,None,None)

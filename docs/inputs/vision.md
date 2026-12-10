@@ -22,6 +22,6 @@ One local user/profile; no accounts, cloud deployment, general internet search, 
 
 ## Current delivery state
 
-Implementation and automated evidence are available. The earlier revised implementation received Code Generation approval; the quantity-display patch and final product still need human functional review and final team Build and Test approval. Each member must run locally and at least one teammate must validate README setup on a fresh laptop. Keyboard testing is not an acceptance gate and keyboard accessibility is not certified. Operations remains outside scope.
+Core human functional walkthrough and the personal plan-save retest passed on 2026-12-09 (Danying, member-reported). Five personal laptop runs and Yuyi Long’s fresh-laptop README setup are team-confirmed. Coverage limits are retained in reports/team-acceptance.md. Final team Build and Test approval, final publication and external course delivery remain pending. Operations is not started. Dedicated keyboard testing is not required; no accessibility certification is claimed.
 
 See [requirements](../../aidlc-docs/inception/requirements/requirements.md), [current evidence](../../aidlc-docs/construction/build-and-test/current-baseline.md), [collaboration](../COLLABORATION.md), and the [historical input snapshot](history/vision-before-body-reconciliation.md). Historical questions/approvals have not been rewritten.

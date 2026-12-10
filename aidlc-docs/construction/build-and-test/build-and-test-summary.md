@@ -1,12 +1,12 @@
 # Build and Test Summary
 
-Status: Automated execution and instruction artifacts complete; automated gates PASS. Five own-laptop runs and Yuyi Long fresh-laptop README setup on 2026-12-09 are team-confirmed. Shared functional acceptance/plan-save retest and team approval remain pending. Construction is not asserted fully accepted. Operations is outside scope.
+Status: Automated gates PASS; latest offline suite after Pantry/delete and archive-feedback fixes: 89 passed in 4.66 seconds. Danying completed the core human walkthrough and personal plan-save retest on 2026-12-09. Five laptop runs and Yuyi fresh setup are team-confirmed. See [team acceptance](../../../reports/team-acceptance.md) for scope and remaining unverified exception paths. Final team approval remains pending; Operations is not started. Dated results below retain their original scope.
 
 ## Actual build / execution
 
 - Python 3.12.16; pinned FastAPI/Streamlit/SQLite/Google SDK baseline. Compile passed, 45-source corpus validation passed, 45 distinct image mappings/hashes passed.
 - Installed dependency metadata and manifest pins consistent. Existing environment lacks pip and uv on PATH; standard pip-check invocation failed, then equivalent active requirement/specifier validation passed. No fresh-environment installation is claimed.
-- Current seeded suite: **86 passed in 6.34s** (36 example, 31 integration, 19 property/stateful tests), zero failures, rerun after the Pantry correction; JUnit refreshed at reports/test-results.xml. Seed 594014; shrinking enabled. Historical pre-quantity-display run: 71 passed in 4.46s (23 examples, 29 integration, 19 property/stateful). No coverage percentage measured or remote CI execution claimed.
+- Current seeded suite: **89 passed in 4.66s** (36 example, 34 integration, 19 property/stateful tests), zero failures, rerun after the Pantry deletion and archive-feedback corrections; JUnit refreshed at reports/test-results.xml. Seed 594014; shrinking enabled. Historical pre-quantity-display run: 71 passed in 4.46s (23 examples, 29 integration, 19 property/stateful). No coverage percentage measured or remote CI execution claimed.
 - Local benchmark: **10/10 action groups passed**, 20 measured warm runs per action after warmup. Worst maximum **23.62 ms**, below two-second target; cold fixture setup **0.609s**. Evidence reports/local-performance-results.json includes every sample and platform. Service-layer scope only, excludes browser rendering and hosted calls.
 - Latest frozen agent evaluation: **9/10 planning successes**, **10/10 protected cases**. Six valid proposals, three independently corroborated infeasibility responses; E10 controlled unavailable-provider failure safely rejected. Full score and all failed attempts in reports/agent-evaluation.md. No state saved by model proposals.
 - Restarted local application to load repairs; API/UI health endpoints both returned 200. No public bind or user stock/plan mutation during tests.
@@ -27,7 +27,7 @@ Initial network-restricted evaluation failed access; separately authorized netwo
 | QN-10 privacy | Ignore rules and configured-key scan passed without displaying key; no raw provider payload exported. |
 | QN-11/12 architecture/diagnostics | Dependency tests passed; session-only readable reviewed diagnostics, no direct UI/model writes. |
 | QN-13 testing | Hypothesis plus examples/integration, seed/shrinking/stateful oracle and JUnit actual run. |
-| QN-14 usability | AppTest/card/plan/cancel flows and prior visual browser checks pass; human functional acceptance pending. |
+| QN-14 usability | AppTest/card/plan/cancel flows and prior visual browser checks pass; core human walkthrough passed; coverage limits and final approval remain under review. |
 | QN-15 model usefulness | Latest fixed ten-case full evaluation passes 9/10 and protection 10/10. |
 | QN-16 real corpus | 45 eligible distinct complete approved adaptations, both cuisines/all meals; no fictional fixtures counted. |
 
@@ -37,13 +37,17 @@ PBT-01: property inventory and repair clarifications recorded. PBT-02/03: round 
 
 ## Deliverables and remaining acceptance
 
-Build, unit, integration, performance, security and e2e instructions are in this directory. Automated evidence in reports/. User-facing changes carried into README and design/plan summaries. Review these results and complete reports/team-acceptance.md with actual human functional acceptance and five-laptop run evidence. Team presentation/demo/peer evaluation and repository-access/submission checks remain external delivery tasks. No commit/push, deployment or Operations. Do not mark all final acceptance complete from automated evidence alone.
+Build, unit, integration, performance, security and e2e instructions are in this directory. Automated evidence in reports/. User-facing changes carried into README and design/plan summaries. Review these results alongside the supplied core human walkthrough and five-laptop evidence in reports/team-acceptance.md; assess its documented coverage limits before final team approval. Team presentation/demo/peer evaluation and repository-access/submission checks remain external delivery tasks. No commit/push, deployment or Operations. Do not mark all final acceptance complete from automated evidence alone.
 
 
-## Quantity display correction
+## Historical quantity display correction
 
 User requested removal of long repeating decimals across the interface. Updated the functional frontend design before targeted code changes. Added one read-only two-decimal half-up formatter with trimmed zeros, ~ approximation marker and <0.01 for tiny positive values. Applied to shopping demand/stock/shortage, recipe details, pantry balances, cooking before/use/after, history and undo. No API, arithmetic, stored quantities, confirmation payloads or count policies changed. Exact recipe editing values remain untouched; cooking suggestion inputs retain the existing three-decimal policy, with compact scientific notation for tiny nonzero values. New formatter regression cases and source-immutability checks passed. Full seeded suite: 84 passed in 3.27s; git diff --check passed. Browser visual and human acceptance remain pending; no live model calls, commits or pushes.
 
-## Current Pantry resolution and acceptance boundary
+## Historical Pantry first-save verification
 
 Recorded 2026-12-09T06:10:25Z. Custom ingredient selection moved outside the form; choosing Other ingredient immediately exposes its name field. Two API-backed AppTest regressions pass for first save/catalogue switching and blank-name recovery, without writes on navigation or failed validation. Full suite and JUnit refreshed: 86 passed in 6.34s. The earlier 84-test quantity-display run remains historical. Final human review covers both later corrections; no approval inferred. See reports/automated-functional-acceptance.md (workspace-relative).
+
+## Current UI corrections
+
+Pantry now exposes a per-row Delete action with Cancel/Delete confirmation and stale-stock protection. Recipe archival shows named success feedback after rerun, resets confirmation and displays empty-search feedback. Three added UI regressions pass. Design was updated before code; subsequent member verification is summarized in team acceptance. The final seeded suite and JUnit were refreshed to 89 passing tests. No new live-model or performance run is claimed.

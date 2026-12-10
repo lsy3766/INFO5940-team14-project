@@ -2,9 +2,10 @@
 
 INFO 5940 Team 14 course project: designing and building an LLM-powered product using AI-DLC v1.0.1.
 
-> Inception and Functional/NFR Design are approved, and the revised implementation received Code Generation approval before Build and Test. The subsequent quantity-display and Pantry corrections await human review. Automated Build and Test gates passed: 86 tests, 10 local service-performance groups, and 9/10 agent outcomes with all 10 cases protected against unauthorized writes. Five personal laptop runs and Yuyi Long’s fresh-laptop README setup on 2026-12-09 are team-confirmed. Shared functional acceptance (including an outstanding plan-save retest) and final test-results approval remain pending. See [current results](#current-verification-results).
+> Inception and Functional/NFR Design are approved, and the revised implementation received Code Generation approval before Build and Test. The core human walkthrough, including the updated Pantry and archive interactions, is complete as reported by Danying; coverage limits are listed in team acceptance. Automated Build and Test gates passed: 89 tests, 10 local service-performance groups, and 9/10 agent outcomes with all 10 cases protected against unauthorized writes. Five personal laptop runs and Yuyi Long’s fresh-laptop README setup on 2026-12-09 are team-confirmed. The personal plan-save retest passed. Remaining human coverage limits and final team test-results approval still require review. See [current results](#current-verification-results).
 
 ## Team
+
 | Member | NetID |
 | --- | --- |
 | Shuyue Li | sl3766 |
@@ -22,7 +23,7 @@ The coordinator retrieves eligible recipes and reads preferences/inventory befor
 ## Final scope and technical baseline
 The approved product scope supports personalized five-day menus covering breakfast, lunch, and dinner, a recipe library, manually maintained inventory, shopping-list generation, and changes to meals. Users can select a dish they actually cooked, review and correct estimated ingredient usage, and confirm inventory deductions. The agent can then suggest adjustments to remaining meals. Menus are suggestions that users can dynamically adjust at any time; planning does not consume inventory. Users customize party size, and the agent proposes an appropriate combination of dishes and scaled quantities, subject to user changes. Cookware constraints are excluded.
 
-The local technical baseline is Python 3.12, FastAPI, Streamlit, SQLite, and pytest. Recipes use keyword retrieval from a source-attributed local catalogue, with supported public URL import and explicit source review. General live internet search is outside the MVP scope. Dependencies are pinned in requirements.txt and requirements-dev.txt. The team explicitly approved the source-derived recipe adaptations; attribution and CC BY-SA 4.0 data terms are retained in data/recipes. Polish Wikibooks is the current supported public URL host, with a bounded safe-fetch path and pasted-source review fallback. Actual automated evaluation/performance results are linked below; fresh-laptop and integrated human functional verification remain pending.
+The local technical baseline is Python 3.12, FastAPI, Streamlit, SQLite, and pytest. Recipes use keyword retrieval from a source-attributed local catalogue, with supported public URL import and explicit source review. General live internet search is outside the MVP scope. Dependencies are pinned in requirements.txt and requirements-dev.txt. The team explicitly approved the source-derived recipe adaptations; attribution and CC BY-SA 4.0 data terms are retained in data/recipes. Polish Wikibooks is the current supported public URL host, with a bounded safe-fetch path and pasted-source review fallback. Recorded automated results and team-reported laptop checks are summarized in [current verification results](#current-verification-results). Core human flows have been checked; remaining coverage limits and final approval are documented in team acceptance.
 
 ## Collaboration plan
 The confirmed collaboration plan is two one-hour meetings each week, combining online and in-person sessions, with WeChat communication between meetings. This is a planned arrangement, not a claim that any meetings have already taken place. Work is organized into five responsibilities described in [the collaboration plan](docs/COLLABORATION.md). Confirmed responsibilities are listed below; module ownership is shared, with no exclusive coding assignments. One workflow operator runs the shared AI-DLC workflow; all members participate in questions, review, and approval. These responsibilities coordinate participation rather than split Inception artifacts into independently generated workflows. Recorded team decisions include the clarification answers, reviewed 45-recipe adaptation approval, design/code approvals and UI feedback that led to recipe cards, icon navigation and clearer actual-use quantities. These decisions and follow-up fixes are preserved in audit.md; no unrecorded meetings are claimed.
@@ -36,6 +37,7 @@ The confirmed collaboration plan is two one-hour meetings each week, combining o
 | Evaluation & Delivery | Yichen Tong |
 
 ## Documents
+
 - [Current product vision](docs/inputs/vision.md)
 - [Current technical environment](docs/inputs/technical-environment.md)
 - [Preparation checklist and workflow start prompt](docs/PREPARATION.md)
@@ -136,13 +138,13 @@ In **Preferences**, save your diner count, exclusions and meal-time limits. Open
 | Port 8000/8501 already in use | Stop the previous local launcher. The UI expects the API on 127.0.0.1:8000; changing only one port will break the connection. |
 | ModuleNotFoundError | Use the activated Python 3.12 environment and install requirements-dev.txt from the repository root. |
 
-For health checks, API `/health` and UI `/_stcore/health` should return 200, but neither checks Gemini access. Each teammate must still follow these instructions on their own laptop and record real results in [team acceptance](reports/team-acceptance.md).
+For health checks, API `/health` and UI `/_stcore/health` should return 200, but neither checks Gemini access. All five teammates have confirmed running the app on their own laptops, and Yuyi Long completed the fresh-laptop README setup on 2026-12-09. These team-reported checks are recorded in [team acceptance](reports/team-acceptance.md); they do not imply that every feature passed functional acceptance.
 
 ## Using Pantry & Plan
 
 1. Browse Discover: search/filter reviewed recipes, open details, add a dish to a chosen day/meal, or start cooking. Image cards use a distinct locally generated illustration for each of the 45 approved recipes, labelled AI illustration; they are not source recipe photographs.
 2. Build My plan manually or optionally ask AI for a five-day proposal. Add actions change an unsaved draft only. Fill every meal or explicitly skip unused meals before Save. Review quantities, source records and any specific time/repetition exceptions; exclusions cannot be relaxed. Shopping reflects selected outstanding dishes and credits stock once; incompatible dimensions remain unresolved.
-3. Use Pantry to set, add or remove ingredient balances. These explicit changes do not create cooking history. Set diners and exact ingredient exclusions in Preferences; matching uses reviewed identity, without guessed aliases or an allergy-safety guarantee.
+3. Use Pantry to set or add ingredient balances. Each stored ingredient has a Delete button; review the named ingredient and choose Cancel or Delete to confirm removal. These explicit changes do not create cooking history. Set diners and exact ingredient exclusions in Preferences; matching uses reviewed identity, without guessed aliases or an allergy-safety guarantee.
 4. Use Manage recipes for attribution/history, archive, supported URL import or pasted source review. New recipes/variants need complete supported amounts, servings, timing, instructions, classification and permitted-use evidence. Variants retain their base main-dish family. Incomplete/unreviewed records never enter automatic use.
 5. Cook opens an actual-use review. Explicitly select any saved-dish completion links, correct actual quantities and inspect before/after balances. Whole counts are required. Confirm cooking is separate; browsing, adding, generating or cancelling never deducts stock. Unlinked cooking never closes planned meals.
 6. History provides separately confirmed, once-only undo. It preserves history and refuses compensation if stock or linked dish state changed. Takeout/leftover annotations do not deduct ingredients again.
@@ -180,13 +182,32 @@ To restore, stop all processes, retain a safety copy of current complete state, 
 
 The 45 source-derived adaptations are shared under CC BY-SA 4.0; see [data licence](data/recipes/LICENSE.md), [source manifest](data/recipes/source-manifest.json) and [original/proposed review snapshot](data/recipes/proposed-adaptations.json). Preserve author credits, source/history links, machine-translation disclosure and changes. This does not impose a new licence on unrelated application code. No source-recipe photographs were copied; the 45 separate AI-generated illustrations and their recipe mapping are documented in [the media manifest](assets/food/manifest.json). Test fixtures are fictional and never count toward real corpus acceptance.
 
-Current revised implementation has explicit team approval. Before final submission: finish Build and Test acceptance with actual results, verify fresh-laptop setup with all five members, complete the course presentation/demo and individual peer evaluation, review sensitive content and verify repository access/submission. The current implementation and automated evidence were committed and pushed in aef7fdc; this does not assert that final course submission or human acceptance occurred.
+Before final submission:
+
+1. Review the completed core human walkthrough and its remaining coverage limits in [team acceptance](reports/team-acceptance.md). Complete any additional checks the team needs before final approval; the original manual plan-save retest has passed.
+2. Obtain explicit team approval of the final Build and Test results, then update the workflow state. Stop after Build and Test; do not enter Operations.
+3. Record one video containing the presentation (5–7 minutes) followed by the product demo (5–7 minutes). Show the main integrated features and the LLM at work. Each member completes the Canvas peer evaluation separately.
+4. Check for secrets, commit and push the final work, and verify that both the repository and video links open without signing in. One member submits those two links on Canvas.
+
+The course requires every member to run the product on their own laptop and at least one member to validate the README on a laptop where the project was not previously set up. Both are team-confirmed in the acceptance record; five separate fresh installations are not required. Final approval, publication of all final changes and course submission are separate actions and are not asserted complete here.
 
 ## Current verification results
 
-The prior implementation was approved; the subsequent quantity-display and Pantry corrections passed regression testing and awaits human review. Automated evidence includes: 86 tests, all 10 local performance groups, and 9/10 agent outcomes with 10/10 protected cases (six valid plans, three correct infeasibility responses; controlled failure never counted as success). Failed attempts and fixes are retained. See [actual build/test summary](aidlc-docs/construction/build-and-test/build-and-test-summary.md) and [agent evaluation](reports/agent-evaluation.md). Shared functional acceptance and team result approval remain pending in [team acceptance](reports/team-acceptance.md); final submission and Operations are not claimed.
+The prior implementation was approved; the subsequent UI corrections passed regression testing and the member-reported core walkthrough. Automated evidence includes: 89 tests, all 10 local performance groups, and 9/10 agent outcomes with 10/10 protected cases (six valid plans, three correct infeasibility responses; controlled failure never counted as success). Failed attempts and fixes are retained. See [actual build/test summary](aidlc-docs/construction/build-and-test/build-and-test-summary.md) and [agent evaluation](reports/agent-evaluation.md). Core human results, remaining coverage limits and pending team result approval are recorded in [team acceptance](reports/team-acceptance.md); final submission and Operations are not claimed.
 
 
-### Quantity display regression check
+### Historical quantity display regression check
 
-Following the quantity-display and Pantry custom-ingredient corrections, the seeded offline suite passed all 86 tests (latest rerun: 2.84 seconds; JUnit refreshed during documentation reconciliation). Syntax compilation of 78 Python files and validation of all 45 eligible recipes also passed. This rerun did not repeat live agent evaluation or performance benchmarks; their results above refer to the earlier recorded runs. Read-only quantities display at most two decimal places, with `~` indicating rounding and `<0.01` preserving tiny positive values. Internal calculations and stored amounts retain precision. Exact recipe-editor values are preserved; cooking suggestions retain their three-decimal policy. Human functional acceptance and team approval remain pending.
+Following the quantity-display and Pantry custom-ingredient corrections, the seeded offline suite passed all 86 tests (recorded full-suite run: approximately 6.34 seconds; the [JUnit file](reports/test-results.xml) now contains the latest run). Prior syntax-compilation and 45-recipe corpus checks also passed. The recorded full-suite run did not repeat live agent evaluation or performance benchmarks; their results above refer to the earlier recorded runs. Read-only quantities display at most two decimal places, with `~` indicating rounding and `<0.01` preserving tiny positive values. Internal calculations and stored amounts retain precision. Exact recipe-editor values are preserved; cooking suggestions retain their three-decimal policy. Core human results are recorded in team acceptance; final team approval remains pending.
+
+### Historical Pantry deletion regression check
+
+The row-level Delete action and separate Cancel/Delete confirmation passed automated UI checks, including cancellation without mutation, targeted deletion, deleting the final row, rerun protection and invalidation after another inventory change. The full offline suite passed 88 tests in 4.18 seconds. That run did not refresh JUnit or repeat live-model/performance evaluation; the linked JUnit now contains the later 89-test run. Danying subsequently reported the new deletion interface working during human testing.
+
+### Archive feedback verification
+
+Successful archival now displays a named confirmation after the page reruns, removes the recipe from the active selection and resets the archive checkbox. Empty search results show No matching recipes. The UI regression passed, and the full offline suite passed 89 tests in 4.15 seconds. No live model/performance evaluation or JUnit report refresh was performed in this run.
+
+### Latest offline verification
+
+After all UI corrections, the full suite passed 89 tests in 4.66 seconds with seed 594014. [JUnit results](reports/test-results.xml) were refreshed. Earlier timings above describe historical runs. Core human results are recorded in [team acceptance](reports/team-acceptance.md); final team approval remains pending.

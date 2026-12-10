@@ -1,6 +1,6 @@
 # Repository and Persistence Generation Summary
 
-Status: Generated code is ready for explicit team review. Code Generation artifact approval and Build and Test are pending. Statements below separate actual generation checks from future acceptance evidence.
+Historical generation-time status: code review and Build and Test had not yet occurred. Statements below separate actual generation checks from future acceptance evidence.
 
 [Database boundary](../../../../app/persistence/database.py), [schema](../../../../app/persistence/schema.sql) and [gateway](../../../../app/persistence/gateway.py) own SQLite access. Versioned generic documents retain immutable profile/recipe/plan revisions and current heads; separate stock, preview, event and outcome records implement domain state. New schema creation is explicit and unknown/corrupt state does not reset automatically. Per-operation connections use parameterized statements, foreign-key enforcement, full synchronization, zero lock wait and explicit BEGIN IMMEDIATE/COMMIT/ROLLBACK for writes. Logical reference/revision guards are enforced transactionally in addition to database uniqueness.
 
@@ -9,3 +9,7 @@ Cooking/undo atomically update stock/version, source/quantity history, explicit 
 Tests exercise all-or-none injection at four points, actual process-interruption rollback, prompt lock conflict, restart replay, conservative once-only compensation and reference-model command sequences including linked plan edits. [Manual snapshot recovery](../../../../README.md#local-state-and-manual-backuprestore) is documented/tested with stopped fixture connections; no automatic/in-app backup feature exists.
 
 [Catalogue](../../../../data/recipes/catalog.json) contains 45 explicitly team-approved attributable adaptations with both cuisines and three meal tags. Source facts/amendments remain in the original immutable review snapshot with full author/history/licence/change records. Runtime database and Python environments are ignored. Search cache is bounded transient LRU with revision/filter keys, never stock/write authority. Diagnostics remain session-only; explicit reviewed exports and business history are separate.
+
+## Current delivery and UI correction status
+
+Core human functional walkthrough and the personal plan-save retest passed on 2026-12-09 (Danying, member-reported). Five personal laptop runs and Yuyi Long’s fresh-laptop README setup are team-confirmed. Coverage limits are retained in reports/team-acceptance.md. Final team Build and Test approval, final publication and external course delivery remain pending. Operations is not started. Dedicated keyboard testing is not required; no accessibility certification is claimed. Latest offline verification: 89 tests passed in 4.66 seconds; refreshed reports/test-results.xml. Pantry row deletion uses explicit Cancel/Delete confirmation and captured inventory version; archive success is named and shown after rerun. Existing backend contracts and domain scope are unchanged. See the current build/test baseline for authoritative status.
