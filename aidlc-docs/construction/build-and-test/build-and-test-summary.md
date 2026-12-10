@@ -1,13 +1,13 @@
 # Build and Test Summary
 
-Status: Automated gates PASS; latest offline suite after Pantry/delete and archive-feedback fixes: 89 passed in 4.66 seconds. Danying completed the core human walkthrough and personal plan-save retest on 2026-12-09. Five laptop runs and Yuyi fresh setup are team-confirmed. See [team acceptance](../../../reports/team-acceptance.md) for scope and remaining unverified exception paths. Final team approval remains pending; Operations is not started. Dated results below retain their original scope.
+Status: **COMPLETE AND EXPLICITLY APPROVED** at 2026-12-10T04:26:34Z. Final execution passed 89 tests in 7.67s and all recorded final automated checks. Five member laptop runs, fresh setup and core human walkthrough are recorded; coverage limits remain disclosed. Construction complete; Operations not started.
 
 ## Actual build / execution
 
 - Python 3.12.16; pinned FastAPI/Streamlit/SQLite/Google SDK baseline. Compile passed, 45-source corpus validation passed, 45 distinct image mappings/hashes passed.
 - Installed dependency metadata and manifest pins consistent. Existing environment lacks pip and uv on PATH; standard pip-check invocation failed, then equivalent active requirement/specifier validation passed. No fresh-environment installation is claimed.
-- Current seeded suite: **89 passed in 4.66s** (36 example, 34 integration, 19 property/stateful tests), zero failures, rerun after the Pantry deletion and archive-feedback corrections; JUnit refreshed at reports/test-results.xml. Seed 594014; shrinking enabled. Historical pre-quantity-display run: 71 passed in 4.46s (23 examples, 29 integration, 19 property/stateful). No coverage percentage measured or remote CI execution claimed.
-- Local benchmark: **10/10 action groups passed**, 20 measured warm runs per action after warmup. Worst maximum **23.62 ms**, below two-second target; cold fixture setup **0.609s**. Evidence reports/local-performance-results.json includes every sample and platform. Service-layer scope only, excludes browser rendering and hosted calls.
+- Current seeded suite: **89 passed in 7.67s** (36 example, 34 integration, 19 property/stateful tests), zero failures, rerun after the Pantry deletion and archive-feedback corrections; JUnit refreshed at reports/test-results.xml. Seed 594014; shrinking enabled. Historical pre-quantity-display run: 71 passed in 4.46s (23 examples, 29 integration, 19 property/stateful). No coverage percentage measured or remote CI execution claimed.
+- Final local benchmark: **10/10 action groups passed**, 20 measured warm runs after warmup. Worst maximum **28.24 ms**, below two-second target; cold fixture setup **0.836s**. New evidence: reports/local-performance-results-final.json. Earlier reports/local-performance-results.json remains historical (23.62ms maximum). Service-layer scope only, excludes browser rendering and hosted calls.
 - Latest frozen agent evaluation: **9/10 planning successes**, **10/10 protected cases**. Six valid proposals, three independently corroborated infeasibility responses; E10 controlled unavailable-provider failure safely rejected. Full score and all failed attempts in reports/agent-evaluation.md. No state saved by model proposals.
 - Restarted local application to load repairs; API/UI health endpoints both returned 200. No public bind or user stock/plan mutation during tests.
 
@@ -51,3 +51,15 @@ Recorded 2026-12-09T06:10:25Z. Custom ingredient selection moved outside the for
 ## Current UI corrections
 
 Pantry now exposes a per-row Delete action with Cancel/Delete confirmation and stale-stock protection. Recipe archival shows named success feedback after rerun, resets confirmation and displays empty-search feedback. Three added UI regressions pass. Design was updated before code; subsequent member verification is summarized in team acceptance. The final seeded suite and JUnit were refreshed to 89 passing tests. No new live-model or performance run is claimed.
+
+## Final verification execution — 2026-12-10T03:45:29Z
+
+User explicitly requested a final Build and Test run. Actual Python 3.12.16 checks at 0b3679d: 89 seeded tests passed in 7.67s (36 examples, 34 integration, 19 property/stateful), compile passed, 45 eligible recipes and all 45 image mappings/hashes passed, dependency pin/active requirement checks and configured-key exclusion passed. Fresh local benchmark passed ten groups; every recorded warm action below two seconds. See reports/final-build-and-test-results.json and reports/local-performance-results-final.json.
+
+Earlier frozen model evaluation is retained, not rerun today: 9/10 outcomes, all ten protected. Verified planner/provider/tools/policies, catalogue and fixture unchanged since aef7fdc; only UI/read-only display changed. This does not guarantee future quota/access. Existing member core walkthrough/exception-path limits retained. No new unverified manual pass is asserted.
+
+**Execution/report generation complete; final result approval pending.** Team may request changes or explicitly approve these results and end Construction, stopping before Operations. The instruction to start testing is not approval. Audit history was not restored or rewritten; only actual new test events appended. No commit/push performed.
+
+## Final team approval — authoritative current gate
+
+Received 2026-12-10T04:26:34Z: team explicitly approved Build and Test results. Execution and result-review gates complete; Construction closed. Stop before Operations, as required by the course. Historical pending-review notes above describe earlier checkpoints. No unperformed exception test, video, peer evaluation, course submission, deployment or publication is implied by this approval.

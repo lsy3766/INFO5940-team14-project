@@ -2,7 +2,8 @@
 
 INFO 5940 Team 14 course project: designing and building an LLM-powered product using AI-DLC v1.0.1.
 
-> Inception and Functional/NFR Design are approved, and the revised implementation received Code Generation approval before Build and Test. The core human walkthrough, including the updated Pantry and archive interactions, is complete as reported by Danying; coverage limits are listed in team acceptance. Automated Build and Test gates passed: 89 tests, 10 local service-performance groups, and 9/10 agent outcomes with all 10 cases protected against unauthorized writes. Five personal laptop runs and Yuyi Long’s fresh-laptop README setup on 2026-12-09 are team-confirmed. The personal plan-save retest passed. Remaining human coverage limits and final team test-results approval still require review. See [current results](#current-verification-results).
+> Final status: Build and Test explicitly approved at 2026-12-10T04:26:34Z; UOW-01 and Construction complete. Operations not started. All test scope/limitations remain documented; video, peer evaluation and course submission are separate delivery tasks. Older dated progress statements below are historical.
+> Inception and Functional/NFR Design are approved, and the revised implementation received Code Generation approval before Build and Test. The core human walkthrough, including the updated Pantry and archive interactions, is complete as reported by Danying; coverage limits are listed in team acceptance. Automated Build and Test gates passed: 89 tests, 10 local service-performance groups, and 9/10 agent outcomes with all 10 cases protected against unauthorized writes. Five personal laptop runs and Yuyi Long’s fresh-laptop README setup on 2026-12-09 are team-confirmed. The personal plan-save retest passed. The team has explicitly approved the final test results with the documented human coverage limits. See [current results](#current-verification-results).
 
 ## Team
 
@@ -184,21 +185,21 @@ The 45 source-derived adaptations are shared under CC BY-SA 4.0; see [data licen
 
 Before final submission:
 
-1. Review the completed core human walkthrough and its remaining coverage limits in [team acceptance](reports/team-acceptance.md). Complete any additional checks the team needs before final approval; the original manual plan-save retest has passed.
-2. Obtain explicit team approval of the final Build and Test results, then update the workflow state. Stop after Build and Test; do not enter Operations.
+1. Review the completed core human walkthrough and its remaining coverage limits in [team acceptance](reports/team-acceptance.md). The final results are approved with the recorded coverage limits; the original manual plan-save retest has passed.
+2. Completed: explicit team approval of the final Build and Test results is recorded and Construction is closed. Do not enter Operations.
 3. Record one video containing the presentation (5–7 minutes) followed by the product demo (5–7 minutes). Show the main integrated features and the LLM at work. Each member completes the Canvas peer evaluation separately.
 4. Check for secrets, commit and push the final work, and verify that both the repository and video links open without signing in. One member submits those two links on Canvas.
 
-The course requires every member to run the product on their own laptop and at least one member to validate the README on a laptop where the project was not previously set up. Both are team-confirmed in the acceptance record; five separate fresh installations are not required. Final approval, publication of all final changes and course submission are separate actions and are not asserted complete here.
+The course requires every member to run the product on their own laptop and at least one member to validate the README on a laptop where the project was not previously set up. Both are team-confirmed in the acceptance record; five separate fresh installations are not required. Final Build and Test approval is recorded. Publication of all final changes and course submission remain separate delivery actions.
 
 ## Current verification results
 
-The prior implementation was approved; the subsequent UI corrections passed regression testing and the member-reported core walkthrough. Automated evidence includes: 89 tests, all 10 local performance groups, and 9/10 agent outcomes with 10/10 protected cases (six valid plans, three correct infeasibility responses; controlled failure never counted as success). Failed attempts and fixes are retained. See [actual build/test summary](aidlc-docs/construction/build-and-test/build-and-test-summary.md) and [agent evaluation](reports/agent-evaluation.md). Core human results, remaining coverage limits and pending team result approval are recorded in [team acceptance](reports/team-acceptance.md); final submission and Operations are not claimed.
+The prior implementation was approved; the subsequent UI corrections passed regression testing and the member-reported core walkthrough. Automated evidence includes: 89 tests, all 10 local performance groups, and 9/10 agent outcomes with 10/10 protected cases (six valid plans, three correct infeasibility responses; controlled failure never counted as success). Failed attempts and fixes are retained. See [actual build/test summary](aidlc-docs/construction/build-and-test/build-and-test-summary.md) and [agent evaluation](reports/agent-evaluation.md). Core human results, remaining coverage limits and explicit final team result approval are recorded in [team acceptance](reports/team-acceptance.md); final submission and Operations are not claimed.
 
 
 ### Historical quantity display regression check
 
-Following the quantity-display and Pantry custom-ingredient corrections, the seeded offline suite passed all 86 tests (recorded full-suite run: approximately 6.34 seconds; the [JUnit file](reports/test-results.xml) now contains the latest run). Prior syntax-compilation and 45-recipe corpus checks also passed. The recorded full-suite run did not repeat live agent evaluation or performance benchmarks; their results above refer to the earlier recorded runs. Read-only quantities display at most two decimal places, with `~` indicating rounding and `<0.01` preserving tiny positive values. Internal calculations and stored amounts retain precision. Exact recipe-editor values are preserved; cooking suggestions retain their three-decimal policy. Core human results are recorded in team acceptance; final team approval remains pending.
+Following the quantity-display and Pantry custom-ingredient corrections, the seeded offline suite passed all 86 tests (recorded full-suite run: approximately 6.34 seconds; the [JUnit file](reports/test-results.xml) now contains the latest run). Prior syntax-compilation and 45-recipe corpus checks also passed. The recorded full-suite run did not repeat live agent evaluation or performance benchmarks; their results above refer to the earlier recorded runs. Read-only quantities display at most two decimal places, with `~` indicating rounding and `<0.01` preserving tiny positive values. Internal calculations and stored amounts retain precision. Exact recipe-editor values are preserved; cooking suggestions retain their three-decimal policy. Core human results are recorded in team acceptance; final team approval has been received.
 
 ### Historical Pantry deletion regression check
 
@@ -210,4 +211,8 @@ Successful archival now displays a named confirmation after the page reruns, rem
 
 ### Latest offline verification
 
-After all UI corrections, the full suite passed 89 tests in 4.66 seconds with seed 594014. [JUnit results](reports/test-results.xml) were refreshed. Earlier timings above describe historical runs. Core human results are recorded in [team acceptance](reports/team-acceptance.md); final team approval remains pending.
+After all UI corrections, the full suite passed 89 tests in 4.66 seconds with seed 594014. [JUnit results](reports/test-results.xml) were refreshed. Earlier timings above describe historical runs. Core human results are recorded in [team acceptance](reports/team-acceptance.md); final team approval has been received.
+
+## Final Build and Test verification
+
+Final verification at 0b3679d passed 89 tests in 7.67s, compile/corpus/media/dependency/key-exclusion checks and ten fresh local performance groups (28.24ms worst warm-action maximum). The previous model evaluation remains separately documented unchanged-code evidence, not a new hosted run. See [final results](reports/final-build-and-test-results.json) and [Build and Test summary](aidlc-docs/construction/build-and-test/build-and-test-summary.md). Execution and explicit final team approval are complete; Construction closed, with Operations not started.

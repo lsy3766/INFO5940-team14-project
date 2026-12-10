@@ -5,8 +5,8 @@
 - Rules: AI-DLC v1.0.1 (local provenance: docs/aidlc-setup.json)
 - Project Type: Greenfield
 - Start Date: 2026-11-20T18:18:18Z
-- Current Stage: CONSTRUCTION — Build and Test (Core Human Walkthrough Complete; Coverage / Final Team Review Pending)
-- Current Status: Core human walkthrough completed by Danying on 2026-12-09, including successful personal plan-save retest and updated Pantry/archive interactions. Current offline suite: 89 tests pass (4.66 seconds); previous performance/model evidence unchanged. Five laptop runs and Yuyi fresh setup are team-confirmed. See reports/team-acceptance.md for actual scope and unverified exception paths. Final team Build and Test approval remains pending; Construction is not finally accepted and Operations is not started.
+- Current Stage: CONSTRUCTION COMPLETE — Build and Test Explicitly Approved; Stopped Before Operations
+- Current Status: Team explicitly approved Build and Test at 2026-12-10T04:26:34Z. UOW-01 and Construction are complete within the reviewed scope and documented coverage limits. Final verification: 89 tests pass (7.67s), compile/corpus/media/dependency/key-exclusion checks pass, ten local performance groups pass; prior unchanged-code model evidence 9/10 outcomes and 10/10 protected. Five personal runs, Yuyi fresh setup and Danying core walkthrough are recorded. Operations not started; course video/peer evaluation/submission are separate delivery tasks.
 - Scope: Latest user instruction authorizes final-project continuation through Construction/Build and Test with explicit stage gates; stop before Operations. Prior Inception-only scope is historical, not an active prohibition.
 - Current repository language: English. Historical discussion and extension prompts used Chinese; the audit now provides a labelled English translation with original Git provenance.
 
@@ -197,7 +197,7 @@ Course-required User Stories inclusion and order are explicitly authorized by th
 - Infrastructure Design: planned skip under approved local baseline, reassess if scope changes
 - [x] UOW-01 Code Generation plan approval
 - [x] UOW-01 generated code review/approval — audit: Code Approval / Build and Test Start, 2026-12-09T01:44:05Z; later patch acceptance is separate
-- [ ] Build and Test with real execution results and approval
+- [x] Build and Test with real execution results and approval
 - [x] Carry implementation changes back to requirements/stories/vision/technical input
 - [x] README fresh-laptop verification: Yuyi Long, 2026-12-09.
 - [ ] Presentation/demo, individual peer evaluation and course submission
@@ -365,7 +365,7 @@ Earlier progress-gate notes are historical checkpoints; current status is here a
 - [x] Local benchmark and frozen agent evaluation executed; defects repaired and all attempts retained.
 - [x] Seven build/test instruction/summary documents generated and upstream records updated.
 - [x] Core human walkthrough and five-laptop evidence supplied; coverage limits remain explicit.
-- [ ] Team explicitly approves Build and Test results.
+- [x] Team explicitly approves Build and Test results.
 
 Automated execution/report generation is complete, but final Construction acceptance remains pending. Operations not started; publication history is recorded separately. Current documentation edits are not committed/pushed.
 
@@ -394,7 +394,7 @@ Recorded at 2026-12-09T03:23:27.484113+00:00. The current request authorizes one
 Current acceptance scope (confirmed 2026-12-09T03:26:56.898740+00:00): Human functional acceptance is required. Dedicated keyboard testing, including a mandatory core-keyboard check within that pass, is not a release gate for this submission. Existing keyboard support is retained but not specifically verified; no keyboard-accessibility pass or certification is claimed. This supersedes earlier mandatory keyboard-acceptance wording, without rewriting historical answers or approvals. Five individual laptop runs, at least one fresh-laptop README setup verification, and actual team approval of Build and Test remain required and pending.
 - [x] Synchronize requirements, stories, design, build/test instructions, README and evidence template with the confirmed scope.
 - [ ] Record actual human functional acceptance and required laptop setup evidence.
-- [ ] Obtain actual final team approval of Build and Test; stop before Operations.
+- [x] Obtain actual final team approval of Build and Test; stop before Operations.
 
 
 ## Current documentation reconciliation
@@ -410,8 +410,8 @@ Recorded 2026-12-09T06:10:25Z. Actual full seeded run: 86 passed in 6.34s; repor
 
 - [x] Pantry correction implementation and automated regression verification.
 - [x] Current test/result/plan consistency cleanup.
-- [ ] Genuine human functional acceptance of the latest patches.
-- [ ] Explicit team approval of final Build and Test results; stop before Operations.
+- [x] Genuine human functional acceptance of the latest patches.
+- [x] Explicit team approval of final Build and Test results; stop before Operations.
 
 No human/member evidence invented, no new live model/performance run, commit or push.
 
@@ -435,8 +435,30 @@ Recorded 2026-12-09T22:22:47Z. Removed incorrect current-table paragraphs claimi
 
 - [x] Record core human walkthrough, successful personal plan-save retest, five laptop runs and one fresh setup.
 - [x] Synchronize current design, code summaries, inputs, README and latest 89-test JUnit evidence.
-- [ ] Team reviews coverage limits and explicitly approves final Build and Test results.
+- [x] Team reviews coverage limits and explicitly approves final Build and Test results.
 - [ ] Commit/push final changes, verify public repository/video links and complete Canvas delivery/individual peer evaluation.
 - [x] Operations remains unstarted.
 
 Earlier dated unchecked entries are historical snapshots, not additional current tasks.
+
+## Final Build and Test Execution Results
+
+Recorded 2026-12-10T03:45:29Z. Actual execution complete and reports refreshed; all automated final checks passed. See construction/build-and-test/build-and-test-summary.md and ../reports/final-build-and-test-results.json.
+
+- [x] Final full seeded suite/JUnit, compile, corpus, media, dependencies and credential-exclusion checks.
+- [x] Fresh local service benchmark; applicable prior model evidence verified unchanged.
+- [x] Actual team/member evidence and unverified exception-path limits preserved.
+- [x] Explicit final team result approval; no approval inferred from testing request.
+
+Stop before Operations. No audit restoration/history rewrite or commit/push performed.
+
+## Final Team Approval and Workflow Closure
+
+Recorded 2026-12-10T04:26:34Z. Explicit team instruction: approve Build and Test.
+
+- [x] UOW-01 required Functional Design, NFR Requirements, NFR Design and Code Generation completed/approved; Infrastructure Design intentionally skipped for local-only baseline.
+- [x] Build and Test execution and explicit final results approval COMPLETE.
+- [x] Construction COMPLETE with recorded scope/coverage limits; no claim of unperformed manual paths.
+- [x] Stop before Operations; no deployment or Operations work begun.
+
+Earlier dated pending-gate entries are historical snapshots, superseded by this real approval. Final video, peer evaluation, submission/public-link checks and publishing the latest files remain separate delivery actions; no completion of those is inferred.

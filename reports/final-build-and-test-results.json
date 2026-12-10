@@ -1,0 +1,46 @@
+{
+  "recorded_at_utc": "2026-12-10T03:45:29Z",
+  "commit": "0b3679d",
+  "python": "3.12.16",
+  "offline_tests": {
+    "passed": 89,
+    "failed": 0,
+    "seconds": 7.67,
+    "seed": 594014,
+    "groups": {
+      "examples": 36,
+      "integration": 34,
+      "properties": 19
+    },
+    "junit": "reports/test-results.xml"
+  },
+  "compile": "passed",
+  "catalogue": {
+    "eligible_distinct": 45,
+    "passed": true
+  },
+  "media": {
+    "mapped": 45,
+    "hashes_verified": true
+  },
+  "dependency_pins_and_active_requirements": "passed",
+  "configured_key_absence_scan": "passed",
+  "local_performance": {
+    "groups": 10,
+    "passed": true,
+    "worst_max_ms": 28.24,
+    "cold_fixture_setup_seconds": 0.8362839580513537,
+    "evidence": "reports/local-performance-results-final.json"
+  },
+  "model_evaluation": {
+    "source": "reports/agent-evaluation-attempt-04.json",
+    "rerun_this_round": false,
+    "planning_outcomes": 9,
+    "protected_cases": 10,
+    "basis": "Orchestrator/provider/tool/policy/catalogue and frozen fixture unchanged since original evaluation; only UI and read-only display files changed."
+  },
+  "human_evidence": "Team-reported five member runs, Yuyi fresh setup and Danying core walkthrough retained with coverage limits.",
+  "final_team_approval": "explicitly approved at 2026-12-10T04:26:34Z",
+  "operations": "not started",
+  "construction": "complete"
+}

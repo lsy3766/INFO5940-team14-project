@@ -1,6 +1,6 @@
 # Team Acceptance Evidence
 
-Status: Team explicitly confirmed that all five members personally ran the app on their own laptops. These are team-reported results, separate from the Codex trial below. Yuyi Long completed fresh-laptop README installation on 2026-12-09. Danying completed the core human functional walkthrough on 2026-12-09; remaining coverage limits are listed below. Final Build and Test approval remains pending.
+Status: Team explicitly confirmed that all five members personally ran the app on their own laptops. These are team-reported results, separate from the Codex trial below. Yuyi Long completed fresh-laptop README installation on 2026-12-09. Danying completed the core human functional walkthrough on 2026-12-09; remaining coverage limits are listed below. Final Build and Test explicitly approved at 2026-12-10T04:26:34Z.
 
 | Member      | Own-laptop launch | OS/Python/date/commit evidence                                                                      | Core-flow result / issues                                                                                                                                                                                                                                                                                                                             |
 | ----------- | ----------------- | --------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -20,7 +20,7 @@ Presentation, product demo, individual peer evaluation, repository-access verifi
 
 - Human functional acceptance: Danying completed the core walkthrough below on 2026-12-09 and reported no remaining problems in those flows. The earlier plan-save PARTIAL is resolved by the personal retest. This is scoped functional evidence, not a claim that every exception path was manually exercised.
 - Fresh-laptop README validation: Completed by Yuyi Long on 2026-12-09, explicitly confirmed by the team. Installation and launch followed README on a machine not previously configured for this project. This is distinct from the five individual laptop runs above.
-- Final team review and Build and Test approval: Not recorded. Only actual team approval can complete this gate; stop before Operations.
+- Final team review and Build and Test approval: Explicitly received at 2026-12-10T04:26:34Z; Construction complete, stop before Operations.
 
 The course does not explicitly require a separate full keyboard walkthrough. Under the revised acceptance scope, mouse-based human functional testing is sufficient; no dedicated or embedded keyboard check is mandatory. Existing keyboard support is retained but not specifically verified, and no keyboard-accessibility pass is claimed.
 
@@ -35,7 +35,7 @@ The real-corpus follow-up [check](acceptance-follow-up-check.json) did not repro
 - All five members personally ran the app on their own computers, explicitly confirmed by the team.
 - Yuyi Long completed fresh-laptop README installation and launch on 2026-12-09.
 - Danying personally retested manual skip/save successfully and completed the core walkthrough on 2026-12-09.
-- Final team Build and Test approval has not been supplied.
+- Final team Build and Test approval explicitly received at 2026-12-10T04:26:34Z.
 
 Incorrect paragraphs attributing these member-reported flows to one shared Codex session have been removed at the team’s request. Exact unreported patch versions and other test dates are not invented. Historical audit entries are retained with an explicit correction rather than silently rewritten.
 
@@ -55,3 +55,7 @@ Evidence consists of member-operated screens and explicit outcome confirmations.
 | Restart persistence | Member stopped and restarted the app using the existing terminal and reported saved menus and inventory remained available. |
 
 Coverage limits: ingredient-exclusion enforcement, insufficient-stock confirmation blocking, unsupported-source failure, supported live-URL import, and conflicting undo were not separately confirmed in this human pass. Automated evidence is separate. No keyboard-specific acceptance or final team approval is inferred. The full offline regression suite after the UI fixes passed 89 tests in 4.15 seconds; the historical 86-case JUnit file was not regenerated for that run.
+
+## Final result approval
+
+At 2026-12-10T04:26:34Z, team explicitly approved Build and Test after the final automated verification and recorded core member walkthrough. Construction is complete within the disclosed scope. Previously unverified human exception paths remain disclosed; approval does not invent that those paths were personally tested. Operations not started. Video, peer evaluation and course submission remain separate.

@@ -1,6 +1,8 @@
+> Final workflow status: Build and Test explicitly approved at 2026-12-10T04:26:34Z; Construction complete and Operations not started. Historical preparation checkpoints below retain their original scope. Final course delivery checks remain separate.
+
 # Preparation and Team Decisions
 
-Status: Inception, detailed designs and the prior generated-code gate approved. Latest quantity/Pantry fixes have 89 passing offline tests; core human review is recorded and final Build and Test approval remains pending. See [state](../aidlc-docs/aidlc-state.md) and [audit](../aidlc-docs/audit.md). This checklist distinguishes evidenced workflow completion from unverified administrative actions and future implementation.
+Status: Inception, detailed designs and the prior generated-code gate approved. Latest quantity/Pantry fixes have 89 passing offline tests; core human review and explicit final Build and Test approval are recorded. Construction is complete; Operations has not started. See [state](../aidlc-docs/aidlc-state.md) and [audit](../aidlc-docs/audit.md). This checklist distinguishes evidenced workflow completion from unverified administrative actions and future implementation.
 
 ## Completed setup and Inception checklist
 

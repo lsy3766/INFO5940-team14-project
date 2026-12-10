@@ -1,3 +1,5 @@
+> Current gate: Build and Test explicitly approved at 2026-12-10T04:26:34Z. UOW-01/Construction complete; stop before Operations. Earlier pending statements below are historical checkpoints.
+
 # Current Implementation and Acceptance Baseline
 
 Updated: 2026-12-09. Baseline: local working tree based on aeae11b, including Pantry deletion and archive-feedback changes; no new commit is claimed. Earlier dated results are historical.
@@ -12,7 +14,7 @@ One proposal has a 120-second total budget, at most three provider invocations a
 
 ## Evidence and scope
 
-- Current offline suite: 89 passed in 4.66 seconds, seed 594014, rerun after the Pantry deletion and archive-feedback corrections. JUnit: reports/test-results.xml (workspace-relative). No coverage percentage asserted.
+- Current offline suite: 89 passed in 7.67 seconds, seed 594014, rerun after the Pantry deletion and archive-feedback corrections. JUnit: reports/test-results.xml (workspace-relative). No coverage percentage asserted.
 - Corpus validator rerun: 45 eligible distinct records, Chinese/Western and breakfast/lunch/dinner coverage passed.
 - Earlier recorded service benchmark: 10/10 groups passed; excludes browser rendering and model latency. Not rerun here.
 - Earlier frozen live agent evaluation: 9/10 outcomes, 10/10 protected; six valid proposals, three correct infeasibility outcomes, one controlled provider failure. Not rerun here. Failed attempts remain retained.
@@ -29,3 +31,7 @@ Core human functional walkthrough and the personal plan-save retest passed on 20
 Pantry custom selection now reruns outside the explicit-submit form; custom naming, first successful save and invalid-name recovery are covered. Automated AppTest evidence does not count as human acceptance.
 
 See [Build and Test summary](build-and-test-summary.md), [human procedure](e2e-test-instructions.md), [team evidence](../../../reports/team-acceptance.md) and [audit](../../audit.md).
+
+## Final verification update
+
+At 2026-12-10T03:45:29Z, final verification at 0b3679d passed 89 tests/compile/corpus/media/dependencies/key-exclusion and a new ten-group service benchmark (28.24ms worst maximum). Prior model results remain separately recorded unchanged-code evidence. Current execution complete; final team result approval pending. See build-and-test-summary.md and ../../../reports/final-build-and-test-results.json.
